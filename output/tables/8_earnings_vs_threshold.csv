@@ -1,0 +1,1121 @@
+county,industry,industry_name,ethnicity,monthly_earnings,family,multiple,monthly_per_worker,earnings_pct_of_threshold
+El Paso,23,Construction,Hispanic,4765.5,1 adult,1,1420.785,335.413
+El Paso,23,Construction,Hispanic,4765.5,1 adult,2,2841.569,167.707
+El Paso,23,Construction,Hispanic,4765.5,"1 adult, 2 children",1,2545.293,187.228
+El Paso,23,Construction,Hispanic,4765.5,"1 adult, 2 children",2,5090.585,93.614
+El Paso,23,Construction,Hispanic,4765.5,"2 adults (1 working), 2 children",1,3065.583,155.452
+El Paso,23,Construction,Hispanic,4765.5,"2 adults (1 working), 2 children",2,6131.167,77.726
+El Paso,23,Construction,Hispanic,4765.5,"2 adults (both working), 2 children",1,1532.792,310.903
+El Paso,23,Construction,Hispanic,4765.5,"2 adults (both working), 2 children",2,3065.583,155.452
+El Paso,23,Construction,Not Hispanic,5998.0,1 adult,1,1420.785,422.161
+El Paso,23,Construction,Not Hispanic,5998.0,1 adult,2,2841.569,211.081
+El Paso,23,Construction,Not Hispanic,5998.0,"1 adult, 2 children",1,2545.293,235.651
+El Paso,23,Construction,Not Hispanic,5998.0,"1 adult, 2 children",2,5090.585,117.825
+El Paso,23,Construction,Not Hispanic,5998.0,"2 adults (1 working), 2 children",1,3065.583,195.656
+El Paso,23,Construction,Not Hispanic,5998.0,"2 adults (1 working), 2 children",2,6131.167,97.828
+El Paso,23,Construction,Not Hispanic,5998.0,"2 adults (both working), 2 children",1,1532.792,391.312
+El Paso,23,Construction,Not Hispanic,5998.0,"2 adults (both working), 2 children",2,3065.583,195.656
+Harris,23,Construction,Hispanic,6682.5,1 adult,1,1625.558,411.09
+Harris,23,Construction,Hispanic,6682.5,1 adult,2,3251.116,205.545
+Harris,23,Construction,Hispanic,6682.5,"1 adult, 2 children",1,2912.138,229.471
+Harris,23,Construction,Hispanic,6682.5,"1 adult, 2 children",2,5824.276,114.735
+Harris,23,Construction,Hispanic,6682.5,"2 adults (1 working), 2 children",1,3507.417,190.525
+Harris,23,Construction,Hispanic,6682.5,"2 adults (1 working), 2 children",2,7014.833,95.262
+Harris,23,Construction,Hispanic,6682.5,"2 adults (both working), 2 children",1,1753.708,381.05
+Harris,23,Construction,Hispanic,6682.5,"2 adults (both working), 2 children",2,3507.417,190.525
+Harris,23,Construction,Not Hispanic,9164.5,1 adult,1,1625.558,563.776
+Harris,23,Construction,Not Hispanic,9164.5,1 adult,2,3251.116,281.888
+Harris,23,Construction,Not Hispanic,9164.5,"1 adult, 2 children",1,2912.138,314.7
+Harris,23,Construction,Not Hispanic,9164.5,"1 adult, 2 children",2,5824.276,157.35
+Harris,23,Construction,Not Hispanic,9164.5,"2 adults (1 working), 2 children",1,3507.417,261.289
+Harris,23,Construction,Not Hispanic,9164.5,"2 adults (1 working), 2 children",2,7014.833,130.645
+Harris,23,Construction,Not Hispanic,9164.5,"2 adults (both working), 2 children",1,1753.708,522.578
+Harris,23,Construction,Not Hispanic,9164.5,"2 adults (both working), 2 children",2,3507.417,261.289
+Dallas,23,Construction,Hispanic,6626.5,1 adult,1,1733.275,382.311
+Dallas,23,Construction,Hispanic,6626.5,1 adult,2,3466.549,191.156
+Dallas,23,Construction,Hispanic,6626.5,"1 adult, 2 children",1,3105.109,213.406
+Dallas,23,Construction,Hispanic,6626.5,"1 adult, 2 children",2,6210.218,106.703
+Dallas,23,Construction,Hispanic,6626.5,"2 adults (1 working), 2 children",1,3739.833,177.187
+Dallas,23,Construction,Hispanic,6626.5,"2 adults (1 working), 2 children",2,7479.667,88.594
+Dallas,23,Construction,Hispanic,6626.5,"2 adults (both working), 2 children",1,1869.917,354.374
+Dallas,23,Construction,Hispanic,6626.5,"2 adults (both working), 2 children",2,3739.833,177.187
+Dallas,23,Construction,Not Hispanic,9106.5,1 adult,1,1733.275,525.393
+Dallas,23,Construction,Not Hispanic,9106.5,1 adult,2,3466.549,262.696
+Dallas,23,Construction,Not Hispanic,9106.5,"1 adult, 2 children",1,3105.109,293.275
+Dallas,23,Construction,Not Hispanic,9106.5,"1 adult, 2 children",2,6210.218,146.637
+Dallas,23,Construction,Not Hispanic,9106.5,"2 adults (1 working), 2 children",1,3739.833,243.5
+Dallas,23,Construction,Not Hispanic,9106.5,"2 adults (1 working), 2 children",2,7479.667,121.75
+Dallas,23,Construction,Not Hispanic,9106.5,"2 adults (both working), 2 children",1,1869.917,487.0
+Dallas,23,Construction,Not Hispanic,9106.5,"2 adults (both working), 2 children",2,3739.833,243.5
+Tarrant,23,Construction,Hispanic,6426.75,1 adult,1,1733.275,370.787
+Tarrant,23,Construction,Hispanic,6426.75,1 adult,2,3466.549,185.393
+Tarrant,23,Construction,Hispanic,6426.75,"1 adult, 2 children",1,3105.109,206.973
+Tarrant,23,Construction,Hispanic,6426.75,"1 adult, 2 children",2,6210.218,103.487
+Tarrant,23,Construction,Hispanic,6426.75,"2 adults (1 working), 2 children",1,3739.833,171.846
+Tarrant,23,Construction,Hispanic,6426.75,"2 adults (1 working), 2 children",2,7479.667,85.923
+Tarrant,23,Construction,Hispanic,6426.75,"2 adults (both working), 2 children",1,1869.917,343.692
+Tarrant,23,Construction,Hispanic,6426.75,"2 adults (both working), 2 children",2,3739.833,171.846
+Tarrant,23,Construction,Not Hispanic,8368.5,1 adult,1,1733.275,482.814
+Tarrant,23,Construction,Not Hispanic,8368.5,1 adult,2,3466.549,241.407
+Tarrant,23,Construction,Not Hispanic,8368.5,"1 adult, 2 children",1,3105.109,269.507
+Tarrant,23,Construction,Not Hispanic,8368.5,"1 adult, 2 children",2,6210.218,134.754
+Tarrant,23,Construction,Not Hispanic,8368.5,"2 adults (1 working), 2 children",1,3739.833,223.767
+Tarrant,23,Construction,Not Hispanic,8368.5,"2 adults (1 working), 2 children",2,7479.667,111.883
+Tarrant,23,Construction,Not Hispanic,8368.5,"2 adults (both working), 2 children",1,1869.917,447.533
+Tarrant,23,Construction,Not Hispanic,8368.5,"2 adults (both working), 2 children",2,3739.833,223.767
+Bexar,23,Construction,Hispanic,6117.5,1 adult,1,1602.732,381.692
+Bexar,23,Construction,Hispanic,6117.5,1 adult,2,3205.465,190.846
+Bexar,23,Construction,Hispanic,6117.5,"1 adult, 2 children",1,2871.247,213.061
+Bexar,23,Construction,Hispanic,6117.5,"1 adult, 2 children",2,5742.494,106.53
+Bexar,23,Construction,Hispanic,6117.5,"2 adults (1 working), 2 children",1,3458.167,176.9
+Bexar,23,Construction,Hispanic,6117.5,"2 adults (1 working), 2 children",2,6916.333,88.45
+Bexar,23,Construction,Hispanic,6117.5,"2 adults (both working), 2 children",1,1729.083,353.8
+Bexar,23,Construction,Hispanic,6117.5,"2 adults (both working), 2 children",2,3458.167,176.9
+Bexar,23,Construction,Not Hispanic,8278.25,1 adult,1,1602.732,516.509
+Bexar,23,Construction,Not Hispanic,8278.25,1 adult,2,3205.465,258.254
+Bexar,23,Construction,Not Hispanic,8278.25,"1 adult, 2 children",1,2871.247,288.316
+Bexar,23,Construction,Not Hispanic,8278.25,"1 adult, 2 children",2,5742.494,144.158
+Bexar,23,Construction,Not Hispanic,8278.25,"2 adults (1 working), 2 children",1,3458.167,239.383
+Bexar,23,Construction,Not Hispanic,8278.25,"2 adults (1 working), 2 children",2,6916.333,119.691
+Bexar,23,Construction,Not Hispanic,8278.25,"2 adults (both working), 2 children",1,1729.083,478.765
+Bexar,23,Construction,Not Hispanic,8278.25,"2 adults (both working), 2 children",2,3458.167,239.383
+Travis,23,Construction,Hispanic,7026.5,1 adult,1,1813.917,387.366
+Travis,23,Construction,Hispanic,7026.5,1 adult,2,3627.834,193.683
+Travis,23,Construction,Hispanic,7026.5,"1 adult, 2 children",1,3249.578,216.228
+Travis,23,Construction,Hispanic,7026.5,"1 adult, 2 children",2,6499.156,108.114
+Travis,23,Construction,Hispanic,7026.5,"2 adults (1 working), 2 children",1,3913.833,179.53
+Travis,23,Construction,Hispanic,7026.5,"2 adults (1 working), 2 children",2,7827.667,89.765
+Travis,23,Construction,Hispanic,7026.5,"2 adults (both working), 2 children",1,1956.917,359.06
+Travis,23,Construction,Hispanic,7026.5,"2 adults (both working), 2 children",2,3913.833,179.53
+Travis,23,Construction,Not Hispanic,9053.0,1 adult,1,1813.917,499.086
+Travis,23,Construction,Not Hispanic,9053.0,1 adult,2,3627.834,249.543
+Travis,23,Construction,Not Hispanic,9053.0,"1 adult, 2 children",1,3249.578,278.59
+Travis,23,Construction,Not Hispanic,9053.0,"1 adult, 2 children",2,6499.156,139.295
+Travis,23,Construction,Not Hispanic,9053.0,"2 adults (1 working), 2 children",1,3913.833,231.308
+Travis,23,Construction,Not Hispanic,9053.0,"2 adults (1 working), 2 children",2,7827.667,115.654
+Travis,23,Construction,Not Hispanic,9053.0,"2 adults (both working), 2 children",1,1956.917,462.616
+Travis,23,Construction,Not Hispanic,9053.0,"2 adults (both working), 2 children",2,3913.833,231.308
+Collin,23,Construction,Hispanic,6552.0,1 adult,1,1733.275,378.013
+Collin,23,Construction,Hispanic,6552.0,1 adult,2,3466.549,189.006
+Collin,23,Construction,Hispanic,6552.0,"1 adult, 2 children",1,3105.109,211.007
+Collin,23,Construction,Hispanic,6552.0,"1 adult, 2 children",2,6210.218,105.504
+Collin,23,Construction,Hispanic,6552.0,"2 adults (1 working), 2 children",1,3739.833,175.195
+Collin,23,Construction,Hispanic,6552.0,"2 adults (1 working), 2 children",2,7479.667,87.597
+Collin,23,Construction,Hispanic,6552.0,"2 adults (both working), 2 children",1,1869.917,350.39
+Collin,23,Construction,Hispanic,6552.0,"2 adults (both working), 2 children",2,3739.833,175.195
+Collin,23,Construction,Not Hispanic,8943.25,1 adult,1,1733.275,515.974
+Collin,23,Construction,Not Hispanic,8943.25,1 adult,2,3466.549,257.987
+Collin,23,Construction,Not Hispanic,8943.25,"1 adult, 2 children",1,3105.109,288.017
+Collin,23,Construction,Not Hispanic,8943.25,"1 adult, 2 children",2,6210.218,144.009
+Collin,23,Construction,Not Hispanic,8943.25,"2 adults (1 working), 2 children",1,3739.833,239.135
+Collin,23,Construction,Not Hispanic,8943.25,"2 adults (1 working), 2 children",2,7479.667,119.567
+Collin,23,Construction,Not Hispanic,8943.25,"2 adults (both working), 2 children",1,1869.917,478.27
+Collin,23,Construction,Not Hispanic,8943.25,"2 adults (both working), 2 children",2,3739.833,239.135
+Denton,23,Construction,Hispanic,6416.5,1 adult,1,1733.275,370.195
+Denton,23,Construction,Hispanic,6416.5,1 adult,2,3466.549,185.098
+Denton,23,Construction,Hispanic,6416.5,"1 adult, 2 children",1,3105.109,206.643
+Denton,23,Construction,Hispanic,6416.5,"1 adult, 2 children",2,6210.218,103.322
+Denton,23,Construction,Hispanic,6416.5,"2 adults (1 working), 2 children",1,3739.833,171.572
+Denton,23,Construction,Hispanic,6416.5,"2 adults (1 working), 2 children",2,7479.667,85.786
+Denton,23,Construction,Hispanic,6416.5,"2 adults (both working), 2 children",1,1869.917,343.144
+Denton,23,Construction,Hispanic,6416.5,"2 adults (both working), 2 children",2,3739.833,171.572
+Denton,23,Construction,Not Hispanic,7992.5,1 adult,1,1733.275,461.121
+Denton,23,Construction,Not Hispanic,7992.5,1 adult,2,3466.549,230.561
+Denton,23,Construction,Not Hispanic,7992.5,"1 adult, 2 children",1,3105.109,257.398
+Denton,23,Construction,Not Hispanic,7992.5,"1 adult, 2 children",2,6210.218,128.699
+Denton,23,Construction,Not Hispanic,7992.5,"2 adults (1 working), 2 children",1,3739.833,213.713
+Denton,23,Construction,Not Hispanic,7992.5,"2 adults (1 working), 2 children",2,7479.667,106.856
+Denton,23,Construction,Not Hispanic,7992.5,"2 adults (both working), 2 children",1,1869.917,427.425
+Denton,23,Construction,Not Hispanic,7992.5,"2 adults (both working), 2 children",2,3739.833,213.713
+Fort Bend,23,Construction,Hispanic,6997.0,1 adult,1,1625.558,430.437
+Fort Bend,23,Construction,Hispanic,6997.0,1 adult,2,3251.116,215.218
+Fort Bend,23,Construction,Hispanic,6997.0,"1 adult, 2 children",1,2912.138,240.27
+Fort Bend,23,Construction,Hispanic,6997.0,"1 adult, 2 children",2,5824.276,120.135
+Fort Bend,23,Construction,Hispanic,6997.0,"2 adults (1 working), 2 children",1,3507.417,199.492
+Fort Bend,23,Construction,Hispanic,6997.0,"2 adults (1 working), 2 children",2,7014.833,99.746
+Fort Bend,23,Construction,Hispanic,6997.0,"2 adults (both working), 2 children",1,1753.708,398.983
+Fort Bend,23,Construction,Hispanic,6997.0,"2 adults (both working), 2 children",2,3507.417,199.492
+Fort Bend,23,Construction,Not Hispanic,9576.75,1 adult,1,1625.558,589.136
+Fort Bend,23,Construction,Not Hispanic,9576.75,1 adult,2,3251.116,294.568
+Fort Bend,23,Construction,Not Hispanic,9576.75,"1 adult, 2 children",1,2912.138,328.856
+Fort Bend,23,Construction,Not Hispanic,9576.75,"1 adult, 2 children",2,5824.276,164.428
+Fort Bend,23,Construction,Not Hispanic,9576.75,"2 adults (1 working), 2 children",1,3507.417,273.043
+Fort Bend,23,Construction,Not Hispanic,9576.75,"2 adults (1 working), 2 children",2,7014.833,136.521
+Fort Bend,23,Construction,Not Hispanic,9576.75,"2 adults (both working), 2 children",1,1753.708,546.086
+Fort Bend,23,Construction,Not Hispanic,9576.75,"2 adults (both working), 2 children",2,3507.417,273.043
+Hidalgo,23,Construction,Hispanic,4696.0,1 adult,1,1383.669,339.388
+Hidalgo,23,Construction,Hispanic,4696.0,1 adult,2,2767.338,169.694
+Hidalgo,23,Construction,Hispanic,4696.0,"1 adult, 2 children",1,2478.801,189.446
+Hidalgo,23,Construction,Hispanic,4696.0,"1 adult, 2 children",2,4957.602,94.723
+Hidalgo,23,Construction,Hispanic,4696.0,"2 adults (1 working), 2 children",1,2985.5,157.294
+Hidalgo,23,Construction,Hispanic,4696.0,"2 adults (1 working), 2 children",2,5971.0,78.647
+Hidalgo,23,Construction,Hispanic,4696.0,"2 adults (both working), 2 children",1,1492.75,314.587
+Hidalgo,23,Construction,Hispanic,4696.0,"2 adults (both working), 2 children",2,2985.5,157.294
+Hidalgo,23,Construction,Not Hispanic,5356.5,1 adult,1,1383.669,387.123
+Hidalgo,23,Construction,Not Hispanic,5356.5,1 adult,2,2767.338,193.561
+Hidalgo,23,Construction,Not Hispanic,5356.5,"1 adult, 2 children",1,2478.801,216.092
+Hidalgo,23,Construction,Not Hispanic,5356.5,"1 adult, 2 children",2,4957.602,108.046
+Hidalgo,23,Construction,Not Hispanic,5356.5,"2 adults (1 working), 2 children",1,2985.5,179.417
+Hidalgo,23,Construction,Not Hispanic,5356.5,"2 adults (1 working), 2 children",2,5971.0,89.709
+Hidalgo,23,Construction,Not Hispanic,5356.5,"2 adults (both working), 2 children",1,1492.75,358.834
+Hidalgo,23,Construction,Not Hispanic,5356.5,"2 adults (both working), 2 children",2,2985.5,179.417
+Montgomery,23,Construction,Hispanic,6170.0,1 adult,1,1625.558,379.562
+Montgomery,23,Construction,Hispanic,6170.0,1 adult,2,3251.116,189.781
+Montgomery,23,Construction,Hispanic,6170.0,"1 adult, 2 children",1,2912.138,211.872
+Montgomery,23,Construction,Hispanic,6170.0,"1 adult, 2 children",2,5824.276,105.936
+Montgomery,23,Construction,Hispanic,6170.0,"2 adults (1 working), 2 children",1,3507.417,175.913
+Montgomery,23,Construction,Hispanic,6170.0,"2 adults (1 working), 2 children",2,7014.833,87.956
+Montgomery,23,Construction,Hispanic,6170.0,"2 adults (both working), 2 children",1,1753.708,351.826
+Montgomery,23,Construction,Hispanic,6170.0,"2 adults (both working), 2 children",2,3507.417,175.913
+Montgomery,23,Construction,Not Hispanic,8146.5,1 adult,1,1625.558,501.151
+Montgomery,23,Construction,Not Hispanic,8146.5,1 adult,2,3251.116,250.575
+Montgomery,23,Construction,Not Hispanic,8146.5,"1 adult, 2 children",1,2912.138,279.743
+Montgomery,23,Construction,Not Hispanic,8146.5,"1 adult, 2 children",2,5824.276,139.871
+Montgomery,23,Construction,Not Hispanic,8146.5,"2 adults (1 working), 2 children",1,3507.417,232.265
+Montgomery,23,Construction,Not Hispanic,8146.5,"2 adults (1 working), 2 children",2,7014.833,116.132
+Montgomery,23,Construction,Not Hispanic,8146.5,"2 adults (both working), 2 children",1,1753.708,464.53
+Montgomery,23,Construction,Not Hispanic,8146.5,"2 adults (both working), 2 children",2,3507.417,232.265
+Williamson,23,Construction,Hispanic,6278.25,1 adult,1,1813.917,346.116
+Williamson,23,Construction,Hispanic,6278.25,1 adult,2,3627.834,173.058
+Williamson,23,Construction,Hispanic,6278.25,"1 adult, 2 children",1,3249.578,193.202
+Williamson,23,Construction,Hispanic,6278.25,"1 adult, 2 children",2,6499.156,96.601
+Williamson,23,Construction,Hispanic,6278.25,"2 adults (1 working), 2 children",1,3913.833,160.412
+Williamson,23,Construction,Hispanic,6278.25,"2 adults (1 working), 2 children",2,7827.667,80.206
+Williamson,23,Construction,Hispanic,6278.25,"2 adults (both working), 2 children",1,1956.917,320.824
+Williamson,23,Construction,Hispanic,6278.25,"2 adults (both working), 2 children",2,3913.833,160.412
+Williamson,23,Construction,Not Hispanic,7480.75,1 adult,1,1813.917,412.409
+Williamson,23,Construction,Not Hispanic,7480.75,1 adult,2,3627.834,206.204
+Williamson,23,Construction,Not Hispanic,7480.75,"1 adult, 2 children",1,3249.578,230.207
+Williamson,23,Construction,Not Hispanic,7480.75,"1 adult, 2 children",2,6499.156,115.103
+Williamson,23,Construction,Not Hispanic,7480.75,"2 adults (1 working), 2 children",1,3913.833,191.136
+Williamson,23,Construction,Not Hispanic,7480.75,"2 adults (1 working), 2 children",2,7827.667,95.568
+Williamson,23,Construction,Not Hispanic,7480.75,"2 adults (both working), 2 children",1,1956.917,382.272
+Williamson,23,Construction,Not Hispanic,7480.75,"2 adults (both working), 2 children",2,3913.833,191.136
+Webb,23,Construction,Hispanic,4832.5,1 adult,1,1407.228,343.406
+Webb,23,Construction,Hispanic,4832.5,1 adult,2,2814.457,171.703
+Webb,23,Construction,Hispanic,4832.5,"1 adult, 2 children",1,2521.007,191.689
+Webb,23,Construction,Hispanic,4832.5,"1 adult, 2 children",2,5042.014,95.845
+Webb,23,Construction,Hispanic,4832.5,"2 adults (1 working), 2 children",1,3036.333,159.156
+Webb,23,Construction,Hispanic,4832.5,"2 adults (1 working), 2 children",2,6072.667,79.578
+Webb,23,Construction,Hispanic,4832.5,"2 adults (both working), 2 children",1,1518.167,318.312
+Webb,23,Construction,Hispanic,4832.5,"2 adults (both working), 2 children",2,3036.333,159.156
+Webb,23,Construction,Not Hispanic,5548.25,1 adult,1,1407.228,394.268
+Webb,23,Construction,Not Hispanic,5548.25,1 adult,2,2814.457,197.134
+Webb,23,Construction,Not Hispanic,5548.25,"1 adult, 2 children",1,2521.007,220.081
+Webb,23,Construction,Not Hispanic,5548.25,"1 adult, 2 children",2,5042.014,110.04
+Webb,23,Construction,Not Hispanic,5548.25,"2 adults (1 working), 2 children",1,3036.333,182.729
+Webb,23,Construction,Not Hispanic,5548.25,"2 adults (1 working), 2 children",2,6072.667,91.364
+Webb,23,Construction,Not Hispanic,5548.25,"2 adults (both working), 2 children",1,1518.167,365.457
+Webb,23,Construction,Not Hispanic,5548.25,"2 adults (both working), 2 children",2,3036.333,182.729
+Cameron,23,Construction,Hispanic,4440.25,1 adult,1,1349.45,329.041
+Cameron,23,Construction,Hispanic,4440.25,1 adult,2,2698.9,164.521
+Cameron,23,Construction,Hispanic,4440.25,"1 adult, 2 children",1,2417.499,183.671
+Cameron,23,Construction,Hispanic,4440.25,"1 adult, 2 children",2,4834.998,91.836
+Cameron,23,Construction,Hispanic,4440.25,"2 adults (1 working), 2 children",1,2911.667,152.499
+Cameron,23,Construction,Hispanic,4440.25,"2 adults (1 working), 2 children",2,5823.333,76.249
+Cameron,23,Construction,Hispanic,4440.25,"2 adults (both working), 2 children",1,1455.833,304.997
+Cameron,23,Construction,Hispanic,4440.25,"2 adults (both working), 2 children",2,2911.667,152.499
+Cameron,23,Construction,Not Hispanic,5718.25,1 adult,1,1349.45,423.747
+Cameron,23,Construction,Not Hispanic,5718.25,1 adult,2,2698.9,211.873
+Cameron,23,Construction,Not Hispanic,5718.25,"1 adult, 2 children",1,2417.499,236.536
+Cameron,23,Construction,Not Hispanic,5718.25,"1 adult, 2 children",2,4834.998,118.268
+Cameron,23,Construction,Not Hispanic,5718.25,"2 adults (1 working), 2 children",1,2911.667,196.391
+Cameron,23,Construction,Not Hispanic,5718.25,"2 adults (1 working), 2 children",2,5823.333,98.195
+Cameron,23,Construction,Not Hispanic,5718.25,"2 adults (both working), 2 children",1,1455.833,392.782
+Cameron,23,Construction,Not Hispanic,5718.25,"2 adults (both working), 2 children",2,2911.667,196.391
+El Paso,31-33,Manufacturing,Hispanic,4962.75,1 adult,1,1420.785,349.296
+El Paso,31-33,Manufacturing,Hispanic,4962.75,1 adult,2,2841.569,174.648
+El Paso,31-33,Manufacturing,Hispanic,4962.75,"1 adult, 2 children",1,2545.293,194.978
+El Paso,31-33,Manufacturing,Hispanic,4962.75,"1 adult, 2 children",2,5090.585,97.489
+El Paso,31-33,Manufacturing,Hispanic,4962.75,"2 adults (1 working), 2 children",1,3065.583,161.886
+El Paso,31-33,Manufacturing,Hispanic,4962.75,"2 adults (1 working), 2 children",2,6131.167,80.943
+El Paso,31-33,Manufacturing,Hispanic,4962.75,"2 adults (both working), 2 children",1,1532.792,323.772
+El Paso,31-33,Manufacturing,Hispanic,4962.75,"2 adults (both working), 2 children",2,3065.583,161.886
+El Paso,31-33,Manufacturing,Not Hispanic,7373.75,1 adult,1,1420.785,518.991
+El Paso,31-33,Manufacturing,Not Hispanic,7373.75,1 adult,2,2841.569,259.496
+El Paso,31-33,Manufacturing,Not Hispanic,7373.75,"1 adult, 2 children",1,2545.293,289.701
+El Paso,31-33,Manufacturing,Not Hispanic,7373.75,"1 adult, 2 children",2,5090.585,144.851
+El Paso,31-33,Manufacturing,Not Hispanic,7373.75,"2 adults (1 working), 2 children",1,3065.583,240.533
+El Paso,31-33,Manufacturing,Not Hispanic,7373.75,"2 adults (1 working), 2 children",2,6131.167,120.267
+El Paso,31-33,Manufacturing,Not Hispanic,7373.75,"2 adults (both working), 2 children",1,1532.792,481.067
+El Paso,31-33,Manufacturing,Not Hispanic,7373.75,"2 adults (both working), 2 children",2,3065.583,240.533
+Harris,31-33,Manufacturing,Hispanic,6807.0,1 adult,1,1625.558,418.749
+Harris,31-33,Manufacturing,Hispanic,6807.0,1 adult,2,3251.116,209.374
+Harris,31-33,Manufacturing,Hispanic,6807.0,"1 adult, 2 children",1,2912.138,233.746
+Harris,31-33,Manufacturing,Hispanic,6807.0,"1 adult, 2 children",2,5824.276,116.873
+Harris,31-33,Manufacturing,Hispanic,6807.0,"2 adults (1 working), 2 children",1,3507.417,194.074
+Harris,31-33,Manufacturing,Hispanic,6807.0,"2 adults (1 working), 2 children",2,7014.833,97.037
+Harris,31-33,Manufacturing,Hispanic,6807.0,"2 adults (both working), 2 children",1,1753.708,388.149
+Harris,31-33,Manufacturing,Hispanic,6807.0,"2 adults (both working), 2 children",2,3507.417,194.074
+Harris,31-33,Manufacturing,Not Hispanic,10286.25,1 adult,1,1625.558,632.783
+Harris,31-33,Manufacturing,Not Hispanic,10286.25,1 adult,2,3251.116,316.391
+Harris,31-33,Manufacturing,Not Hispanic,10286.25,"1 adult, 2 children",1,2912.138,353.22
+Harris,31-33,Manufacturing,Not Hispanic,10286.25,"1 adult, 2 children",2,5824.276,176.61
+Harris,31-33,Manufacturing,Not Hispanic,10286.25,"2 adults (1 working), 2 children",1,3507.417,293.271
+Harris,31-33,Manufacturing,Not Hispanic,10286.25,"2 adults (1 working), 2 children",2,7014.833,146.636
+Harris,31-33,Manufacturing,Not Hispanic,10286.25,"2 adults (both working), 2 children",1,1753.708,586.543
+Harris,31-33,Manufacturing,Not Hispanic,10286.25,"2 adults (both working), 2 children",2,3507.417,293.271
+Dallas,31-33,Manufacturing,Hispanic,5756.75,1 adult,1,1733.275,332.131
+Dallas,31-33,Manufacturing,Hispanic,5756.75,1 adult,2,3466.549,166.066
+Dallas,31-33,Manufacturing,Hispanic,5756.75,"1 adult, 2 children",1,3105.109,185.396
+Dallas,31-33,Manufacturing,Hispanic,5756.75,"1 adult, 2 children",2,6210.218,92.698
+Dallas,31-33,Manufacturing,Hispanic,5756.75,"2 adults (1 working), 2 children",1,3739.833,153.931
+Dallas,31-33,Manufacturing,Hispanic,5756.75,"2 adults (1 working), 2 children",2,7479.667,76.965
+Dallas,31-33,Manufacturing,Hispanic,5756.75,"2 adults (both working), 2 children",1,1869.917,307.861
+Dallas,31-33,Manufacturing,Hispanic,5756.75,"2 adults (both working), 2 children",2,3739.833,153.931
+Dallas,31-33,Manufacturing,Not Hispanic,9078.5,1 adult,1,1733.275,523.777
+Dallas,31-33,Manufacturing,Not Hispanic,9078.5,1 adult,2,3466.549,261.889
+Dallas,31-33,Manufacturing,Not Hispanic,9078.5,"1 adult, 2 children",1,3105.109,292.373
+Dallas,31-33,Manufacturing,Not Hispanic,9078.5,"1 adult, 2 children",2,6210.218,146.186
+Dallas,31-33,Manufacturing,Not Hispanic,9078.5,"2 adults (1 working), 2 children",1,3739.833,242.751
+Dallas,31-33,Manufacturing,Not Hispanic,9078.5,"2 adults (1 working), 2 children",2,7479.667,121.376
+Dallas,31-33,Manufacturing,Not Hispanic,9078.5,"2 adults (both working), 2 children",1,1869.917,485.503
+Dallas,31-33,Manufacturing,Not Hispanic,9078.5,"2 adults (both working), 2 children",2,3739.833,242.751
+Tarrant,31-33,Manufacturing,Hispanic,6301.75,1 adult,1,1733.275,363.575
+Tarrant,31-33,Manufacturing,Hispanic,6301.75,1 adult,2,3466.549,181.787
+Tarrant,31-33,Manufacturing,Hispanic,6301.75,"1 adult, 2 children",1,3105.109,202.948
+Tarrant,31-33,Manufacturing,Hispanic,6301.75,"1 adult, 2 children",2,6210.218,101.474
+Tarrant,31-33,Manufacturing,Hispanic,6301.75,"2 adults (1 working), 2 children",1,3739.833,168.503
+Tarrant,31-33,Manufacturing,Hispanic,6301.75,"2 adults (1 working), 2 children",2,7479.667,84.252
+Tarrant,31-33,Manufacturing,Hispanic,6301.75,"2 adults (both working), 2 children",1,1869.917,337.007
+Tarrant,31-33,Manufacturing,Hispanic,6301.75,"2 adults (both working), 2 children",2,3739.833,168.503
+Tarrant,31-33,Manufacturing,Not Hispanic,9039.25,1 adult,1,1733.275,521.513
+Tarrant,31-33,Manufacturing,Not Hispanic,9039.25,1 adult,2,3466.549,260.756
+Tarrant,31-33,Manufacturing,Not Hispanic,9039.25,"1 adult, 2 children",1,3105.109,291.109
+Tarrant,31-33,Manufacturing,Not Hispanic,9039.25,"1 adult, 2 children",2,6210.218,145.554
+Tarrant,31-33,Manufacturing,Not Hispanic,9039.25,"2 adults (1 working), 2 children",1,3739.833,241.702
+Tarrant,31-33,Manufacturing,Not Hispanic,9039.25,"2 adults (1 working), 2 children",2,7479.667,120.851
+Tarrant,31-33,Manufacturing,Not Hispanic,9039.25,"2 adults (both working), 2 children",1,1869.917,483.404
+Tarrant,31-33,Manufacturing,Not Hispanic,9039.25,"2 adults (both working), 2 children",2,3739.833,241.702
+Bexar,31-33,Manufacturing,Hispanic,5931.25,1 adult,1,1602.732,370.071
+Bexar,31-33,Manufacturing,Hispanic,5931.25,1 adult,2,3205.465,185.036
+Bexar,31-33,Manufacturing,Hispanic,5931.25,"1 adult, 2 children",1,2871.247,206.574
+Bexar,31-33,Manufacturing,Hispanic,5931.25,"1 adult, 2 children",2,5742.494,103.287
+Bexar,31-33,Manufacturing,Hispanic,5931.25,"2 adults (1 working), 2 children",1,3458.167,171.514
+Bexar,31-33,Manufacturing,Hispanic,5931.25,"2 adults (1 working), 2 children",2,6916.333,85.757
+Bexar,31-33,Manufacturing,Hispanic,5931.25,"2 adults (both working), 2 children",1,1729.083,343.029
+Bexar,31-33,Manufacturing,Hispanic,5931.25,"2 adults (both working), 2 children",2,3458.167,171.514
+Bexar,31-33,Manufacturing,Not Hispanic,8211.5,1 adult,1,1602.732,512.344
+Bexar,31-33,Manufacturing,Not Hispanic,8211.5,1 adult,2,3205.465,256.172
+Bexar,31-33,Manufacturing,Not Hispanic,8211.5,"1 adult, 2 children",1,2871.247,285.991
+Bexar,31-33,Manufacturing,Not Hispanic,8211.5,"1 adult, 2 children",2,5742.494,142.995
+Bexar,31-33,Manufacturing,Not Hispanic,8211.5,"2 adults (1 working), 2 children",1,3458.167,237.452
+Bexar,31-33,Manufacturing,Not Hispanic,8211.5,"2 adults (1 working), 2 children",2,6916.333,118.726
+Bexar,31-33,Manufacturing,Not Hispanic,8211.5,"2 adults (both working), 2 children",1,1729.083,474.905
+Bexar,31-33,Manufacturing,Not Hispanic,8211.5,"2 adults (both working), 2 children",2,3458.167,237.452
+Travis,31-33,Manufacturing,Hispanic,8349.75,1 adult,1,1813.917,460.316
+Travis,31-33,Manufacturing,Hispanic,8349.75,1 adult,2,3627.834,230.158
+Travis,31-33,Manufacturing,Hispanic,8349.75,"1 adult, 2 children",1,3249.578,256.949
+Travis,31-33,Manufacturing,Hispanic,8349.75,"1 adult, 2 children",2,6499.156,128.474
+Travis,31-33,Manufacturing,Hispanic,8349.75,"2 adults (1 working), 2 children",1,3913.833,213.339
+Travis,31-33,Manufacturing,Hispanic,8349.75,"2 adults (1 working), 2 children",2,7827.667,106.67
+Travis,31-33,Manufacturing,Hispanic,8349.75,"2 adults (both working), 2 children",1,1956.917,426.679
+Travis,31-33,Manufacturing,Hispanic,8349.75,"2 adults (both working), 2 children",2,3913.833,213.339
+Travis,31-33,Manufacturing,Not Hispanic,12910.75,1 adult,1,1813.917,711.761
+Travis,31-33,Manufacturing,Not Hispanic,12910.75,1 adult,2,3627.834,355.88
+Travis,31-33,Manufacturing,Not Hispanic,12910.75,"1 adult, 2 children",1,3249.578,397.305
+Travis,31-33,Manufacturing,Not Hispanic,12910.75,"1 adult, 2 children",2,6499.156,198.653
+Travis,31-33,Manufacturing,Not Hispanic,12910.75,"2 adults (1 working), 2 children",1,3913.833,329.875
+Travis,31-33,Manufacturing,Not Hispanic,12910.75,"2 adults (1 working), 2 children",2,7827.667,164.937
+Travis,31-33,Manufacturing,Not Hispanic,12910.75,"2 adults (both working), 2 children",1,1956.917,659.75
+Travis,31-33,Manufacturing,Not Hispanic,12910.75,"2 adults (both working), 2 children",2,3913.833,329.875
+Collin,31-33,Manufacturing,Hispanic,7672.75,1 adult,1,1733.275,442.674
+Collin,31-33,Manufacturing,Hispanic,7672.75,1 adult,2,3466.549,221.337
+Collin,31-33,Manufacturing,Hispanic,7672.75,"1 adult, 2 children",1,3105.109,247.101
+Collin,31-33,Manufacturing,Hispanic,7672.75,"1 adult, 2 children",2,6210.218,123.55
+Collin,31-33,Manufacturing,Hispanic,7672.75,"2 adults (1 working), 2 children",1,3739.833,205.163
+Collin,31-33,Manufacturing,Hispanic,7672.75,"2 adults (1 working), 2 children",2,7479.667,102.581
+Collin,31-33,Manufacturing,Hispanic,7672.75,"2 adults (both working), 2 children",1,1869.917,410.326
+Collin,31-33,Manufacturing,Hispanic,7672.75,"2 adults (both working), 2 children",2,3739.833,205.163
+Collin,31-33,Manufacturing,Not Hispanic,11742.75,1 adult,1,1733.275,677.489
+Collin,31-33,Manufacturing,Not Hispanic,11742.75,1 adult,2,3466.549,338.745
+Collin,31-33,Manufacturing,Not Hispanic,11742.75,"1 adult, 2 children",1,3105.109,378.175
+Collin,31-33,Manufacturing,Not Hispanic,11742.75,"1 adult, 2 children",2,6210.218,189.088
+Collin,31-33,Manufacturing,Not Hispanic,11742.75,"2 adults (1 working), 2 children",1,3739.833,313.991
+Collin,31-33,Manufacturing,Not Hispanic,11742.75,"2 adults (1 working), 2 children",2,7479.667,156.996
+Collin,31-33,Manufacturing,Not Hispanic,11742.75,"2 adults (both working), 2 children",1,1869.917,627.983
+Collin,31-33,Manufacturing,Not Hispanic,11742.75,"2 adults (both working), 2 children",2,3739.833,313.991
+Denton,31-33,Manufacturing,Hispanic,6409.75,1 adult,1,1733.275,369.806
+Denton,31-33,Manufacturing,Hispanic,6409.75,1 adult,2,3466.549,184.903
+Denton,31-33,Manufacturing,Hispanic,6409.75,"1 adult, 2 children",1,3105.109,206.426
+Denton,31-33,Manufacturing,Hispanic,6409.75,"1 adult, 2 children",2,6210.218,103.213
+Denton,31-33,Manufacturing,Hispanic,6409.75,"2 adults (1 working), 2 children",1,3739.833,171.391
+Denton,31-33,Manufacturing,Hispanic,6409.75,"2 adults (1 working), 2 children",2,7479.667,85.696
+Denton,31-33,Manufacturing,Hispanic,6409.75,"2 adults (both working), 2 children",1,1869.917,342.783
+Denton,31-33,Manufacturing,Hispanic,6409.75,"2 adults (both working), 2 children",2,3739.833,171.391
+Denton,31-33,Manufacturing,Not Hispanic,8334.0,1 adult,1,1733.275,480.824
+Denton,31-33,Manufacturing,Not Hispanic,8334.0,1 adult,2,3466.549,240.412
+Denton,31-33,Manufacturing,Not Hispanic,8334.0,"1 adult, 2 children",1,3105.109,268.396
+Denton,31-33,Manufacturing,Not Hispanic,8334.0,"1 adult, 2 children",2,6210.218,134.198
+Denton,31-33,Manufacturing,Not Hispanic,8334.0,"2 adults (1 working), 2 children",1,3739.833,222.844
+Denton,31-33,Manufacturing,Not Hispanic,8334.0,"2 adults (1 working), 2 children",2,7479.667,111.422
+Denton,31-33,Manufacturing,Not Hispanic,8334.0,"2 adults (both working), 2 children",1,1869.917,445.688
+Denton,31-33,Manufacturing,Not Hispanic,8334.0,"2 adults (both working), 2 children",2,3739.833,222.844
+Fort Bend,31-33,Manufacturing,Hispanic,6043.25,1 adult,1,1625.558,371.765
+Fort Bend,31-33,Manufacturing,Hispanic,6043.25,1 adult,2,3251.116,185.882
+Fort Bend,31-33,Manufacturing,Hispanic,6043.25,"1 adult, 2 children",1,2912.138,207.519
+Fort Bend,31-33,Manufacturing,Hispanic,6043.25,"1 adult, 2 children",2,5824.276,103.76
+Fort Bend,31-33,Manufacturing,Hispanic,6043.25,"2 adults (1 working), 2 children",1,3507.417,172.299
+Fort Bend,31-33,Manufacturing,Hispanic,6043.25,"2 adults (1 working), 2 children",2,7014.833,86.15
+Fort Bend,31-33,Manufacturing,Hispanic,6043.25,"2 adults (both working), 2 children",1,1753.708,344.598
+Fort Bend,31-33,Manufacturing,Hispanic,6043.25,"2 adults (both working), 2 children",2,3507.417,172.299
+Fort Bend,31-33,Manufacturing,Not Hispanic,8393.75,1 adult,1,1625.558,516.361
+Fort Bend,31-33,Manufacturing,Not Hispanic,8393.75,1 adult,2,3251.116,258.181
+Fort Bend,31-33,Manufacturing,Not Hispanic,8393.75,"1 adult, 2 children",1,2912.138,288.233
+Fort Bend,31-33,Manufacturing,Not Hispanic,8393.75,"1 adult, 2 children",2,5824.276,144.117
+Fort Bend,31-33,Manufacturing,Not Hispanic,8393.75,"2 adults (1 working), 2 children",1,3507.417,239.314
+Fort Bend,31-33,Manufacturing,Not Hispanic,8393.75,"2 adults (1 working), 2 children",2,7014.833,119.657
+Fort Bend,31-33,Manufacturing,Not Hispanic,8393.75,"2 adults (both working), 2 children",1,1753.708,478.629
+Fort Bend,31-33,Manufacturing,Not Hispanic,8393.75,"2 adults (both working), 2 children",2,3507.417,239.314
+Hidalgo,31-33,Manufacturing,Hispanic,4528.25,1 adult,1,1383.669,327.264
+Hidalgo,31-33,Manufacturing,Hispanic,4528.25,1 adult,2,2767.338,163.632
+Hidalgo,31-33,Manufacturing,Hispanic,4528.25,"1 adult, 2 children",1,2478.801,182.679
+Hidalgo,31-33,Manufacturing,Hispanic,4528.25,"1 adult, 2 children",2,4957.602,91.34
+Hidalgo,31-33,Manufacturing,Hispanic,4528.25,"2 adults (1 working), 2 children",1,2985.5,151.675
+Hidalgo,31-33,Manufacturing,Hispanic,4528.25,"2 adults (1 working), 2 children",2,5971.0,75.837
+Hidalgo,31-33,Manufacturing,Hispanic,4528.25,"2 adults (both working), 2 children",1,1492.75,303.35
+Hidalgo,31-33,Manufacturing,Hispanic,4528.25,"2 adults (both working), 2 children",2,2985.5,151.675
+Hidalgo,31-33,Manufacturing,Not Hispanic,5734.5,1 adult,1,1383.669,414.442
+Hidalgo,31-33,Manufacturing,Not Hispanic,5734.5,1 adult,2,2767.338,207.221
+Hidalgo,31-33,Manufacturing,Not Hispanic,5734.5,"1 adult, 2 children",1,2478.801,231.342
+Hidalgo,31-33,Manufacturing,Not Hispanic,5734.5,"1 adult, 2 children",2,4957.602,115.671
+Hidalgo,31-33,Manufacturing,Not Hispanic,5734.5,"2 adults (1 working), 2 children",1,2985.5,192.078
+Hidalgo,31-33,Manufacturing,Not Hispanic,5734.5,"2 adults (1 working), 2 children",2,5971.0,96.039
+Hidalgo,31-33,Manufacturing,Not Hispanic,5734.5,"2 adults (both working), 2 children",1,1492.75,384.157
+Hidalgo,31-33,Manufacturing,Not Hispanic,5734.5,"2 adults (both working), 2 children",2,2985.5,192.078
+Montgomery,31-33,Manufacturing,Hispanic,6519.0,1 adult,1,1625.558,401.032
+Montgomery,31-33,Manufacturing,Hispanic,6519.0,1 adult,2,3251.116,200.516
+Montgomery,31-33,Manufacturing,Hispanic,6519.0,"1 adult, 2 children",1,2912.138,223.856
+Montgomery,31-33,Manufacturing,Hispanic,6519.0,"1 adult, 2 children",2,5824.276,111.928
+Montgomery,31-33,Manufacturing,Hispanic,6519.0,"2 adults (1 working), 2 children",1,3507.417,185.863
+Montgomery,31-33,Manufacturing,Hispanic,6519.0,"2 adults (1 working), 2 children",2,7014.833,92.932
+Montgomery,31-33,Manufacturing,Hispanic,6519.0,"2 adults (both working), 2 children",1,1753.708,371.727
+Montgomery,31-33,Manufacturing,Hispanic,6519.0,"2 adults (both working), 2 children",2,3507.417,185.863
+Montgomery,31-33,Manufacturing,Not Hispanic,9326.75,1 adult,1,1625.558,573.757
+Montgomery,31-33,Manufacturing,Not Hispanic,9326.75,1 adult,2,3251.116,286.878
+Montgomery,31-33,Manufacturing,Not Hispanic,9326.75,"1 adult, 2 children",1,2912.138,320.272
+Montgomery,31-33,Manufacturing,Not Hispanic,9326.75,"1 adult, 2 children",2,5824.276,160.136
+Montgomery,31-33,Manufacturing,Not Hispanic,9326.75,"2 adults (1 working), 2 children",1,3507.417,265.915
+Montgomery,31-33,Manufacturing,Not Hispanic,9326.75,"2 adults (1 working), 2 children",2,7014.833,132.958
+Montgomery,31-33,Manufacturing,Not Hispanic,9326.75,"2 adults (both working), 2 children",1,1753.708,531.83
+Montgomery,31-33,Manufacturing,Not Hispanic,9326.75,"2 adults (both working), 2 children",2,3507.417,265.915
+Williamson,31-33,Manufacturing,Hispanic,7690.25,1 adult,1,1813.917,423.958
+Williamson,31-33,Manufacturing,Hispanic,7690.25,1 adult,2,3627.834,211.979
+Williamson,31-33,Manufacturing,Hispanic,7690.25,"1 adult, 2 children",1,3249.578,236.654
+Williamson,31-33,Manufacturing,Hispanic,7690.25,"1 adult, 2 children",2,6499.156,118.327
+Williamson,31-33,Manufacturing,Hispanic,7690.25,"2 adults (1 working), 2 children",1,3913.833,196.489
+Williamson,31-33,Manufacturing,Hispanic,7690.25,"2 adults (1 working), 2 children",2,7827.667,98.244
+Williamson,31-33,Manufacturing,Hispanic,7690.25,"2 adults (both working), 2 children",1,1956.917,392.978
+Williamson,31-33,Manufacturing,Hispanic,7690.25,"2 adults (both working), 2 children",2,3913.833,196.489
+Williamson,31-33,Manufacturing,Not Hispanic,12559.75,1 adult,1,1813.917,692.41
+Williamson,31-33,Manufacturing,Not Hispanic,12559.75,1 adult,2,3627.834,346.205
+Williamson,31-33,Manufacturing,Not Hispanic,12559.75,"1 adult, 2 children",1,3249.578,386.504
+Williamson,31-33,Manufacturing,Not Hispanic,12559.75,"1 adult, 2 children",2,6499.156,193.252
+Williamson,31-33,Manufacturing,Not Hispanic,12559.75,"2 adults (1 working), 2 children",1,3913.833,320.907
+Williamson,31-33,Manufacturing,Not Hispanic,12559.75,"2 adults (1 working), 2 children",2,7827.667,160.453
+Williamson,31-33,Manufacturing,Not Hispanic,12559.75,"2 adults (both working), 2 children",1,1956.917,641.813
+Williamson,31-33,Manufacturing,Not Hispanic,12559.75,"2 adults (both working), 2 children",2,3913.833,320.907
+Webb,31-33,Manufacturing,Hispanic,4831.25,1 adult,1,1407.228,343.317
+Webb,31-33,Manufacturing,Hispanic,4831.25,1 adult,2,2814.457,171.658
+Webb,31-33,Manufacturing,Hispanic,4831.25,"1 adult, 2 children",1,2521.007,191.64
+Webb,31-33,Manufacturing,Hispanic,4831.25,"1 adult, 2 children",2,5042.014,95.82
+Webb,31-33,Manufacturing,Hispanic,4831.25,"2 adults (1 working), 2 children",1,3036.333,159.115
+Webb,31-33,Manufacturing,Hispanic,4831.25,"2 adults (1 working), 2 children",2,6072.667,79.557
+Webb,31-33,Manufacturing,Hispanic,4831.25,"2 adults (both working), 2 children",1,1518.167,318.229
+Webb,31-33,Manufacturing,Hispanic,4831.25,"2 adults (both working), 2 children",2,3036.333,159.115
+Webb,31-33,Manufacturing,Not Hispanic,5202.0,1 adult,1,1407.228,369.663
+Webb,31-33,Manufacturing,Not Hispanic,5202.0,1 adult,2,2814.457,184.831
+Webb,31-33,Manufacturing,Not Hispanic,5202.0,"1 adult, 2 children",1,2521.007,206.346
+Webb,31-33,Manufacturing,Not Hispanic,5202.0,"1 adult, 2 children",2,5042.014,103.173
+Webb,31-33,Manufacturing,Not Hispanic,5202.0,"2 adults (1 working), 2 children",1,3036.333,171.325
+Webb,31-33,Manufacturing,Not Hispanic,5202.0,"2 adults (1 working), 2 children",2,6072.667,85.663
+Webb,31-33,Manufacturing,Not Hispanic,5202.0,"2 adults (both working), 2 children",1,1518.167,342.65
+Webb,31-33,Manufacturing,Not Hispanic,5202.0,"2 adults (both working), 2 children",2,3036.333,171.325
+Cameron,31-33,Manufacturing,Hispanic,4230.0,1 adult,1,1349.45,313.461
+Cameron,31-33,Manufacturing,Hispanic,4230.0,1 adult,2,2698.9,156.731
+Cameron,31-33,Manufacturing,Hispanic,4230.0,"1 adult, 2 children",1,2417.499,174.974
+Cameron,31-33,Manufacturing,Hispanic,4230.0,"1 adult, 2 children",2,4834.998,87.487
+Cameron,31-33,Manufacturing,Hispanic,4230.0,"2 adults (1 working), 2 children",1,2911.667,145.278
+Cameron,31-33,Manufacturing,Hispanic,4230.0,"2 adults (1 working), 2 children",2,5823.333,72.639
+Cameron,31-33,Manufacturing,Hispanic,4230.0,"2 adults (both working), 2 children",1,1455.833,290.555
+Cameron,31-33,Manufacturing,Hispanic,4230.0,"2 adults (both working), 2 children",2,2911.667,145.278
+Cameron,31-33,Manufacturing,Not Hispanic,6951.5,1 adult,1,1349.45,515.136
+Cameron,31-33,Manufacturing,Not Hispanic,6951.5,1 adult,2,2698.9,257.568
+Cameron,31-33,Manufacturing,Not Hispanic,6951.5,"1 adult, 2 children",1,2417.499,287.549
+Cameron,31-33,Manufacturing,Not Hispanic,6951.5,"1 adult, 2 children",2,4834.998,143.775
+Cameron,31-33,Manufacturing,Not Hispanic,6951.5,"2 adults (1 working), 2 children",1,2911.667,238.746
+Cameron,31-33,Manufacturing,Not Hispanic,6951.5,"2 adults (1 working), 2 children",2,5823.333,119.373
+Cameron,31-33,Manufacturing,Not Hispanic,6951.5,"2 adults (both working), 2 children",1,1455.833,477.493
+Cameron,31-33,Manufacturing,Not Hispanic,6951.5,"2 adults (both working), 2 children",2,2911.667,238.746
+El Paso,54,"Professional, scientific and technical services",Hispanic,5326.5,1 adult,1,1420.785,374.898
+El Paso,54,"Professional, scientific and technical services",Hispanic,5326.5,1 adult,2,2841.569,187.449
+El Paso,54,"Professional, scientific and technical services",Hispanic,5326.5,"1 adult, 2 children",1,2545.293,209.269
+El Paso,54,"Professional, scientific and technical services",Hispanic,5326.5,"1 adult, 2 children",2,5090.585,104.634
+El Paso,54,"Professional, scientific and technical services",Hispanic,5326.5,"2 adults (1 working), 2 children",1,3065.583,173.752
+El Paso,54,"Professional, scientific and technical services",Hispanic,5326.5,"2 adults (1 working), 2 children",2,6131.167,86.876
+El Paso,54,"Professional, scientific and technical services",Hispanic,5326.5,"2 adults (both working), 2 children",1,1532.792,347.503
+El Paso,54,"Professional, scientific and technical services",Hispanic,5326.5,"2 adults (both working), 2 children",2,3065.583,173.752
+El Paso,54,"Professional, scientific and technical services",Not Hispanic,8207.25,1 adult,1,1420.785,577.656
+El Paso,54,"Professional, scientific and technical services",Not Hispanic,8207.25,1 adult,2,2841.569,288.828
+El Paso,54,"Professional, scientific and technical services",Not Hispanic,8207.25,"1 adult, 2 children",1,2545.293,322.448
+El Paso,54,"Professional, scientific and technical services",Not Hispanic,8207.25,"1 adult, 2 children",2,5090.585,161.224
+El Paso,54,"Professional, scientific and technical services",Not Hispanic,8207.25,"2 adults (1 working), 2 children",1,3065.583,267.722
+El Paso,54,"Professional, scientific and technical services",Not Hispanic,8207.25,"2 adults (1 working), 2 children",2,6131.167,133.861
+El Paso,54,"Professional, scientific and technical services",Not Hispanic,8207.25,"2 adults (both working), 2 children",1,1532.792,535.445
+El Paso,54,"Professional, scientific and technical services",Not Hispanic,8207.25,"2 adults (both working), 2 children",2,3065.583,267.722
+Harris,54,"Professional, scientific and technical services",Hispanic,8152.25,1 adult,1,1625.558,501.505
+Harris,54,"Professional, scientific and technical services",Hispanic,8152.25,1 adult,2,3251.116,250.752
+Harris,54,"Professional, scientific and technical services",Hispanic,8152.25,"1 adult, 2 children",1,2912.138,279.94
+Harris,54,"Professional, scientific and technical services",Hispanic,8152.25,"1 adult, 2 children",2,5824.276,139.97
+Harris,54,"Professional, scientific and technical services",Hispanic,8152.25,"2 adults (1 working), 2 children",1,3507.417,232.429
+Harris,54,"Professional, scientific and technical services",Hispanic,8152.25,"2 adults (1 working), 2 children",2,7014.833,116.214
+Harris,54,"Professional, scientific and technical services",Hispanic,8152.25,"2 adults (both working), 2 children",1,1753.708,464.858
+Harris,54,"Professional, scientific and technical services",Hispanic,8152.25,"2 adults (both working), 2 children",2,3507.417,232.429
+Harris,54,"Professional, scientific and technical services",Not Hispanic,12332.25,1 adult,1,1625.558,758.647
+Harris,54,"Professional, scientific and technical services",Not Hispanic,12332.25,1 adult,2,3251.116,379.324
+Harris,54,"Professional, scientific and technical services",Not Hispanic,12332.25,"1 adult, 2 children",1,2912.138,423.478
+Harris,54,"Professional, scientific and technical services",Not Hispanic,12332.25,"1 adult, 2 children",2,5824.276,211.739
+Harris,54,"Professional, scientific and technical services",Not Hispanic,12332.25,"2 adults (1 working), 2 children",1,3507.417,351.605
+Harris,54,"Professional, scientific and technical services",Not Hispanic,12332.25,"2 adults (1 working), 2 children",2,7014.833,175.802
+Harris,54,"Professional, scientific and technical services",Not Hispanic,12332.25,"2 adults (both working), 2 children",1,1753.708,703.21
+Harris,54,"Professional, scientific and technical services",Not Hispanic,12332.25,"2 adults (both working), 2 children",2,3507.417,351.605
+Dallas,54,"Professional, scientific and technical services",Hispanic,8260.0,1 adult,1,1733.275,476.555
+Dallas,54,"Professional, scientific and technical services",Hispanic,8260.0,1 adult,2,3466.549,238.277
+Dallas,54,"Professional, scientific and technical services",Hispanic,8260.0,"1 adult, 2 children",1,3105.109,266.013
+Dallas,54,"Professional, scientific and technical services",Hispanic,8260.0,"1 adult, 2 children",2,6210.218,133.007
+Dallas,54,"Professional, scientific and technical services",Hispanic,8260.0,"2 adults (1 working), 2 children",1,3739.833,220.865
+Dallas,54,"Professional, scientific and technical services",Hispanic,8260.0,"2 adults (1 working), 2 children",2,7479.667,110.433
+Dallas,54,"Professional, scientific and technical services",Hispanic,8260.0,"2 adults (both working), 2 children",1,1869.917,441.731
+Dallas,54,"Professional, scientific and technical services",Hispanic,8260.0,"2 adults (both working), 2 children",2,3739.833,220.865
+Dallas,54,"Professional, scientific and technical services",Not Hispanic,12474.25,1 adult,1,1733.275,719.693
+Dallas,54,"Professional, scientific and technical services",Not Hispanic,12474.25,1 adult,2,3466.549,359.846
+Dallas,54,"Professional, scientific and technical services",Not Hispanic,12474.25,"1 adult, 2 children",1,3105.109,401.733
+Dallas,54,"Professional, scientific and technical services",Not Hispanic,12474.25,"1 adult, 2 children",2,6210.218,200.867
+Dallas,54,"Professional, scientific and technical services",Not Hispanic,12474.25,"2 adults (1 working), 2 children",1,3739.833,333.551
+Dallas,54,"Professional, scientific and technical services",Not Hispanic,12474.25,"2 adults (1 working), 2 children",2,7479.667,166.775
+Dallas,54,"Professional, scientific and technical services",Not Hispanic,12474.25,"2 adults (both working), 2 children",1,1869.917,667.102
+Dallas,54,"Professional, scientific and technical services",Not Hispanic,12474.25,"2 adults (both working), 2 children",2,3739.833,333.551
+Tarrant,54,"Professional, scientific and technical services",Hispanic,6964.25,1 adult,1,1733.275,401.797
+Tarrant,54,"Professional, scientific and technical services",Hispanic,6964.25,1 adult,2,3466.549,200.899
+Tarrant,54,"Professional, scientific and technical services",Hispanic,6964.25,"1 adult, 2 children",1,3105.109,224.284
+Tarrant,54,"Professional, scientific and technical services",Hispanic,6964.25,"1 adult, 2 children",2,6210.218,112.142
+Tarrant,54,"Professional, scientific and technical services",Hispanic,6964.25,"2 adults (1 working), 2 children",1,3739.833,186.218
+Tarrant,54,"Professional, scientific and technical services",Hispanic,6964.25,"2 adults (1 working), 2 children",2,7479.667,93.109
+Tarrant,54,"Professional, scientific and technical services",Hispanic,6964.25,"2 adults (both working), 2 children",1,1869.917,372.436
+Tarrant,54,"Professional, scientific and technical services",Hispanic,6964.25,"2 adults (both working), 2 children",2,3739.833,186.218
+Tarrant,54,"Professional, scientific and technical services",Not Hispanic,10217.75,1 adult,1,1733.275,589.506
+Tarrant,54,"Professional, scientific and technical services",Not Hispanic,10217.75,1 adult,2,3466.549,294.753
+Tarrant,54,"Professional, scientific and technical services",Not Hispanic,10217.75,"1 adult, 2 children",1,3105.109,329.063
+Tarrant,54,"Professional, scientific and technical services",Not Hispanic,10217.75,"1 adult, 2 children",2,6210.218,164.531
+Tarrant,54,"Professional, scientific and technical services",Not Hispanic,10217.75,"2 adults (1 working), 2 children",1,3739.833,273.214
+Tarrant,54,"Professional, scientific and technical services",Not Hispanic,10217.75,"2 adults (1 working), 2 children",2,7479.667,136.607
+Tarrant,54,"Professional, scientific and technical services",Not Hispanic,10217.75,"2 adults (both working), 2 children",1,1869.917,546.428
+Tarrant,54,"Professional, scientific and technical services",Not Hispanic,10217.75,"2 adults (both working), 2 children",2,3739.833,273.214
+Bexar,54,"Professional, scientific and technical services",Hispanic,6471.25,1 adult,1,1602.732,403.764
+Bexar,54,"Professional, scientific and technical services",Hispanic,6471.25,1 adult,2,3205.465,201.882
+Bexar,54,"Professional, scientific and technical services",Hispanic,6471.25,"1 adult, 2 children",1,2871.247,225.381
+Bexar,54,"Professional, scientific and technical services",Hispanic,6471.25,"1 adult, 2 children",2,5742.494,112.691
+Bexar,54,"Professional, scientific and technical services",Hispanic,6471.25,"2 adults (1 working), 2 children",1,3458.167,187.13
+Bexar,54,"Professional, scientific and technical services",Hispanic,6471.25,"2 adults (1 working), 2 children",2,6916.333,93.565
+Bexar,54,"Professional, scientific and technical services",Hispanic,6471.25,"2 adults (both working), 2 children",1,1729.083,374.259
+Bexar,54,"Professional, scientific and technical services",Hispanic,6471.25,"2 adults (both working), 2 children",2,3458.167,187.13
+Bexar,54,"Professional, scientific and technical services",Not Hispanic,9349.5,1 adult,1,1602.732,583.348
+Bexar,54,"Professional, scientific and technical services",Not Hispanic,9349.5,1 adult,2,3205.465,291.674
+Bexar,54,"Professional, scientific and technical services",Not Hispanic,9349.5,"1 adult, 2 children",1,2871.247,325.625
+Bexar,54,"Professional, scientific and technical services",Not Hispanic,9349.5,"1 adult, 2 children",2,5742.494,162.813
+Bexar,54,"Professional, scientific and technical services",Not Hispanic,9349.5,"2 adults (1 working), 2 children",1,3458.167,270.36
+Bexar,54,"Professional, scientific and technical services",Not Hispanic,9349.5,"2 adults (1 working), 2 children",2,6916.333,135.18
+Bexar,54,"Professional, scientific and technical services",Not Hispanic,9349.5,"2 adults (both working), 2 children",1,1729.083,540.72
+Bexar,54,"Professional, scientific and technical services",Not Hispanic,9349.5,"2 adults (both working), 2 children",2,3458.167,270.36
+Travis,54,"Professional, scientific and technical services",Hispanic,9387.0,1 adult,1,1813.917,517.499
+Travis,54,"Professional, scientific and technical services",Hispanic,9387.0,1 adult,2,3627.834,258.749
+Travis,54,"Professional, scientific and technical services",Hispanic,9387.0,"1 adult, 2 children",1,3249.578,288.868
+Travis,54,"Professional, scientific and technical services",Hispanic,9387.0,"1 adult, 2 children",2,6499.156,144.434
+Travis,54,"Professional, scientific and technical services",Hispanic,9387.0,"2 adults (1 working), 2 children",1,3913.833,239.842
+Travis,54,"Professional, scientific and technical services",Hispanic,9387.0,"2 adults (1 working), 2 children",2,7827.667,119.921
+Travis,54,"Professional, scientific and technical services",Hispanic,9387.0,"2 adults (both working), 2 children",1,1956.917,479.683
+Travis,54,"Professional, scientific and technical services",Hispanic,9387.0,"2 adults (both working), 2 children",2,3913.833,239.842
+Travis,54,"Professional, scientific and technical services",Not Hispanic,15551.0,1 adult,1,1813.917,857.316
+Travis,54,"Professional, scientific and technical services",Not Hispanic,15551.0,1 adult,2,3627.834,428.658
+Travis,54,"Professional, scientific and technical services",Not Hispanic,15551.0,"1 adult, 2 children",1,3249.578,478.554
+Travis,54,"Professional, scientific and technical services",Not Hispanic,15551.0,"1 adult, 2 children",2,6499.156,239.277
+Travis,54,"Professional, scientific and technical services",Not Hispanic,15551.0,"2 adults (1 working), 2 children",1,3913.833,397.334
+Travis,54,"Professional, scientific and technical services",Not Hispanic,15551.0,"2 adults (1 working), 2 children",2,7827.667,198.667
+Travis,54,"Professional, scientific and technical services",Not Hispanic,15551.0,"2 adults (both working), 2 children",1,1956.917,794.668
+Travis,54,"Professional, scientific and technical services",Not Hispanic,15551.0,"2 adults (both working), 2 children",2,3913.833,397.334
+Collin,54,"Professional, scientific and technical services",Hispanic,7879.25,1 adult,1,1733.275,454.588
+Collin,54,"Professional, scientific and technical services",Hispanic,7879.25,1 adult,2,3466.549,227.294
+Collin,54,"Professional, scientific and technical services",Hispanic,7879.25,"1 adult, 2 children",1,3105.109,253.751
+Collin,54,"Professional, scientific and technical services",Hispanic,7879.25,"1 adult, 2 children",2,6210.218,126.876
+Collin,54,"Professional, scientific and technical services",Hispanic,7879.25,"2 adults (1 working), 2 children",1,3739.833,210.685
+Collin,54,"Professional, scientific and technical services",Hispanic,7879.25,"2 adults (1 working), 2 children",2,7479.667,105.342
+Collin,54,"Professional, scientific and technical services",Hispanic,7879.25,"2 adults (both working), 2 children",1,1869.917,421.369
+Collin,54,"Professional, scientific and technical services",Hispanic,7879.25,"2 adults (both working), 2 children",2,3739.833,210.685
+Collin,54,"Professional, scientific and technical services",Not Hispanic,11119.5,1 adult,1,1733.275,641.531
+Collin,54,"Professional, scientific and technical services",Not Hispanic,11119.5,1 adult,2,3466.549,320.766
+Collin,54,"Professional, scientific and technical services",Not Hispanic,11119.5,"1 adult, 2 children",1,3105.109,358.103
+Collin,54,"Professional, scientific and technical services",Not Hispanic,11119.5,"1 adult, 2 children",2,6210.218,179.052
+Collin,54,"Professional, scientific and technical services",Not Hispanic,11119.5,"2 adults (1 working), 2 children",1,3739.833,297.326
+Collin,54,"Professional, scientific and technical services",Not Hispanic,11119.5,"2 adults (1 working), 2 children",2,7479.667,148.663
+Collin,54,"Professional, scientific and technical services",Not Hispanic,11119.5,"2 adults (both working), 2 children",1,1869.917,594.652
+Collin,54,"Professional, scientific and technical services",Not Hispanic,11119.5,"2 adults (both working), 2 children",2,3739.833,297.326
+Denton,54,"Professional, scientific and technical services",Hispanic,6277.75,1 adult,1,1733.275,362.19
+Denton,54,"Professional, scientific and technical services",Hispanic,6277.75,1 adult,2,3466.549,181.095
+Denton,54,"Professional, scientific and technical services",Hispanic,6277.75,"1 adult, 2 children",1,3105.109,202.175
+Denton,54,"Professional, scientific and technical services",Hispanic,6277.75,"1 adult, 2 children",2,6210.218,101.087
+Denton,54,"Professional, scientific and technical services",Hispanic,6277.75,"2 adults (1 working), 2 children",1,3739.833,167.862
+Denton,54,"Professional, scientific and technical services",Hispanic,6277.75,"2 adults (1 working), 2 children",2,7479.667,83.931
+Denton,54,"Professional, scientific and technical services",Hispanic,6277.75,"2 adults (both working), 2 children",1,1869.917,335.724
+Denton,54,"Professional, scientific and technical services",Hispanic,6277.75,"2 adults (both working), 2 children",2,3739.833,167.862
+Denton,54,"Professional, scientific and technical services",Not Hispanic,8759.5,1 adult,1,1733.275,505.373
+Denton,54,"Professional, scientific and technical services",Not Hispanic,8759.5,1 adult,2,3466.549,252.686
+Denton,54,"Professional, scientific and technical services",Not Hispanic,8759.5,"1 adult, 2 children",1,3105.109,282.1
+Denton,54,"Professional, scientific and technical services",Not Hispanic,8759.5,"1 adult, 2 children",2,6210.218,141.05
+Denton,54,"Professional, scientific and technical services",Not Hispanic,8759.5,"2 adults (1 working), 2 children",1,3739.833,234.222
+Denton,54,"Professional, scientific and technical services",Not Hispanic,8759.5,"2 adults (1 working), 2 children",2,7479.667,117.111
+Denton,54,"Professional, scientific and technical services",Not Hispanic,8759.5,"2 adults (both working), 2 children",1,1869.917,468.443
+Denton,54,"Professional, scientific and technical services",Not Hispanic,8759.5,"2 adults (both working), 2 children",2,3739.833,234.222
+Fort Bend,54,"Professional, scientific and technical services",Hispanic,6368.25,1 adult,1,1625.558,391.758
+Fort Bend,54,"Professional, scientific and technical services",Hispanic,6368.25,1 adult,2,3251.116,195.879
+Fort Bend,54,"Professional, scientific and technical services",Hispanic,6368.25,"1 adult, 2 children",1,2912.138,218.68
+Fort Bend,54,"Professional, scientific and technical services",Hispanic,6368.25,"1 adult, 2 children",2,5824.276,109.34
+Fort Bend,54,"Professional, scientific and technical services",Hispanic,6368.25,"2 adults (1 working), 2 children",1,3507.417,181.565
+Fort Bend,54,"Professional, scientific and technical services",Hispanic,6368.25,"2 adults (1 working), 2 children",2,7014.833,90.783
+Fort Bend,54,"Professional, scientific and technical services",Hispanic,6368.25,"2 adults (both working), 2 children",1,1753.708,363.131
+Fort Bend,54,"Professional, scientific and technical services",Hispanic,6368.25,"2 adults (both working), 2 children",2,3507.417,181.565
+Fort Bend,54,"Professional, scientific and technical services",Not Hispanic,9043.5,1 adult,1,1625.558,556.332
+Fort Bend,54,"Professional, scientific and technical services",Not Hispanic,9043.5,1 adult,2,3251.116,278.166
+Fort Bend,54,"Professional, scientific and technical services",Not Hispanic,9043.5,"1 adult, 2 children",1,2912.138,310.545
+Fort Bend,54,"Professional, scientific and technical services",Not Hispanic,9043.5,"1 adult, 2 children",2,5824.276,155.273
+Fort Bend,54,"Professional, scientific and technical services",Not Hispanic,9043.5,"2 adults (1 working), 2 children",1,3507.417,257.839
+Fort Bend,54,"Professional, scientific and technical services",Not Hispanic,9043.5,"2 adults (1 working), 2 children",2,7014.833,128.92
+Fort Bend,54,"Professional, scientific and technical services",Not Hispanic,9043.5,"2 adults (both working), 2 children",1,1753.708,515.679
+Fort Bend,54,"Professional, scientific and technical services",Not Hispanic,9043.5,"2 adults (both working), 2 children",2,3507.417,257.839
+Hidalgo,54,"Professional, scientific and technical services",Hispanic,4685.5,1 adult,1,1383.669,338.629
+Hidalgo,54,"Professional, scientific and technical services",Hispanic,4685.5,1 adult,2,2767.338,169.314
+Hidalgo,54,"Professional, scientific and technical services",Hispanic,4685.5,"1 adult, 2 children",1,2478.801,189.023
+Hidalgo,54,"Professional, scientific and technical services",Hispanic,4685.5,"1 adult, 2 children",2,4957.602,94.511
+Hidalgo,54,"Professional, scientific and technical services",Hispanic,4685.5,"2 adults (1 working), 2 children",1,2985.5,156.942
+Hidalgo,54,"Professional, scientific and technical services",Hispanic,4685.5,"2 adults (1 working), 2 children",2,5971.0,78.471
+Hidalgo,54,"Professional, scientific and technical services",Hispanic,4685.5,"2 adults (both working), 2 children",1,1492.75,313.884
+Hidalgo,54,"Professional, scientific and technical services",Hispanic,4685.5,"2 adults (both working), 2 children",2,2985.5,156.942
+Hidalgo,54,"Professional, scientific and technical services",Not Hispanic,6889.75,1 adult,1,1383.669,497.933
+Hidalgo,54,"Professional, scientific and technical services",Not Hispanic,6889.75,1 adult,2,2767.338,248.967
+Hidalgo,54,"Professional, scientific and technical services",Not Hispanic,6889.75,"1 adult, 2 children",1,2478.801,277.947
+Hidalgo,54,"Professional, scientific and technical services",Not Hispanic,6889.75,"1 adult, 2 children",2,4957.602,138.973
+Hidalgo,54,"Professional, scientific and technical services",Not Hispanic,6889.75,"2 adults (1 working), 2 children",1,2985.5,230.774
+Hidalgo,54,"Professional, scientific and technical services",Not Hispanic,6889.75,"2 adults (1 working), 2 children",2,5971.0,115.387
+Hidalgo,54,"Professional, scientific and technical services",Not Hispanic,6889.75,"2 adults (both working), 2 children",1,1492.75,461.547
+Hidalgo,54,"Professional, scientific and technical services",Not Hispanic,6889.75,"2 adults (both working), 2 children",2,2985.5,230.774
+Montgomery,54,"Professional, scientific and technical services",Hispanic,6815.25,1 adult,1,1625.558,419.256
+Montgomery,54,"Professional, scientific and technical services",Hispanic,6815.25,1 adult,2,3251.116,209.628
+Montgomery,54,"Professional, scientific and technical services",Hispanic,6815.25,"1 adult, 2 children",1,2912.138,234.029
+Montgomery,54,"Professional, scientific and technical services",Hispanic,6815.25,"1 adult, 2 children",2,5824.276,117.015
+Montgomery,54,"Professional, scientific and technical services",Hispanic,6815.25,"2 adults (1 working), 2 children",1,3507.417,194.31
+Montgomery,54,"Professional, scientific and technical services",Hispanic,6815.25,"2 adults (1 working), 2 children",2,7014.833,97.155
+Montgomery,54,"Professional, scientific and technical services",Hispanic,6815.25,"2 adults (both working), 2 children",1,1753.708,388.619
+Montgomery,54,"Professional, scientific and technical services",Hispanic,6815.25,"2 adults (both working), 2 children",2,3507.417,194.31
+Montgomery,54,"Professional, scientific and technical services",Not Hispanic,9173.5,1 adult,1,1625.558,564.329
+Montgomery,54,"Professional, scientific and technical services",Not Hispanic,9173.5,1 adult,2,3251.116,282.165
+Montgomery,54,"Professional, scientific and technical services",Not Hispanic,9173.5,"1 adult, 2 children",1,2912.138,315.009
+Montgomery,54,"Professional, scientific and technical services",Not Hispanic,9173.5,"1 adult, 2 children",2,5824.276,157.505
+Montgomery,54,"Professional, scientific and technical services",Not Hispanic,9173.5,"2 adults (1 working), 2 children",1,3507.417,261.546
+Montgomery,54,"Professional, scientific and technical services",Not Hispanic,9173.5,"2 adults (1 working), 2 children",2,7014.833,130.773
+Montgomery,54,"Professional, scientific and technical services",Not Hispanic,9173.5,"2 adults (both working), 2 children",1,1753.708,523.092
+Montgomery,54,"Professional, scientific and technical services",Not Hispanic,9173.5,"2 adults (both working), 2 children",2,3507.417,261.546
+Williamson,54,"Professional, scientific and technical services",Hispanic,8887.0,1 adult,1,1813.917,489.934
+Williamson,54,"Professional, scientific and technical services",Hispanic,8887.0,1 adult,2,3627.834,244.967
+Williamson,54,"Professional, scientific and technical services",Hispanic,8887.0,"1 adult, 2 children",1,3249.578,273.482
+Williamson,54,"Professional, scientific and technical services",Hispanic,8887.0,"1 adult, 2 children",2,6499.156,136.741
+Williamson,54,"Professional, scientific and technical services",Hispanic,8887.0,"2 adults (1 working), 2 children",1,3913.833,227.066
+Williamson,54,"Professional, scientific and technical services",Hispanic,8887.0,"2 adults (1 working), 2 children",2,7827.667,113.533
+Williamson,54,"Professional, scientific and technical services",Hispanic,8887.0,"2 adults (both working), 2 children",1,1956.917,454.133
+Williamson,54,"Professional, scientific and technical services",Hispanic,8887.0,"2 adults (both working), 2 children",2,3913.833,227.066
+Williamson,54,"Professional, scientific and technical services",Not Hispanic,16280.25,1 adult,1,1813.917,897.519
+Williamson,54,"Professional, scientific and technical services",Not Hispanic,16280.25,1 adult,2,3627.834,448.759
+Williamson,54,"Professional, scientific and technical services",Not Hispanic,16280.25,"1 adult, 2 children",1,3249.578,500.996
+Williamson,54,"Professional, scientific and technical services",Not Hispanic,16280.25,"1 adult, 2 children",2,6499.156,250.498
+Williamson,54,"Professional, scientific and technical services",Not Hispanic,16280.25,"2 adults (1 working), 2 children",1,3913.833,415.967
+Williamson,54,"Professional, scientific and technical services",Not Hispanic,16280.25,"2 adults (1 working), 2 children",2,7827.667,207.983
+Williamson,54,"Professional, scientific and technical services",Not Hispanic,16280.25,"2 adults (both working), 2 children",1,1956.917,831.934
+Williamson,54,"Professional, scientific and technical services",Not Hispanic,16280.25,"2 adults (both working), 2 children",2,3913.833,415.967
+Webb,54,"Professional, scientific and technical services",Hispanic,4797.5,1 adult,1,1407.228,340.918
+Webb,54,"Professional, scientific and technical services",Hispanic,4797.5,1 adult,2,2814.457,170.459
+Webb,54,"Professional, scientific and technical services",Hispanic,4797.5,"1 adult, 2 children",1,2521.007,190.301
+Webb,54,"Professional, scientific and technical services",Hispanic,4797.5,"1 adult, 2 children",2,5042.014,95.15
+Webb,54,"Professional, scientific and technical services",Hispanic,4797.5,"2 adults (1 working), 2 children",1,3036.333,158.003
+Webb,54,"Professional, scientific and technical services",Hispanic,4797.5,"2 adults (1 working), 2 children",2,6072.667,79.002
+Webb,54,"Professional, scientific and technical services",Hispanic,4797.5,"2 adults (both working), 2 children",1,1518.167,316.006
+Webb,54,"Professional, scientific and technical services",Hispanic,4797.5,"2 adults (both working), 2 children",2,3036.333,158.003
+Webb,54,"Professional, scientific and technical services",Not Hispanic,7210.25,1 adult,1,1407.228,512.372
+Webb,54,"Professional, scientific and technical services",Not Hispanic,7210.25,1 adult,2,2814.457,256.186
+Webb,54,"Professional, scientific and technical services",Not Hispanic,7210.25,"1 adult, 2 children",1,2521.007,286.007
+Webb,54,"Professional, scientific and technical services",Not Hispanic,7210.25,"1 adult, 2 children",2,5042.014,143.003
+Webb,54,"Professional, scientific and technical services",Not Hispanic,7210.25,"2 adults (1 working), 2 children",1,3036.333,237.466
+Webb,54,"Professional, scientific and technical services",Not Hispanic,7210.25,"2 adults (1 working), 2 children",2,6072.667,118.733
+Webb,54,"Professional, scientific and technical services",Not Hispanic,7210.25,"2 adults (both working), 2 children",1,1518.167,474.931
+Webb,54,"Professional, scientific and technical services",Not Hispanic,7210.25,"2 adults (both working), 2 children",2,3036.333,237.466
+Cameron,54,"Professional, scientific and technical services",Hispanic,7138.75,1 adult,1,1349.45,529.012
+Cameron,54,"Professional, scientific and technical services",Hispanic,7138.75,1 adult,2,2698.9,264.506
+Cameron,54,"Professional, scientific and technical services",Hispanic,7138.75,"1 adult, 2 children",1,2417.499,295.295
+Cameron,54,"Professional, scientific and technical services",Hispanic,7138.75,"1 adult, 2 children",2,4834.998,147.647
+Cameron,54,"Professional, scientific and technical services",Hispanic,7138.75,"2 adults (1 working), 2 children",1,2911.667,245.177
+Cameron,54,"Professional, scientific and technical services",Hispanic,7138.75,"2 adults (1 working), 2 children",2,5823.333,122.589
+Cameron,54,"Professional, scientific and technical services",Hispanic,7138.75,"2 adults (both working), 2 children",1,1455.833,490.355
+Cameron,54,"Professional, scientific and technical services",Hispanic,7138.75,"2 adults (both working), 2 children",2,2911.667,245.177
+Cameron,54,"Professional, scientific and technical services",Not Hispanic,12433.25,1 adult,1,1349.45,921.357
+Cameron,54,"Professional, scientific and technical services",Not Hispanic,12433.25,1 adult,2,2698.9,460.678
+Cameron,54,"Professional, scientific and technical services",Not Hispanic,12433.25,"1 adult, 2 children",1,2417.499,514.302
+Cameron,54,"Professional, scientific and technical services",Not Hispanic,12433.25,"1 adult, 2 children",2,4834.998,257.151
+Cameron,54,"Professional, scientific and technical services",Not Hispanic,12433.25,"2 adults (1 working), 2 children",1,2911.667,427.015
+Cameron,54,"Professional, scientific and technical services",Not Hispanic,12433.25,"2 adults (1 working), 2 children",2,5823.333,213.507
+Cameron,54,"Professional, scientific and technical services",Not Hispanic,12433.25,"2 adults (both working), 2 children",1,1455.833,854.03
+Cameron,54,"Professional, scientific and technical services",Not Hispanic,12433.25,"2 adults (both working), 2 children",2,2911.667,427.015
+El Paso,61,Educational services,Hispanic,4169.0,1 adult,1,1420.785,293.429
+El Paso,61,Educational services,Hispanic,4169.0,1 adult,2,2841.569,146.715
+El Paso,61,Educational services,Hispanic,4169.0,"1 adult, 2 children",1,2545.293,163.793
+El Paso,61,Educational services,Hispanic,4169.0,"1 adult, 2 children",2,5090.585,81.896
+El Paso,61,Educational services,Hispanic,4169.0,"2 adults (1 working), 2 children",1,3065.583,135.994
+El Paso,61,Educational services,Hispanic,4169.0,"2 adults (1 working), 2 children",2,6131.167,67.997
+El Paso,61,Educational services,Hispanic,4169.0,"2 adults (both working), 2 children",1,1532.792,271.987
+El Paso,61,Educational services,Hispanic,4169.0,"2 adults (both working), 2 children",2,3065.583,135.994
+El Paso,61,Educational services,Not Hispanic,5174.25,1 adult,1,1420.785,364.183
+El Paso,61,Educational services,Not Hispanic,5174.25,1 adult,2,2841.569,182.091
+El Paso,61,Educational services,Not Hispanic,5174.25,"1 adult, 2 children",1,2545.293,203.287
+El Paso,61,Educational services,Not Hispanic,5174.25,"1 adult, 2 children",2,5090.585,101.644
+El Paso,61,Educational services,Not Hispanic,5174.25,"2 adults (1 working), 2 children",1,3065.583,168.785
+El Paso,61,Educational services,Not Hispanic,5174.25,"2 adults (1 working), 2 children",2,6131.167,84.393
+El Paso,61,Educational services,Not Hispanic,5174.25,"2 adults (both working), 2 children",1,1532.792,337.57
+El Paso,61,Educational services,Not Hispanic,5174.25,"2 adults (both working), 2 children",2,3065.583,168.785
+Harris,61,Educational services,Hispanic,4616.25,1 adult,1,1625.558,283.979
+Harris,61,Educational services,Hispanic,4616.25,1 adult,2,3251.116,141.99
+Harris,61,Educational services,Hispanic,4616.25,"1 adult, 2 children",1,2912.138,158.518
+Harris,61,Educational services,Hispanic,4616.25,"1 adult, 2 children",2,5824.276,79.259
+Harris,61,Educational services,Hispanic,4616.25,"2 adults (1 working), 2 children",1,3507.417,131.614
+Harris,61,Educational services,Hispanic,4616.25,"2 adults (1 working), 2 children",2,7014.833,65.807
+Harris,61,Educational services,Hispanic,4616.25,"2 adults (both working), 2 children",1,1753.708,263.228
+Harris,61,Educational services,Hispanic,4616.25,"2 adults (both working), 2 children",2,3507.417,131.614
+Harris,61,Educational services,Not Hispanic,6237.5,1 adult,1,1625.558,383.714
+Harris,61,Educational services,Not Hispanic,6237.5,1 adult,2,3251.116,191.857
+Harris,61,Educational services,Not Hispanic,6237.5,"1 adult, 2 children",1,2912.138,214.19
+Harris,61,Educational services,Not Hispanic,6237.5,"1 adult, 2 children",2,5824.276,107.095
+Harris,61,Educational services,Not Hispanic,6237.5,"2 adults (1 working), 2 children",1,3507.417,177.837
+Harris,61,Educational services,Not Hispanic,6237.5,"2 adults (1 working), 2 children",2,7014.833,88.919
+Harris,61,Educational services,Not Hispanic,6237.5,"2 adults (both working), 2 children",1,1753.708,355.675
+Harris,61,Educational services,Not Hispanic,6237.5,"2 adults (both working), 2 children",2,3507.417,177.837
+Dallas,61,Educational services,Hispanic,4980.25,1 adult,1,1733.275,287.332
+Dallas,61,Educational services,Hispanic,4980.25,1 adult,2,3466.549,143.666
+Dallas,61,Educational services,Hispanic,4980.25,"1 adult, 2 children",1,3105.109,160.389
+Dallas,61,Educational services,Hispanic,4980.25,"1 adult, 2 children",2,6210.218,80.194
+Dallas,61,Educational services,Hispanic,4980.25,"2 adults (1 working), 2 children",1,3739.833,133.168
+Dallas,61,Educational services,Hispanic,4980.25,"2 adults (1 working), 2 children",2,7479.667,66.584
+Dallas,61,Educational services,Hispanic,4980.25,"2 adults (both working), 2 children",1,1869.917,266.335
+Dallas,61,Educational services,Hispanic,4980.25,"2 adults (both working), 2 children",2,3739.833,133.168
+Dallas,61,Educational services,Not Hispanic,6341.5,1 adult,1,1733.275,365.868
+Dallas,61,Educational services,Not Hispanic,6341.5,1 adult,2,3466.549,182.934
+Dallas,61,Educational services,Not Hispanic,6341.5,"1 adult, 2 children",1,3105.109,204.228
+Dallas,61,Educational services,Not Hispanic,6341.5,"1 adult, 2 children",2,6210.218,102.114
+Dallas,61,Educational services,Not Hispanic,6341.5,"2 adults (1 working), 2 children",1,3739.833,169.566
+Dallas,61,Educational services,Not Hispanic,6341.5,"2 adults (1 working), 2 children",2,7479.667,84.783
+Dallas,61,Educational services,Not Hispanic,6341.5,"2 adults (both working), 2 children",1,1869.917,339.133
+Dallas,61,Educational services,Not Hispanic,6341.5,"2 adults (both working), 2 children",2,3739.833,169.566
+Tarrant,61,Educational services,Hispanic,4166.75,1 adult,1,1733.275,240.398
+Tarrant,61,Educational services,Hispanic,4166.75,1 adult,2,3466.549,120.199
+Tarrant,61,Educational services,Hispanic,4166.75,"1 adult, 2 children",1,3105.109,134.19
+Tarrant,61,Educational services,Hispanic,4166.75,"1 adult, 2 children",2,6210.218,67.095
+Tarrant,61,Educational services,Hispanic,4166.75,"2 adults (1 working), 2 children",1,3739.833,111.415
+Tarrant,61,Educational services,Hispanic,4166.75,"2 adults (1 working), 2 children",2,7479.667,55.708
+Tarrant,61,Educational services,Hispanic,4166.75,"2 adults (both working), 2 children",1,1869.917,222.831
+Tarrant,61,Educational services,Hispanic,4166.75,"2 adults (both working), 2 children",2,3739.833,111.415
+Tarrant,61,Educational services,Not Hispanic,5145.0,1 adult,1,1733.275,296.837
+Tarrant,61,Educational services,Not Hispanic,5145.0,1 adult,2,3466.549,148.418
+Tarrant,61,Educational services,Not Hispanic,5145.0,"1 adult, 2 children",1,3105.109,165.695
+Tarrant,61,Educational services,Not Hispanic,5145.0,"1 adult, 2 children",2,6210.218,82.847
+Tarrant,61,Educational services,Not Hispanic,5145.0,"2 adults (1 working), 2 children",1,3739.833,137.573
+Tarrant,61,Educational services,Not Hispanic,5145.0,"2 adults (1 working), 2 children",2,7479.667,68.786
+Tarrant,61,Educational services,Not Hispanic,5145.0,"2 adults (both working), 2 children",1,1869.917,275.146
+Tarrant,61,Educational services,Not Hispanic,5145.0,"2 adults (both working), 2 children",2,3739.833,137.573
+Bexar,61,Educational services,Hispanic,4431.5,1 adult,1,1602.732,276.497
+Bexar,61,Educational services,Hispanic,4431.5,1 adult,2,3205.465,138.248
+Bexar,61,Educational services,Hispanic,4431.5,"1 adult, 2 children",1,2871.247,154.341
+Bexar,61,Educational services,Hispanic,4431.5,"1 adult, 2 children",2,5742.494,77.17
+Bexar,61,Educational services,Hispanic,4431.5,"2 adults (1 working), 2 children",1,3458.167,128.146
+Bexar,61,Educational services,Hispanic,4431.5,"2 adults (1 working), 2 children",2,6916.333,64.073
+Bexar,61,Educational services,Hispanic,4431.5,"2 adults (both working), 2 children",1,1729.083,256.292
+Bexar,61,Educational services,Hispanic,4431.5,"2 adults (both working), 2 children",2,3458.167,128.146
+Bexar,61,Educational services,Not Hispanic,5446.25,1 adult,1,1602.732,339.81
+Bexar,61,Educational services,Not Hispanic,5446.25,1 adult,2,3205.465,169.905
+Bexar,61,Educational services,Not Hispanic,5446.25,"1 adult, 2 children",1,2871.247,189.682
+Bexar,61,Educational services,Not Hispanic,5446.25,"1 adult, 2 children",2,5742.494,94.841
+Bexar,61,Educational services,Not Hispanic,5446.25,"2 adults (1 working), 2 children",1,3458.167,157.49
+Bexar,61,Educational services,Not Hispanic,5446.25,"2 adults (1 working), 2 children",2,6916.333,78.745
+Bexar,61,Educational services,Not Hispanic,5446.25,"2 adults (both working), 2 children",1,1729.083,314.979
+Bexar,61,Educational services,Not Hispanic,5446.25,"2 adults (both working), 2 children",2,3458.167,157.49
+Travis,61,Educational services,Hispanic,5415.25,1 adult,1,1813.917,298.539
+Travis,61,Educational services,Hispanic,5415.25,1 adult,2,3627.834,149.269
+Travis,61,Educational services,Hispanic,5415.25,"1 adult, 2 children",1,3249.578,166.645
+Travis,61,Educational services,Hispanic,5415.25,"1 adult, 2 children",2,6499.156,83.322
+Travis,61,Educational services,Hispanic,5415.25,"2 adults (1 working), 2 children",1,3913.833,138.362
+Travis,61,Educational services,Hispanic,5415.25,"2 adults (1 working), 2 children",2,7827.667,69.181
+Travis,61,Educational services,Hispanic,5415.25,"2 adults (both working), 2 children",1,1956.917,276.724
+Travis,61,Educational services,Hispanic,5415.25,"2 adults (both working), 2 children",2,3913.833,138.362
+Travis,61,Educational services,Not Hispanic,6740.25,1 adult,1,1813.917,371.585
+Travis,61,Educational services,Not Hispanic,6740.25,1 adult,2,3627.834,185.793
+Travis,61,Educational services,Not Hispanic,6740.25,"1 adult, 2 children",1,3249.578,207.419
+Travis,61,Educational services,Not Hispanic,6740.25,"1 adult, 2 children",2,6499.156,103.71
+Travis,61,Educational services,Not Hispanic,6740.25,"2 adults (1 working), 2 children",1,3913.833,172.216
+Travis,61,Educational services,Not Hispanic,6740.25,"2 adults (1 working), 2 children",2,7827.667,86.108
+Travis,61,Educational services,Not Hispanic,6740.25,"2 adults (both working), 2 children",1,1956.917,344.432
+Travis,61,Educational services,Not Hispanic,6740.25,"2 adults (both working), 2 children",2,3913.833,172.216
+Collin,61,Educational services,Hispanic,3638.25,1 adult,1,1733.275,209.906
+Collin,61,Educational services,Hispanic,3638.25,1 adult,2,3466.549,104.953
+Collin,61,Educational services,Hispanic,3638.25,"1 adult, 2 children",1,3105.109,117.17
+Collin,61,Educational services,Hispanic,3638.25,"1 adult, 2 children",2,6210.218,58.585
+Collin,61,Educational services,Hispanic,3638.25,"2 adults (1 working), 2 children",1,3739.833,97.284
+Collin,61,Educational services,Hispanic,3638.25,"2 adults (1 working), 2 children",2,7479.667,48.642
+Collin,61,Educational services,Hispanic,3638.25,"2 adults (both working), 2 children",1,1869.917,194.567
+Collin,61,Educational services,Hispanic,3638.25,"2 adults (both working), 2 children",2,3739.833,97.284
+Collin,61,Educational services,Not Hispanic,4219.5,1 adult,1,1733.275,243.441
+Collin,61,Educational services,Not Hispanic,4219.5,1 adult,2,3466.549,121.72
+Collin,61,Educational services,Not Hispanic,4219.5,"1 adult, 2 children",1,3105.109,135.889
+Collin,61,Educational services,Not Hispanic,4219.5,"1 adult, 2 children",2,6210.218,67.944
+Collin,61,Educational services,Not Hispanic,4219.5,"2 adults (1 working), 2 children",1,3739.833,112.826
+Collin,61,Educational services,Not Hispanic,4219.5,"2 adults (1 working), 2 children",2,7479.667,56.413
+Collin,61,Educational services,Not Hispanic,4219.5,"2 adults (both working), 2 children",1,1869.917,225.652
+Collin,61,Educational services,Not Hispanic,4219.5,"2 adults (both working), 2 children",2,3739.833,112.826
+Denton,61,Educational services,Hispanic,3982.25,1 adult,1,1733.275,229.753
+Denton,61,Educational services,Hispanic,3982.25,1 adult,2,3466.549,114.876
+Denton,61,Educational services,Hispanic,3982.25,"1 adult, 2 children",1,3105.109,128.248
+Denton,61,Educational services,Hispanic,3982.25,"1 adult, 2 children",2,6210.218,64.124
+Denton,61,Educational services,Hispanic,3982.25,"2 adults (1 working), 2 children",1,3739.833,106.482
+Denton,61,Educational services,Hispanic,3982.25,"2 adults (1 working), 2 children",2,7479.667,53.241
+Denton,61,Educational services,Hispanic,3982.25,"2 adults (both working), 2 children",1,1869.917,212.964
+Denton,61,Educational services,Hispanic,3982.25,"2 adults (both working), 2 children",2,3739.833,106.482
+Denton,61,Educational services,Not Hispanic,4759.0,1 adult,1,1733.275,274.567
+Denton,61,Educational services,Not Hispanic,4759.0,1 adult,2,3466.549,137.283
+Denton,61,Educational services,Not Hispanic,4759.0,"1 adult, 2 children",1,3105.109,153.264
+Denton,61,Educational services,Not Hispanic,4759.0,"1 adult, 2 children",2,6210.218,76.632
+Denton,61,Educational services,Not Hispanic,4759.0,"2 adults (1 working), 2 children",1,3739.833,127.252
+Denton,61,Educational services,Not Hispanic,4759.0,"2 adults (1 working), 2 children",2,7479.667,63.626
+Denton,61,Educational services,Not Hispanic,4759.0,"2 adults (both working), 2 children",1,1869.917,254.503
+Denton,61,Educational services,Not Hispanic,4759.0,"2 adults (both working), 2 children",2,3739.833,127.252
+Fort Bend,61,Educational services,Hispanic,4441.0,1 adult,1,1625.558,273.198
+Fort Bend,61,Educational services,Hispanic,4441.0,1 adult,2,3251.116,136.599
+Fort Bend,61,Educational services,Hispanic,4441.0,"1 adult, 2 children",1,2912.138,152.5
+Fort Bend,61,Educational services,Hispanic,4441.0,"1 adult, 2 children",2,5824.276,76.25
+Fort Bend,61,Educational services,Hispanic,4441.0,"2 adults (1 working), 2 children",1,3507.417,126.617
+Fort Bend,61,Educational services,Hispanic,4441.0,"2 adults (1 working), 2 children",2,7014.833,63.309
+Fort Bend,61,Educational services,Hispanic,4441.0,"2 adults (both working), 2 children",1,1753.708,253.235
+Fort Bend,61,Educational services,Hispanic,4441.0,"2 adults (both working), 2 children",2,3507.417,126.617
+Fort Bend,61,Educational services,Not Hispanic,5274.5,1 adult,1,1625.558,324.473
+Fort Bend,61,Educational services,Not Hispanic,5274.5,1 adult,2,3251.116,162.237
+Fort Bend,61,Educational services,Not Hispanic,5274.5,"1 adult, 2 children",1,2912.138,181.121
+Fort Bend,61,Educational services,Not Hispanic,5274.5,"1 adult, 2 children",2,5824.276,90.561
+Fort Bend,61,Educational services,Not Hispanic,5274.5,"2 adults (1 working), 2 children",1,3507.417,150.381
+Fort Bend,61,Educational services,Not Hispanic,5274.5,"2 adults (1 working), 2 children",2,7014.833,75.191
+Fort Bend,61,Educational services,Not Hispanic,5274.5,"2 adults (both working), 2 children",1,1753.708,300.763
+Fort Bend,61,Educational services,Not Hispanic,5274.5,"2 adults (both working), 2 children",2,3507.417,150.381
+Hidalgo,61,Educational services,Hispanic,4621.5,1 adult,1,1383.669,334.003
+Hidalgo,61,Educational services,Hispanic,4621.5,1 adult,2,2767.338,167.002
+Hidalgo,61,Educational services,Hispanic,4621.5,"1 adult, 2 children",1,2478.801,186.441
+Hidalgo,61,Educational services,Hispanic,4621.5,"1 adult, 2 children",2,4957.602,93.22
+Hidalgo,61,Educational services,Hispanic,4621.5,"2 adults (1 working), 2 children",1,2985.5,154.798
+Hidalgo,61,Educational services,Hispanic,4621.5,"2 adults (1 working), 2 children",2,5971.0,77.399
+Hidalgo,61,Educational services,Hispanic,4621.5,"2 adults (both working), 2 children",1,1492.75,309.596
+Hidalgo,61,Educational services,Hispanic,4621.5,"2 adults (both working), 2 children",2,2985.5,154.798
+Hidalgo,61,Educational services,Not Hispanic,5251.0,1 adult,1,1383.669,379.498
+Hidalgo,61,Educational services,Not Hispanic,5251.0,1 adult,2,2767.338,189.749
+Hidalgo,61,Educational services,Not Hispanic,5251.0,"1 adult, 2 children",1,2478.801,211.836
+Hidalgo,61,Educational services,Not Hispanic,5251.0,"1 adult, 2 children",2,4957.602,105.918
+Hidalgo,61,Educational services,Not Hispanic,5251.0,"2 adults (1 working), 2 children",1,2985.5,175.883
+Hidalgo,61,Educational services,Not Hispanic,5251.0,"2 adults (1 working), 2 children",2,5971.0,87.942
+Hidalgo,61,Educational services,Not Hispanic,5251.0,"2 adults (both working), 2 children",1,1492.75,351.767
+Hidalgo,61,Educational services,Not Hispanic,5251.0,"2 adults (both working), 2 children",2,2985.5,175.883
+Montgomery,61,Educational services,Hispanic,3808.25,1 adult,1,1625.558,234.273
+Montgomery,61,Educational services,Hispanic,3808.25,1 adult,2,3251.116,117.137
+Montgomery,61,Educational services,Hispanic,3808.25,"1 adult, 2 children",1,2912.138,130.772
+Montgomery,61,Educational services,Hispanic,3808.25,"1 adult, 2 children",2,5824.276,65.386
+Montgomery,61,Educational services,Hispanic,3808.25,"2 adults (1 working), 2 children",1,3507.417,108.577
+Montgomery,61,Educational services,Hispanic,3808.25,"2 adults (1 working), 2 children",2,7014.833,54.289
+Montgomery,61,Educational services,Hispanic,3808.25,"2 adults (both working), 2 children",1,1753.708,217.154
+Montgomery,61,Educational services,Hispanic,3808.25,"2 adults (both working), 2 children",2,3507.417,108.577
+Montgomery,61,Educational services,Not Hispanic,4469.5,1 adult,1,1625.558,274.952
+Montgomery,61,Educational services,Not Hispanic,4469.5,1 adult,2,3251.116,137.476
+Montgomery,61,Educational services,Not Hispanic,4469.5,"1 adult, 2 children",1,2912.138,153.478
+Montgomery,61,Educational services,Not Hispanic,4469.5,"1 adult, 2 children",2,5824.276,76.739
+Montgomery,61,Educational services,Not Hispanic,4469.5,"2 adults (1 working), 2 children",1,3507.417,127.43
+Montgomery,61,Educational services,Not Hispanic,4469.5,"2 adults (1 working), 2 children",2,7014.833,63.715
+Montgomery,61,Educational services,Not Hispanic,4469.5,"2 adults (both working), 2 children",1,1753.708,254.86
+Montgomery,61,Educational services,Not Hispanic,4469.5,"2 adults (both working), 2 children",2,3507.417,127.43
+Williamson,61,Educational services,Hispanic,4234.0,1 adult,1,1813.917,233.417
+Williamson,61,Educational services,Hispanic,4234.0,1 adult,2,3627.834,116.709
+Williamson,61,Educational services,Hispanic,4234.0,"1 adult, 2 children",1,3249.578,130.294
+Williamson,61,Educational services,Hispanic,4234.0,"1 adult, 2 children",2,6499.156,65.147
+Williamson,61,Educational services,Hispanic,4234.0,"2 adults (1 working), 2 children",1,3913.833,108.18
+Williamson,61,Educational services,Hispanic,4234.0,"2 adults (1 working), 2 children",2,7827.667,54.09
+Williamson,61,Educational services,Hispanic,4234.0,"2 adults (both working), 2 children",1,1956.917,216.361
+Williamson,61,Educational services,Hispanic,4234.0,"2 adults (both working), 2 children",2,3913.833,108.18
+Williamson,61,Educational services,Not Hispanic,4791.5,1 adult,1,1813.917,264.152
+Williamson,61,Educational services,Not Hispanic,4791.5,1 adult,2,3627.834,132.076
+Williamson,61,Educational services,Not Hispanic,4791.5,"1 adult, 2 children",1,3249.578,147.45
+Williamson,61,Educational services,Not Hispanic,4791.5,"1 adult, 2 children",2,6499.156,73.725
+Williamson,61,Educational services,Not Hispanic,4791.5,"2 adults (1 working), 2 children",1,3913.833,122.425
+Williamson,61,Educational services,Not Hispanic,4791.5,"2 adults (1 working), 2 children",2,7827.667,61.212
+Williamson,61,Educational services,Not Hispanic,4791.5,"2 adults (both working), 2 children",1,1956.917,244.849
+Williamson,61,Educational services,Not Hispanic,4791.5,"2 adults (both working), 2 children",2,3913.833,122.425
+Webb,61,Educational services,Hispanic,3578.0,1 adult,1,1407.228,254.259
+Webb,61,Educational services,Hispanic,3578.0,1 adult,2,2814.457,127.129
+Webb,61,Educational services,Hispanic,3578.0,"1 adult, 2 children",1,2521.007,141.927
+Webb,61,Educational services,Hispanic,3578.0,"1 adult, 2 children",2,5042.014,70.964
+Webb,61,Educational services,Hispanic,3578.0,"2 adults (1 working), 2 children",1,3036.333,117.839
+Webb,61,Educational services,Hispanic,3578.0,"2 adults (1 working), 2 children",2,6072.667,58.92
+Webb,61,Educational services,Hispanic,3578.0,"2 adults (both working), 2 children",1,1518.167,235.679
+Webb,61,Educational services,Hispanic,3578.0,"2 adults (both working), 2 children",2,3036.333,117.839
+Webb,61,Educational services,Not Hispanic,3768.75,1 adult,1,1407.228,267.814
+Webb,61,Educational services,Not Hispanic,3768.75,1 adult,2,2814.457,133.907
+Webb,61,Educational services,Not Hispanic,3768.75,"1 adult, 2 children",1,2521.007,149.494
+Webb,61,Educational services,Not Hispanic,3768.75,"1 adult, 2 children",2,5042.014,74.747
+Webb,61,Educational services,Not Hispanic,3768.75,"2 adults (1 working), 2 children",1,3036.333,124.122
+Webb,61,Educational services,Not Hispanic,3768.75,"2 adults (1 working), 2 children",2,6072.667,62.061
+Webb,61,Educational services,Not Hispanic,3768.75,"2 adults (both working), 2 children",1,1518.167,248.243
+Webb,61,Educational services,Not Hispanic,3768.75,"2 adults (both working), 2 children",2,3036.333,124.122
+Cameron,61,Educational services,Hispanic,4423.0,1 adult,1,1349.45,327.763
+Cameron,61,Educational services,Hispanic,4423.0,1 adult,2,2698.9,163.882
+Cameron,61,Educational services,Hispanic,4423.0,"1 adult, 2 children",1,2417.499,182.958
+Cameron,61,Educational services,Hispanic,4423.0,"1 adult, 2 children",2,4834.998,91.479
+Cameron,61,Educational services,Hispanic,4423.0,"2 adults (1 working), 2 children",1,2911.667,151.906
+Cameron,61,Educational services,Hispanic,4423.0,"2 adults (1 working), 2 children",2,5823.333,75.953
+Cameron,61,Educational services,Hispanic,4423.0,"2 adults (both working), 2 children",1,1455.833,303.812
+Cameron,61,Educational services,Hispanic,4423.0,"2 adults (both working), 2 children",2,2911.667,151.906
+Cameron,61,Educational services,Not Hispanic,5057.0,1 adult,1,1349.45,374.745
+Cameron,61,Educational services,Not Hispanic,5057.0,1 adult,2,2698.9,187.373
+Cameron,61,Educational services,Not Hispanic,5057.0,"1 adult, 2 children",1,2417.499,209.183
+Cameron,61,Educational services,Not Hispanic,5057.0,"1 adult, 2 children",2,4834.998,104.592
+Cameron,61,Educational services,Not Hispanic,5057.0,"2 adults (1 working), 2 children",1,2911.667,173.681
+Cameron,61,Educational services,Not Hispanic,5057.0,"2 adults (1 working), 2 children",2,5823.333,86.84
+Cameron,61,Educational services,Not Hispanic,5057.0,"2 adults (both working), 2 children",1,1455.833,347.361
+Cameron,61,Educational services,Not Hispanic,5057.0,"2 adults (both working), 2 children",2,2911.667,173.681
+El Paso,62,Health care and social assistance,Hispanic,4070.25,1 adult,1,1420.785,286.479
+El Paso,62,Health care and social assistance,Hispanic,4070.25,1 adult,2,2841.569,143.24
+El Paso,62,Health care and social assistance,Hispanic,4070.25,"1 adult, 2 children",1,2545.293,159.913
+El Paso,62,Health care and social assistance,Hispanic,4070.25,"1 adult, 2 children",2,5090.585,79.956
+El Paso,62,Health care and social assistance,Hispanic,4070.25,"2 adults (1 working), 2 children",1,3065.583,132.772
+El Paso,62,Health care and social assistance,Hispanic,4070.25,"2 adults (1 working), 2 children",2,6131.167,66.386
+El Paso,62,Health care and social assistance,Hispanic,4070.25,"2 adults (both working), 2 children",1,1532.792,265.545
+El Paso,62,Health care and social assistance,Hispanic,4070.25,"2 adults (both working), 2 children",2,3065.583,132.772
+El Paso,62,Health care and social assistance,Not Hispanic,6451.0,1 adult,1,1420.785,454.045
+El Paso,62,Health care and social assistance,Not Hispanic,6451.0,1 adult,2,2841.569,227.022
+El Paso,62,Health care and social assistance,Not Hispanic,6451.0,"1 adult, 2 children",1,2545.293,253.448
+El Paso,62,Health care and social assistance,Not Hispanic,6451.0,"1 adult, 2 children",2,5090.585,126.724
+El Paso,62,Health care and social assistance,Not Hispanic,6451.0,"2 adults (1 working), 2 children",1,3065.583,210.433
+El Paso,62,Health care and social assistance,Not Hispanic,6451.0,"2 adults (1 working), 2 children",2,6131.167,105.217
+El Paso,62,Health care and social assistance,Not Hispanic,6451.0,"2 adults (both working), 2 children",1,1532.792,420.866
+El Paso,62,Health care and social assistance,Not Hispanic,6451.0,"2 adults (both working), 2 children",2,3065.583,210.433
+Harris,62,Health care and social assistance,Hispanic,5224.75,1 adult,1,1625.558,321.413
+Harris,62,Health care and social assistance,Hispanic,5224.75,1 adult,2,3251.116,160.706
+Harris,62,Health care and social assistance,Hispanic,5224.75,"1 adult, 2 children",1,2912.138,179.413
+Harris,62,Health care and social assistance,Hispanic,5224.75,"1 adult, 2 children",2,5824.276,89.706
+Harris,62,Health care and social assistance,Hispanic,5224.75,"2 adults (1 working), 2 children",1,3507.417,148.963
+Harris,62,Health care and social assistance,Hispanic,5224.75,"2 adults (1 working), 2 children",2,7014.833,74.481
+Harris,62,Health care and social assistance,Hispanic,5224.75,"2 adults (both working), 2 children",1,1753.708,297.926
+Harris,62,Health care and social assistance,Hispanic,5224.75,"2 adults (both working), 2 children",2,3507.417,148.963
+Harris,62,Health care and social assistance,Not Hispanic,7521.75,1 adult,1,1625.558,462.718
+Harris,62,Health care and social assistance,Not Hispanic,7521.75,1 adult,2,3251.116,231.359
+Harris,62,Health care and social assistance,Not Hispanic,7521.75,"1 adult, 2 children",1,2912.138,258.29
+Harris,62,Health care and social assistance,Not Hispanic,7521.75,"1 adult, 2 children",2,5824.276,129.145
+Harris,62,Health care and social assistance,Not Hispanic,7521.75,"2 adults (1 working), 2 children",1,3507.417,214.453
+Harris,62,Health care and social assistance,Not Hispanic,7521.75,"2 adults (1 working), 2 children",2,7014.833,107.226
+Harris,62,Health care and social assistance,Not Hispanic,7521.75,"2 adults (both working), 2 children",1,1753.708,428.905
+Harris,62,Health care and social assistance,Not Hispanic,7521.75,"2 adults (both working), 2 children",2,3507.417,214.453
+Dallas,62,Health care and social assistance,Hispanic,5199.75,1 adult,1,1733.275,299.996
+Dallas,62,Health care and social assistance,Hispanic,5199.75,1 adult,2,3466.549,149.998
+Dallas,62,Health care and social assistance,Hispanic,5199.75,"1 adult, 2 children",1,3105.109,167.458
+Dallas,62,Health care and social assistance,Hispanic,5199.75,"1 adult, 2 children",2,6210.218,83.729
+Dallas,62,Health care and social assistance,Hispanic,5199.75,"2 adults (1 working), 2 children",1,3739.833,139.037
+Dallas,62,Health care and social assistance,Hispanic,5199.75,"2 adults (1 working), 2 children",2,7479.667,69.518
+Dallas,62,Health care and social assistance,Hispanic,5199.75,"2 adults (both working), 2 children",1,1869.917,278.074
+Dallas,62,Health care and social assistance,Hispanic,5199.75,"2 adults (both working), 2 children",2,3739.833,139.037
+Dallas,62,Health care and social assistance,Not Hispanic,7387.75,1 adult,1,1733.275,426.231
+Dallas,62,Health care and social assistance,Not Hispanic,7387.75,1 adult,2,3466.549,213.115
+Dallas,62,Health care and social assistance,Not Hispanic,7387.75,"1 adult, 2 children",1,3105.109,237.922
+Dallas,62,Health care and social assistance,Not Hispanic,7387.75,"1 adult, 2 children",2,6210.218,118.961
+Dallas,62,Health care and social assistance,Not Hispanic,7387.75,"2 adults (1 working), 2 children",1,3739.833,197.542
+Dallas,62,Health care and social assistance,Not Hispanic,7387.75,"2 adults (1 working), 2 children",2,7479.667,98.771
+Dallas,62,Health care and social assistance,Not Hispanic,7387.75,"2 adults (both working), 2 children",1,1869.917,395.084
+Dallas,62,Health care and social assistance,Not Hispanic,7387.75,"2 adults (both working), 2 children",2,3739.833,197.542
+Tarrant,62,Health care and social assistance,Hispanic,4928.25,1 adult,1,1733.275,284.332
+Tarrant,62,Health care and social assistance,Hispanic,4928.25,1 adult,2,3466.549,142.166
+Tarrant,62,Health care and social assistance,Hispanic,4928.25,"1 adult, 2 children",1,3105.109,158.714
+Tarrant,62,Health care and social assistance,Hispanic,4928.25,"1 adult, 2 children",2,6210.218,79.357
+Tarrant,62,Health care and social assistance,Hispanic,4928.25,"2 adults (1 working), 2 children",1,3739.833,131.777
+Tarrant,62,Health care and social assistance,Hispanic,4928.25,"2 adults (1 working), 2 children",2,7479.667,65.889
+Tarrant,62,Health care and social assistance,Hispanic,4928.25,"2 adults (both working), 2 children",1,1869.917,263.555
+Tarrant,62,Health care and social assistance,Hispanic,4928.25,"2 adults (both working), 2 children",2,3739.833,131.777
+Tarrant,62,Health care and social assistance,Not Hispanic,6822.5,1 adult,1,1733.275,393.619
+Tarrant,62,Health care and social assistance,Not Hispanic,6822.5,1 adult,2,3466.549,196.81
+Tarrant,62,Health care and social assistance,Not Hispanic,6822.5,"1 adult, 2 children",1,3105.109,219.719
+Tarrant,62,Health care and social assistance,Not Hispanic,6822.5,"1 adult, 2 children",2,6210.218,109.859
+Tarrant,62,Health care and social assistance,Not Hispanic,6822.5,"2 adults (1 working), 2 children",1,3739.833,182.428
+Tarrant,62,Health care and social assistance,Not Hispanic,6822.5,"2 adults (1 working), 2 children",2,7479.667,91.214
+Tarrant,62,Health care and social assistance,Not Hispanic,6822.5,"2 adults (both working), 2 children",1,1869.917,364.856
+Tarrant,62,Health care and social assistance,Not Hispanic,6822.5,"2 adults (both working), 2 children",2,3739.833,182.428
+Bexar,62,Health care and social assistance,Hispanic,4468.0,1 adult,1,1602.732,278.774
+Bexar,62,Health care and social assistance,Hispanic,4468.0,1 adult,2,3205.465,139.387
+Bexar,62,Health care and social assistance,Hispanic,4468.0,"1 adult, 2 children",1,2871.247,155.612
+Bexar,62,Health care and social assistance,Hispanic,4468.0,"1 adult, 2 children",2,5742.494,77.806
+Bexar,62,Health care and social assistance,Hispanic,4468.0,"2 adults (1 working), 2 children",1,3458.167,129.201
+Bexar,62,Health care and social assistance,Hispanic,4468.0,"2 adults (1 working), 2 children",2,6916.333,64.601
+Bexar,62,Health care and social assistance,Hispanic,4468.0,"2 adults (both working), 2 children",1,1729.083,258.403
+Bexar,62,Health care and social assistance,Hispanic,4468.0,"2 adults (both working), 2 children",2,3458.167,129.201
+Bexar,62,Health care and social assistance,Not Hispanic,6510.25,1 adult,1,1602.732,406.197
+Bexar,62,Health care and social assistance,Not Hispanic,6510.25,1 adult,2,3205.465,203.098
+Bexar,62,Health care and social assistance,Not Hispanic,6510.25,"1 adult, 2 children",1,2871.247,226.739
+Bexar,62,Health care and social assistance,Not Hispanic,6510.25,"1 adult, 2 children",2,5742.494,113.37
+Bexar,62,Health care and social assistance,Not Hispanic,6510.25,"2 adults (1 working), 2 children",1,3458.167,188.257
+Bexar,62,Health care and social assistance,Not Hispanic,6510.25,"2 adults (1 working), 2 children",2,6916.333,94.129
+Bexar,62,Health care and social assistance,Not Hispanic,6510.25,"2 adults (both working), 2 children",1,1729.083,376.515
+Bexar,62,Health care and social assistance,Not Hispanic,6510.25,"2 adults (both working), 2 children",2,3458.167,188.257
+Travis,62,Health care and social assistance,Hispanic,5169.75,1 adult,1,1813.917,285.005
+Travis,62,Health care and social assistance,Hispanic,5169.75,1 adult,2,3627.834,142.502
+Travis,62,Health care and social assistance,Hispanic,5169.75,"1 adult, 2 children",1,3249.578,159.09
+Travis,62,Health care and social assistance,Hispanic,5169.75,"1 adult, 2 children",2,6499.156,79.545
+Travis,62,Health care and social assistance,Hispanic,5169.75,"2 adults (1 working), 2 children",1,3913.833,132.089
+Travis,62,Health care and social assistance,Hispanic,5169.75,"2 adults (1 working), 2 children",2,7827.667,66.045
+Travis,62,Health care and social assistance,Hispanic,5169.75,"2 adults (both working), 2 children",1,1956.917,264.178
+Travis,62,Health care and social assistance,Hispanic,5169.75,"2 adults (both working), 2 children",2,3913.833,132.089
+Travis,62,Health care and social assistance,Not Hispanic,7163.0,1 adult,1,1813.917,394.891
+Travis,62,Health care and social assistance,Not Hispanic,7163.0,1 adult,2,3627.834,197.446
+Travis,62,Health care and social assistance,Not Hispanic,7163.0,"1 adult, 2 children",1,3249.578,220.429
+Travis,62,Health care and social assistance,Not Hispanic,7163.0,"1 adult, 2 children",2,6499.156,110.214
+Travis,62,Health care and social assistance,Not Hispanic,7163.0,"2 adults (1 working), 2 children",1,3913.833,183.018
+Travis,62,Health care and social assistance,Not Hispanic,7163.0,"2 adults (1 working), 2 children",2,7827.667,91.509
+Travis,62,Health care and social assistance,Not Hispanic,7163.0,"2 adults (both working), 2 children",1,1956.917,366.035
+Travis,62,Health care and social assistance,Not Hispanic,7163.0,"2 adults (both working), 2 children",2,3913.833,183.018
+Collin,62,Health care and social assistance,Hispanic,4577.75,1 adult,1,1733.275,264.11
+Collin,62,Health care and social assistance,Hispanic,4577.75,1 adult,2,3466.549,132.055
+Collin,62,Health care and social assistance,Hispanic,4577.75,"1 adult, 2 children",1,3105.109,147.426
+Collin,62,Health care and social assistance,Hispanic,4577.75,"1 adult, 2 children",2,6210.218,73.713
+Collin,62,Health care and social assistance,Hispanic,4577.75,"2 adults (1 working), 2 children",1,3739.833,122.405
+Collin,62,Health care and social assistance,Hispanic,4577.75,"2 adults (1 working), 2 children",2,7479.667,61.203
+Collin,62,Health care and social assistance,Hispanic,4577.75,"2 adults (both working), 2 children",1,1869.917,244.81
+Collin,62,Health care and social assistance,Hispanic,4577.75,"2 adults (both working), 2 children",2,3739.833,122.405
+Collin,62,Health care and social assistance,Not Hispanic,6524.0,1 adult,1,1733.275,376.397
+Collin,62,Health care and social assistance,Not Hispanic,6524.0,1 adult,2,3466.549,188.199
+Collin,62,Health care and social assistance,Not Hispanic,6524.0,"1 adult, 2 children",1,3105.109,210.105
+Collin,62,Health care and social assistance,Not Hispanic,6524.0,"1 adult, 2 children",2,6210.218,105.053
+Collin,62,Health care and social assistance,Not Hispanic,6524.0,"2 adults (1 working), 2 children",1,3739.833,174.446
+Collin,62,Health care and social assistance,Not Hispanic,6524.0,"2 adults (1 working), 2 children",2,7479.667,87.223
+Collin,62,Health care and social assistance,Not Hispanic,6524.0,"2 adults (both working), 2 children",1,1869.917,348.893
+Collin,62,Health care and social assistance,Not Hispanic,6524.0,"2 adults (both working), 2 children",2,3739.833,174.446
+Denton,62,Health care and social assistance,Hispanic,4416.5,1 adult,1,1733.275,254.807
+Denton,62,Health care and social assistance,Hispanic,4416.5,1 adult,2,3466.549,127.403
+Denton,62,Health care and social assistance,Hispanic,4416.5,"1 adult, 2 children",1,3105.109,142.233
+Denton,62,Health care and social assistance,Hispanic,4416.5,"1 adult, 2 children",2,6210.218,71.117
+Denton,62,Health care and social assistance,Hispanic,4416.5,"2 adults (1 working), 2 children",1,3739.833,118.093
+Denton,62,Health care and social assistance,Hispanic,4416.5,"2 adults (1 working), 2 children",2,7479.667,59.047
+Denton,62,Health care and social assistance,Hispanic,4416.5,"2 adults (both working), 2 children",1,1869.917,236.187
+Denton,62,Health care and social assistance,Hispanic,4416.5,"2 adults (both working), 2 children",2,3739.833,118.093
+Denton,62,Health care and social assistance,Not Hispanic,5821.25,1 adult,1,1733.275,335.853
+Denton,62,Health care and social assistance,Not Hispanic,5821.25,1 adult,2,3466.549,167.926
+Denton,62,Health care and social assistance,Not Hispanic,5821.25,"1 adult, 2 children",1,3105.109,187.473
+Denton,62,Health care and social assistance,Not Hispanic,5821.25,"1 adult, 2 children",2,6210.218,93.737
+Denton,62,Health care and social assistance,Not Hispanic,5821.25,"2 adults (1 working), 2 children",1,3739.833,155.655
+Denton,62,Health care and social assistance,Not Hispanic,5821.25,"2 adults (1 working), 2 children",2,7479.667,77.828
+Denton,62,Health care and social assistance,Not Hispanic,5821.25,"2 adults (both working), 2 children",1,1869.917,311.311
+Denton,62,Health care and social assistance,Not Hispanic,5821.25,"2 adults (both working), 2 children",2,3739.833,155.655
+Fort Bend,62,Health care and social assistance,Hispanic,4109.0,1 adult,1,1625.558,252.775
+Fort Bend,62,Health care and social assistance,Hispanic,4109.0,1 adult,2,3251.116,126.387
+Fort Bend,62,Health care and social assistance,Hispanic,4109.0,"1 adult, 2 children",1,2912.138,141.099
+Fort Bend,62,Health care and social assistance,Hispanic,4109.0,"1 adult, 2 children",2,5824.276,70.55
+Fort Bend,62,Health care and social assistance,Hispanic,4109.0,"2 adults (1 working), 2 children",1,3507.417,117.152
+Fort Bend,62,Health care and social assistance,Hispanic,4109.0,"2 adults (1 working), 2 children",2,7014.833,58.576
+Fort Bend,62,Health care and social assistance,Hispanic,4109.0,"2 adults (both working), 2 children",1,1753.708,234.303
+Fort Bend,62,Health care and social assistance,Hispanic,4109.0,"2 adults (both working), 2 children",2,3507.417,117.152
+Fort Bend,62,Health care and social assistance,Not Hispanic,5483.75,1 adult,1,1625.558,337.346
+Fort Bend,62,Health care and social assistance,Not Hispanic,5483.75,1 adult,2,3251.116,168.673
+Fort Bend,62,Health care and social assistance,Not Hispanic,5483.75,"1 adult, 2 children",1,2912.138,188.307
+Fort Bend,62,Health care and social assistance,Not Hispanic,5483.75,"1 adult, 2 children",2,5824.276,94.153
+Fort Bend,62,Health care and social assistance,Not Hispanic,5483.75,"2 adults (1 working), 2 children",1,3507.417,156.347
+Fort Bend,62,Health care and social assistance,Not Hispanic,5483.75,"2 adults (1 working), 2 children",2,7014.833,78.174
+Fort Bend,62,Health care and social assistance,Not Hispanic,5483.75,"2 adults (both working), 2 children",1,1753.708,312.695
+Fort Bend,62,Health care and social assistance,Not Hispanic,5483.75,"2 adults (both working), 2 children",2,3507.417,156.347
+Hidalgo,62,Health care and social assistance,Hispanic,2909.25,1 adult,1,1383.669,210.256
+Hidalgo,62,Health care and social assistance,Hispanic,2909.25,1 adult,2,2767.338,105.128
+Hidalgo,62,Health care and social assistance,Hispanic,2909.25,"1 adult, 2 children",1,2478.801,117.365
+Hidalgo,62,Health care and social assistance,Hispanic,2909.25,"1 adult, 2 children",2,4957.602,58.683
+Hidalgo,62,Health care and social assistance,Hispanic,2909.25,"2 adults (1 working), 2 children",1,2985.5,97.446
+Hidalgo,62,Health care and social assistance,Hispanic,2909.25,"2 adults (1 working), 2 children",2,5971.0,48.723
+Hidalgo,62,Health care and social assistance,Hispanic,2909.25,"2 adults (both working), 2 children",1,1492.75,194.892
+Hidalgo,62,Health care and social assistance,Hispanic,2909.25,"2 adults (both working), 2 children",2,2985.5,97.446
+Hidalgo,62,Health care and social assistance,Not Hispanic,4716.0,1 adult,1,1383.669,340.833
+Hidalgo,62,Health care and social assistance,Not Hispanic,4716.0,1 adult,2,2767.338,170.416
+Hidalgo,62,Health care and social assistance,Not Hispanic,4716.0,"1 adult, 2 children",1,2478.801,190.253
+Hidalgo,62,Health care and social assistance,Not Hispanic,4716.0,"1 adult, 2 children",2,4957.602,95.127
+Hidalgo,62,Health care and social assistance,Not Hispanic,4716.0,"2 adults (1 working), 2 children",1,2985.5,157.963
+Hidalgo,62,Health care and social assistance,Not Hispanic,4716.0,"2 adults (1 working), 2 children",2,5971.0,78.982
+Hidalgo,62,Health care and social assistance,Not Hispanic,4716.0,"2 adults (both working), 2 children",1,1492.75,315.927
+Hidalgo,62,Health care and social assistance,Not Hispanic,4716.0,"2 adults (both working), 2 children",2,2985.5,157.963
+Montgomery,62,Health care and social assistance,Hispanic,4737.75,1 adult,1,1625.558,291.454
+Montgomery,62,Health care and social assistance,Hispanic,4737.75,1 adult,2,3251.116,145.727
+Montgomery,62,Health care and social assistance,Hispanic,4737.75,"1 adult, 2 children",1,2912.138,162.69
+Montgomery,62,Health care and social assistance,Hispanic,4737.75,"1 adult, 2 children",2,5824.276,81.345
+Montgomery,62,Health care and social assistance,Hispanic,4737.75,"2 adults (1 working), 2 children",1,3507.417,135.078
+Montgomery,62,Health care and social assistance,Hispanic,4737.75,"2 adults (1 working), 2 children",2,7014.833,67.539
+Montgomery,62,Health care and social assistance,Hispanic,4737.75,"2 adults (both working), 2 children",1,1753.708,270.156
+Montgomery,62,Health care and social assistance,Hispanic,4737.75,"2 adults (both working), 2 children",2,3507.417,135.078
+Montgomery,62,Health care and social assistance,Not Hispanic,6341.5,1 adult,1,1625.558,390.112
+Montgomery,62,Health care and social assistance,Not Hispanic,6341.5,1 adult,2,3251.116,195.056
+Montgomery,62,Health care and social assistance,Not Hispanic,6341.5,"1 adult, 2 children",1,2912.138,217.761
+Montgomery,62,Health care and social assistance,Not Hispanic,6341.5,"1 adult, 2 children",2,5824.276,108.88
+Montgomery,62,Health care and social assistance,Not Hispanic,6341.5,"2 adults (1 working), 2 children",1,3507.417,180.803
+Montgomery,62,Health care and social assistance,Not Hispanic,6341.5,"2 adults (1 working), 2 children",2,7014.833,90.401
+Montgomery,62,Health care and social assistance,Not Hispanic,6341.5,"2 adults (both working), 2 children",1,1753.708,361.605
+Montgomery,62,Health care and social assistance,Not Hispanic,6341.5,"2 adults (both working), 2 children",2,3507.417,180.803
+Williamson,62,Health care and social assistance,Hispanic,4391.5,1 adult,1,1813.917,242.1
+Williamson,62,Health care and social assistance,Hispanic,4391.5,1 adult,2,3627.834,121.05
+Williamson,62,Health care and social assistance,Hispanic,4391.5,"1 adult, 2 children",1,3249.578,135.141
+Williamson,62,Health care and social assistance,Hispanic,4391.5,"1 adult, 2 children",2,6499.156,67.57
+Williamson,62,Health care and social assistance,Hispanic,4391.5,"2 adults (1 working), 2 children",1,3913.833,112.205
+Williamson,62,Health care and social assistance,Hispanic,4391.5,"2 adults (1 working), 2 children",2,7827.667,56.102
+Williamson,62,Health care and social assistance,Hispanic,4391.5,"2 adults (both working), 2 children",1,1956.917,224.409
+Williamson,62,Health care and social assistance,Hispanic,4391.5,"2 adults (both working), 2 children",2,3913.833,112.205
+Williamson,62,Health care and social assistance,Not Hispanic,5831.75,1 adult,1,1813.917,321.5
+Williamson,62,Health care and social assistance,Not Hispanic,5831.75,1 adult,2,3627.834,160.75
+Williamson,62,Health care and social assistance,Not Hispanic,5831.75,"1 adult, 2 children",1,3249.578,179.462
+Williamson,62,Health care and social assistance,Not Hispanic,5831.75,"1 adult, 2 children",2,6499.156,89.731
+Williamson,62,Health care and social assistance,Not Hispanic,5831.75,"2 adults (1 working), 2 children",1,3913.833,149.004
+Williamson,62,Health care and social assistance,Not Hispanic,5831.75,"2 adults (1 working), 2 children",2,7827.667,74.502
+Williamson,62,Health care and social assistance,Not Hispanic,5831.75,"2 adults (both working), 2 children",1,1956.917,298.007
+Williamson,62,Health care and social assistance,Not Hispanic,5831.75,"2 adults (both working), 2 children",2,3913.833,149.004
+Webb,62,Health care and social assistance,Hispanic,3179.0,1 adult,1,1407.228,225.905
+Webb,62,Health care and social assistance,Hispanic,3179.0,1 adult,2,2814.457,112.953
+Webb,62,Health care and social assistance,Hispanic,3179.0,"1 adult, 2 children",1,2521.007,126.1
+Webb,62,Health care and social assistance,Hispanic,3179.0,"1 adult, 2 children",2,5042.014,63.05
+Webb,62,Health care and social assistance,Hispanic,3179.0,"2 adults (1 working), 2 children",1,3036.333,104.699
+Webb,62,Health care and social assistance,Hispanic,3179.0,"2 adults (1 working), 2 children",2,6072.667,52.349
+Webb,62,Health care and social assistance,Hispanic,3179.0,"2 adults (both working), 2 children",1,1518.167,209.397
+Webb,62,Health care and social assistance,Hispanic,3179.0,"2 adults (both working), 2 children",2,3036.333,104.699
+Webb,62,Health care and social assistance,Not Hispanic,4472.25,1 adult,1,1407.228,317.806
+Webb,62,Health care and social assistance,Not Hispanic,4472.25,1 adult,2,2814.457,158.903
+Webb,62,Health care and social assistance,Not Hispanic,4472.25,"1 adult, 2 children",1,2521.007,177.399
+Webb,62,Health care and social assistance,Not Hispanic,4472.25,"1 adult, 2 children",2,5042.014,88.7
+Webb,62,Health care and social assistance,Not Hispanic,4472.25,"2 adults (1 working), 2 children",1,3036.333,147.291
+Webb,62,Health care and social assistance,Not Hispanic,4472.25,"2 adults (1 working), 2 children",2,6072.667,73.646
+Webb,62,Health care and social assistance,Not Hispanic,4472.25,"2 adults (both working), 2 children",1,1518.167,294.582
+Webb,62,Health care and social assistance,Not Hispanic,4472.25,"2 adults (both working), 2 children",2,3036.333,147.291
+Cameron,62,Health care and social assistance,Hispanic,2924.75,1 adult,1,1349.45,216.736
+Cameron,62,Health care and social assistance,Hispanic,2924.75,1 adult,2,2698.9,108.368
+Cameron,62,Health care and social assistance,Hispanic,2924.75,"1 adult, 2 children",1,2417.499,120.982
+Cameron,62,Health care and social assistance,Hispanic,2924.75,"1 adult, 2 children",2,4834.998,60.491
+Cameron,62,Health care and social assistance,Hispanic,2924.75,"2 adults (1 working), 2 children",1,2911.667,100.449
+Cameron,62,Health care and social assistance,Hispanic,2924.75,"2 adults (1 working), 2 children",2,5823.333,50.225
+Cameron,62,Health care and social assistance,Hispanic,2924.75,"2 adults (both working), 2 children",1,1455.833,200.899
+Cameron,62,Health care and social assistance,Hispanic,2924.75,"2 adults (both working), 2 children",2,2911.667,100.449
+Cameron,62,Health care and social assistance,Not Hispanic,4799.0,1 adult,1,1349.45,355.626
+Cameron,62,Health care and social assistance,Not Hispanic,4799.0,1 adult,2,2698.9,177.813
+Cameron,62,Health care and social assistance,Not Hispanic,4799.0,"1 adult, 2 children",1,2417.499,198.511
+Cameron,62,Health care and social assistance,Not Hispanic,4799.0,"1 adult, 2 children",2,4834.998,99.255
+Cameron,62,Health care and social assistance,Not Hispanic,4799.0,"2 adults (1 working), 2 children",1,2911.667,164.82
+Cameron,62,Health care and social assistance,Not Hispanic,4799.0,"2 adults (1 working), 2 children",2,5823.333,82.41
+Cameron,62,Health care and social assistance,Not Hispanic,4799.0,"2 adults (both working), 2 children",1,1455.833,329.639
+Cameron,62,Health care and social assistance,Not Hispanic,4799.0,"2 adults (both working), 2 children",2,2911.667,164.82

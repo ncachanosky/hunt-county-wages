@@ -4,12 +4,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "data" / "raw"
 CLEAN = ROOT / "data" / "clean"
-INPUTS = ROOT / "inputs"
-TABLES = ROOT / "output" / "tables"          # public data only; committed
-RESTRICTED = ROOT / "output" / "restricted"  # uses MIT living wages; not committed
+TABLES = ROOT / "output" / "tables"
 
 # Texas counties above 500,000 people plus the main border counties.
-# Value: (name, CBSA code used for the BEA regional price parity)
+# Value: (name, CBSA code of its metro area, for price parities and thresholds)
 COUNTIES = {
     "48141": ("El Paso", "21340"),
     "48201": ("Harris", "26420"),
@@ -45,13 +43,23 @@ INDUSTRIES = {
 BASE_YEAR, YEAR = 2019, 2025  # QWI comparison years (all four quarters)
 ACS_YEAR = 2024               # last year of the 5-year ACS microdata file
 
-# Full-time hours behind the MIT living wage: 40 hours x 52 weeks.
-HOURS_PER_MONTH = 2080 / 12
+# Full-time, year-round work: 40 hours x 52 weeks.
+HOURS_PER_YEAR = 2080
 
-# CPI-U, all items, not seasonally adjusted (BLS, CUUR0000SA0). ACS wages are
-# in 2024 dollars; MIT's 2026 update is in December 2025 dollars.
-CPI_ACS = 313.689   # 2024 annual average
-CPI_MIT = 324.054   # December 2025
+# Families shown against average earnings: (adults, working adults, children).
+FAMILIES = {
+    "1 adult": (1, 1, 0),
+    "1 adult, 2 children": (1, 1, 2),
+    "2 adults (1 working), 2 children": (2, 1, 2),
+    "2 adults (both working), 2 children": (2, 2, 2),
+}
+# Multiples of the poverty threshold reported.
+MULTIPLES = (1, 2)
+
+# CPI-U averages, all items (BLS, CUUR0000SA0). 2025 is the mean of 11 months: BLS
+# did not publish October because of the shutdown. They move ACS amounts from
+# 2024 dollars to the 2025 dollars of QWI and the poverty thresholds.
+CPI_2024, CPI_2025 = 313.689, 321.943
 
 # ACS hourly wages outside this range are treated as reporting errors.
 HOURLY_RANGE = (2, 500)

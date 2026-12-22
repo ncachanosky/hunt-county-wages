@@ -4,10 +4,11 @@ import zipfile
 import numpy as np
 import pandas as pd
 
+from . import thresholds
 from .acs import REPLICATES
-from .config import (BASE_YEAR, CLEAN, COUNTIES, HOURS_PER_MONTH, INDUSTRIES, INPUTS,
-                     MAX_MOE, MIN_WORKERS, NAMES, NO_COUNTY, POOL, POOL_NAME, RAW,
-                     RESTRICTED, STATE, TABLES, YEAR)
+from .config import (BASE_YEAR, CLEAN, COUNTIES, FAMILIES, INDUSTRIES, MAX_MOE,
+                     MIN_WORKERS, MULTIPLES, NAMES, NO_COUNTY, POOL, POOL_NAME, RAW,
+                     STATE, TABLES, YEAR)
 
 ORDER = list(NAMES.values()) + [POOL_NAME]
 GROUPS = ["Not Hispanic", "Hispanic"]
@@ -26,7 +27,7 @@ def tidy(d: pd.DataFrame) -> pd.DataFrame:
     if "industry" in d:
         d.insert(d.columns.get_loc("industry") + 1, "industry_name",
                  d["industry"].map(INDUSTRIES))
-    keys = [c for c in ("industry", "county", "ethnicity", "sample") if c in d]
+    keys = [c for c in ("industry", "county", "ethnicity", "sample", "family", "multiple") if c in d]
     return d.sort_values(keys).reset_index(drop=True)
 
 
@@ -158,80 +159,86 @@ def acs_profile(d: pd.DataFrame) -> pd.DataFrame:
     return tidy(pd.DataFrame(rows))
 
 
-def family_types(d: pd.DataFrame) -> pd.DataFrame:
-    """Share of workers in each MIT family type, by county and ethnicity."""
-    s = d.groupby(["county", "ethnicity", "family_type"])["PWGTP"].sum()
+def household_types(d: pd.DataFrame) -> pd.DataFrame:
+    """Share of workers in each household type, by county and ethnicity."""
+    d = d[d["household_type"].notna()]
+    s = d.groupby(["county", "ethnicity", "household_type"])["PWGTP"].sum()
     s = (100 * s / s.groupby(["county", "ethnicity"]).transform("sum")).unstack(fill_value=0)
     return tidy(s.reset_index().rename_axis(columns=None))
 
 
-def living_wages() -> pd.DataFrame:
-    """Living wages supplied by the user; falls back to the El Paso template."""
-    path = INPUTS / "living_wage.csv"
-    if not path.exists():
-        path = INPUTS / "living_wage_template.csv"
-        print("  inputs/living_wage.csv not found: using the El Paso template only")
-    w = pd.read_csv(path)
-    w["family_type"] = [f"{a}A{k}W{c}C" for a, k, c in
-                        zip(w["adults"], w["working_adults"], w["children"])]
-    assert not w.duplicated(["county", "family_type"]).any()
-    assert w["county"].isin(NAMES.values()).all()
-    return w[["county", "family_type", "hourly_wage"]].rename(
-        columns={"hourly_wage": "living_wage_hourly"})
+def threshold_table() -> pd.DataFrame:
+    """Renter SPM threshold and hourly pay needed, by county and family."""
+    rows = []
+    for c, line in thresholds.base()["renter"].items():
+        for family, (adults, workers, children) in FAMILIES.items():
+            for m in MULTIPLES:
+                annual = m * line * thresholds.scale(adults, children)
+                rows.append({"county": c, "family": family, "multiple": m,
+                             "annual_threshold": annual,
+                             "monthly_per_worker": annual / 12 / workers,
+                             "hourly_per_worker": thresholds.hourly(annual, workers)})
+    return tidy(pd.DataFrame(rows))
 
 
-def adequacy_table(earn: pd.DataFrame, w: pd.DataFrame) -> pd.DataFrame:
-    """Average QWI earnings as a percentage of the monthly living wage."""
-    d = earn[["county", "industry", "ethnicity", "monthly_earnings"]].merge(w, on="county")
-    d["living_wage_monthly"] = d["living_wage_hourly"] * HOURS_PER_MONTH
-    d["earnings_pct_of_living_wage"] = 100 * d["monthly_earnings"] / d["living_wage_monthly"]
+def adequacy_table(earn: pd.DataFrame, t: pd.DataFrame) -> pd.DataFrame:
+    """Average QWI earnings as a percentage of the threshold."""
+    d = earn[["county", "industry", "ethnicity", "monthly_earnings"]].merge(
+        t[["county", "family", "multiple", "monthly_per_worker"]], on="county")
+    d["earnings_pct_of_threshold"] = 100 * d["monthly_earnings"] / d["monthly_per_worker"]
     return tidy(d)
 
 
-def below_table(d: pd.DataFrame, w: pd.DataFrame) -> pd.DataFrame:
-    """Share of workers paid below each living wage (ACS).
+def share_row(key: dict, g: pd.DataFrame, below: pd.Series) -> dict:
+    share, moe = weighted_mean(100 * below, g)
+    return {**key, "share_below_pct": share, "moe90": moe,
+            "use_with_caution": len(g) < MIN_WORKERS or moe > MAX_MOE}
+
+
+def wage_below(d: pd.DataFrame, t: pd.DataFrame) -> pd.DataFrame:
+    """Share of workers whose hourly wage is below what each family needs.
 
     Pooled border counties compare each worker with their own county's threshold.
     """
     rows = []
-    for ftype, t in w.groupby("family_type"):
-        level = t.set_index("county")["living_wage_hourly"]
-        x = d[d["county"].isin(level.index)].copy()
-        x["below"] = x["hourly_wage"] < x["county"].map(level)
-        for key, g in cells(x):
-            if key["county"] == POOL_NAME and not set(POOL) <= set(level.index):
-                continue
-            share, moe = weighted_mean(100 * g["below"], g)
-            rows.append({**key, "family_type": ftype, "share_below_pct": share,
-                         "moe90": moe,
-                         "use_with_caution": len(g) < MIN_WORKERS or moe > MAX_MOE})
+    for (family, m), x in t.groupby(["family", "multiple"]):
+        line = d["county"].map(x.set_index(x["county"].astype(str))["hourly_per_worker"])
+        for key, g in cells(d.assign(line=line)):
+            rows.append(share_row({**key, "family": family, "multiple": m}, g,
+                                  g["hourly_wage"] < g["line"]))
+    return tidy(pd.DataFrame(rows))
+
+
+def household_below(d: pd.DataFrame) -> pd.DataFrame:
+    """Share of workers whose household income is below its own threshold."""
+    rows = []
+    for key, g in cells(d[d["income_to_threshold"].notna()]):
+        for m in MULTIPLES:
+            rows.append(share_row({**key, "multiple": m}, g, g["income_to_threshold"] < m))
     return tidy(pd.DataFrame(rows))
 
 
 def main() -> None:
-    q = pd.read_csv(CLEAN / "qwi_sector.csv", dtype={"industry": str})
-    private = pd.read_csv(CLEAN / "qwi_sector_private.csv", dtype={"industry": str})
-    sub = pd.read_csv(CLEAN / "qwi_subsector.csv", dtype={"industry": str})
+    q, private, sub = (pd.read_csv(CLEAN / f"qwi_{n}.csv", dtype={"industry": str})
+                       for n in ("sector", "sector_private", "subsector"))
     acs = pd.read_pickle(CLEAN / "acs_workers.pkl")
-    w = living_wages()
-    earn = earnings_table(q)
-    public = {
+    earn, needs = earnings_table(q), threshold_table()
+    tables = {
         "1_earnings_by_ethnicity": earn,
         "2_subsectors": subsector_table(sub),
         "3_gap_decomposition": gap_decomposition(q),
         "4_acs_wages_households": acs_profile(acs),
-        "5_family_types": family_types(acs),
+        "5_household_types": household_types(acs),
         "6_qwi_vs_qcew": qcew_check(private),
+        "7_thresholds": needs,
+        "8_earnings_vs_threshold": adequacy_table(earn, needs),
+        "9_workers_paid_below": wage_below(acs, needs),
+        "10_households_below": household_below(acs),
     }
-    restricted = {
-        "7_earnings_vs_living_wage": adequacy_table(earn, w),
-        "8_share_below_living_wage": below_table(acs, w),
-    }
-    for folder, tables in ((TABLES, public), (RESTRICTED, restricted)):
-        folder.mkdir(parents=True, exist_ok=True)
+    TABLES.mkdir(parents=True, exist_ok=True)
+    for name, t in tables.items():
+        t.round(3).to_csv(TABLES / f"{name}.csv", index=False)
+        print(f"  {name}: {len(t)} rows")
+    with pd.ExcelWriter(TABLES / "all_tables.xlsx") as x:
         for name, t in tables.items():
-            t.round(3).to_csv(folder / f"{name}.csv", index=False)
-            print(f"  {folder.name}/{name}.csv: {len(t)} rows")
-    with pd.ExcelWriter(RESTRICTED / "all_tables.xlsx") as x:
-        for name, t in {**public, **restricted}.items():
-            t.round(3).to_excel(x, sheet_name=name[:31], index=False, freeze_panes=(1, 0))
+            t.round(3).to_excel(x, sheet_name=name, index=False, freeze_panes=(1, 0))

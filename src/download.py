@@ -14,6 +14,10 @@ FILES = {
     "qwi_sector_private.csv.gz": f"{QWI}/qwi_tx_rh_f_gc_ns_op_u.csv.gz",
     "qwi_subsector.csv.gz": f"{QWI}/qwi_tx_rh_f_gc_n3_oslp_u.csv.gz",
     "acs_persons.zip": f"{PUMS}/csv_ptx.zip",
+    "acs_households.zip": f"{PUMS}/csv_htx.zip",
+    # Census Supplemental Poverty Measure thresholds by metro area
+    "spm_thresholds.xlsx": "https://www2.census.gov/programs-surveys/demo/tables/"
+                           f"p60/290/SPM-pov-threshold-{YEAR}.xlsx",
     "tract_to_puma.txt": "https://www2.census.gov/geo/docs/maps-data/data/rel2020/"
                          "2020_Census_Tract_to_2020_PUMA.txt",
     "rpp.zip": "https://apps.bea.gov/regional/zip/MARPP.zip",

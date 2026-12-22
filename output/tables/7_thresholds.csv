@@ -1,0 +1,113 @@
+county,family,multiple,annual_threshold,monthly_per_worker,hourly_per_worker
+El Paso,1 adult,1,17049.415,1420.785,8.197
+El Paso,1 adult,2,34098.831,2841.569,16.394
+El Paso,"1 adult, 2 children",1,30543.512,2545.293,14.684
+El Paso,"1 adult, 2 children",2,61087.025,5090.585,29.369
+El Paso,"2 adults (1 working), 2 children",1,36787.0,3065.583,17.686
+El Paso,"2 adults (1 working), 2 children",2,73574.0,6131.167,35.372
+El Paso,"2 adults (both working), 2 children",1,36787.0,1532.792,8.843
+El Paso,"2 adults (both working), 2 children",2,73574.0,3065.583,17.686
+Harris,1 adult,1,19506.697,1625.558,9.378
+Harris,1 adult,2,39013.393,3251.116,18.756
+Harris,"1 adult, 2 children",1,34945.657,2912.138,16.801
+Harris,"1 adult, 2 children",2,69891.315,5824.276,33.602
+Harris,"2 adults (1 working), 2 children",1,42089.0,3507.417,20.235
+Harris,"2 adults (1 working), 2 children",2,84178.0,7014.833,40.47
+Harris,"2 adults (both working), 2 children",1,42089.0,1753.708,10.118
+Harris,"2 adults (both working), 2 children",2,84178.0,3507.417,20.235
+Dallas,1 adult,1,20799.295,1733.275,10.0
+Dallas,1 adult,2,41598.59,3466.549,19.999
+Dallas,"1 adult, 2 children",1,37261.308,3105.109,17.914
+Dallas,"1 adult, 2 children",2,74522.617,6210.218,35.828
+Dallas,"2 adults (1 working), 2 children",1,44878.0,3739.833,21.576
+Dallas,"2 adults (1 working), 2 children",2,89756.0,7479.667,43.152
+Dallas,"2 adults (both working), 2 children",1,44878.0,1869.917,10.788
+Dallas,"2 adults (both working), 2 children",2,89756.0,3739.833,21.576
+Tarrant,1 adult,1,20799.295,1733.275,10.0
+Tarrant,1 adult,2,41598.59,3466.549,19.999
+Tarrant,"1 adult, 2 children",1,37261.308,3105.109,17.914
+Tarrant,"1 adult, 2 children",2,74522.617,6210.218,35.828
+Tarrant,"2 adults (1 working), 2 children",1,44878.0,3739.833,21.576
+Tarrant,"2 adults (1 working), 2 children",2,89756.0,7479.667,43.152
+Tarrant,"2 adults (both working), 2 children",1,44878.0,1869.917,10.788
+Tarrant,"2 adults (both working), 2 children",2,89756.0,3739.833,21.576
+Bexar,1 adult,1,19232.79,1602.732,9.247
+Bexar,1 adult,2,38465.58,3205.465,18.493
+Bexar,"1 adult, 2 children",1,34454.962,2871.247,16.565
+Bexar,"1 adult, 2 children",2,68909.924,5742.494,33.13
+Bexar,"2 adults (1 working), 2 children",1,41498.0,3458.167,19.951
+Bexar,"2 adults (1 working), 2 children",2,82996.0,6916.333,39.902
+Bexar,"2 adults (both working), 2 children",1,41498.0,1729.083,9.975
+Bexar,"2 adults (both working), 2 children",2,82996.0,3458.167,19.951
+Travis,1 adult,1,21767.006,1813.917,10.465
+Travis,1 adult,2,43534.012,3627.834,20.93
+Travis,"1 adult, 2 children",1,38994.933,3249.578,18.748
+Travis,"1 adult, 2 children",2,77989.866,6499.156,37.495
+Travis,"2 adults (1 working), 2 children",1,46966.0,3913.833,22.58
+Travis,"2 adults (1 working), 2 children",2,93932.0,7827.667,45.16
+Travis,"2 adults (both working), 2 children",1,46966.0,1956.917,11.29
+Travis,"2 adults (both working), 2 children",2,93932.0,3913.833,22.58
+Collin,1 adult,1,20799.295,1733.275,10.0
+Collin,1 adult,2,41598.59,3466.549,19.999
+Collin,"1 adult, 2 children",1,37261.308,3105.109,17.914
+Collin,"1 adult, 2 children",2,74522.617,6210.218,35.828
+Collin,"2 adults (1 working), 2 children",1,44878.0,3739.833,21.576
+Collin,"2 adults (1 working), 2 children",2,89756.0,7479.667,43.152
+Collin,"2 adults (both working), 2 children",1,44878.0,1869.917,10.788
+Collin,"2 adults (both working), 2 children",2,89756.0,3739.833,21.576
+Denton,1 adult,1,20799.295,1733.275,10.0
+Denton,1 adult,2,41598.59,3466.549,19.999
+Denton,"1 adult, 2 children",1,37261.308,3105.109,17.914
+Denton,"1 adult, 2 children",2,74522.617,6210.218,35.828
+Denton,"2 adults (1 working), 2 children",1,44878.0,3739.833,21.576
+Denton,"2 adults (1 working), 2 children",2,89756.0,7479.667,43.152
+Denton,"2 adults (both working), 2 children",1,44878.0,1869.917,10.788
+Denton,"2 adults (both working), 2 children",2,89756.0,3739.833,21.576
+Fort Bend,1 adult,1,19506.697,1625.558,9.378
+Fort Bend,1 adult,2,39013.393,3251.116,18.756
+Fort Bend,"1 adult, 2 children",1,34945.657,2912.138,16.801
+Fort Bend,"1 adult, 2 children",2,69891.315,5824.276,33.602
+Fort Bend,"2 adults (1 working), 2 children",1,42089.0,3507.417,20.235
+Fort Bend,"2 adults (1 working), 2 children",2,84178.0,7014.833,40.47
+Fort Bend,"2 adults (both working), 2 children",1,42089.0,1753.708,10.118
+Fort Bend,"2 adults (both working), 2 children",2,84178.0,3507.417,20.235
+Hidalgo,1 adult,1,16604.027,1383.669,7.983
+Hidalgo,1 adult,2,33208.055,2767.338,15.965
+Hidalgo,"1 adult, 2 children",1,29745.613,2478.801,14.301
+Hidalgo,"1 adult, 2 children",2,59491.227,4957.602,28.602
+Hidalgo,"2 adults (1 working), 2 children",1,35826.0,2985.5,17.224
+Hidalgo,"2 adults (1 working), 2 children",2,71652.0,5971.0,34.448
+Hidalgo,"2 adults (both working), 2 children",1,35826.0,1492.75,8.612
+Hidalgo,"2 adults (both working), 2 children",2,71652.0,2985.5,17.224
+Montgomery,1 adult,1,19506.697,1625.558,9.378
+Montgomery,1 adult,2,39013.393,3251.116,18.756
+Montgomery,"1 adult, 2 children",1,34945.657,2912.138,16.801
+Montgomery,"1 adult, 2 children",2,69891.315,5824.276,33.602
+Montgomery,"2 adults (1 working), 2 children",1,42089.0,3507.417,20.235
+Montgomery,"2 adults (1 working), 2 children",2,84178.0,7014.833,40.47
+Montgomery,"2 adults (both working), 2 children",1,42089.0,1753.708,10.118
+Montgomery,"2 adults (both working), 2 children",2,84178.0,3507.417,20.235
+Williamson,1 adult,1,21767.006,1813.917,10.465
+Williamson,1 adult,2,43534.012,3627.834,20.93
+Williamson,"1 adult, 2 children",1,38994.933,3249.578,18.748
+Williamson,"1 adult, 2 children",2,77989.866,6499.156,37.495
+Williamson,"2 adults (1 working), 2 children",1,46966.0,3913.833,22.58
+Williamson,"2 adults (1 working), 2 children",2,93932.0,7827.667,45.16
+Williamson,"2 adults (both working), 2 children",1,46966.0,1956.917,11.29
+Williamson,"2 adults (both working), 2 children",2,93932.0,3913.833,22.58
+Webb,1 adult,1,16886.74,1407.228,8.119
+Webb,1 adult,2,33773.48,2814.457,16.237
+Webb,"1 adult, 2 children",1,30252.084,2521.007,14.544
+Webb,"1 adult, 2 children",2,60504.168,5042.014,29.089
+Webb,"2 adults (1 working), 2 children",1,36436.0,3036.333,17.517
+Webb,"2 adults (1 working), 2 children",2,72872.0,6072.667,35.035
+Webb,"2 adults (both working), 2 children",1,36436.0,1518.167,8.759
+Webb,"2 adults (both working), 2 children",2,72872.0,3036.333,17.517
+Cameron,1 adult,1,16193.399,1349.45,7.785
+Cameron,1 adult,2,32386.798,2698.9,15.571
+Cameron,"1 adult, 2 children",1,29009.985,2417.499,13.947
+Cameron,"1 adult, 2 children",2,58019.97,4834.998,27.894
+Cameron,"2 adults (1 working), 2 children",1,34940.0,2911.667,16.798
+Cameron,"2 adults (1 working), 2 children",2,69880.0,5823.333,33.596
+Cameron,"2 adults (both working), 2 children",1,34940.0,1455.833,8.399
+Cameron,"2 adults (both working), 2 children",2,69880.0,2911.667,16.798

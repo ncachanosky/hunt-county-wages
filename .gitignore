@@ -1,9 +1,6 @@
 # Downloads and working files (rebuilt by run.py)
 data/
-# Living wage values are licensed by MIT: never commit them
-inputs/living_wage.csv
-output/restricted/
-# Correspondence and sample tables shared by email
+# Correspondence and drafts that should stay off GitHub
 private/
 __pycache__/
 *.pyc

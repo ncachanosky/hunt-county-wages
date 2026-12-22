@@ -3,8 +3,8 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from src import acs, qwi, tables
-from src.config import HOURS_PER_MONTH, YEAR
+from src import acs, qwi, tables, thresholds
+from src.config import YEAR
 
 
 def test_industry_codes():
@@ -12,11 +12,17 @@ def test_industry_codes():
     assert acs.industry(s).tolist() == ["23", "31-33", "31-33", "54", "61", "62", "", ""]
 
 
-@pytest.mark.parametrize("counts,expected", [
-    ((1, 1, 2), "1A1W2C"), ((2, 1, 5), "2A1W3C"), ((2, 2, 0), "2A2W0C"),
-    ((3, 2, 0), "other"), ((1, 0, 1), "other")])
-def test_family_type(counts, expected):
-    assert acs.family_type(*counts) == expected
+def test_household_types():
+    r = acs.household_type(pd.Series([1, 1, 2, 2, 3]), pd.Series([0, 2, 0, 1, 1]))
+    assert r.tolist() == ["1 adult, no children", "1 adult, children",
+                          "2 adults, no children", "2 adults, children", "3 or more adults"]
+
+
+@pytest.mark.parametrize("adults,children,census", [
+    # Renter thresholds that Census publishes for Alabama Nonmetro (base 33,536)
+    (1, 1, 23454.01), (1, 2, 27844.27), (1, 3, 31954.87), (2, 2, 33536)])
+def test_scale_matches_census(adults, children, census):
+    assert 33536 * thresholds.scale(adults, children) == pytest.approx(census, abs=1)
 
 
 def test_annual_needs_four_published_quarters():
@@ -45,5 +51,6 @@ def test_replicate_error_is_zero_when_weights_agree():
     assert tables.weighted_mean(pd.Series([0, 0, 100, 100]), d) == (50, 0)
 
 
-def test_monthly_hours_match_mit_full_time_year():
-    assert HOURS_PER_MONTH * 12 == pytest.approx(2080)
+def test_hourly_need_splits_between_workers():
+    assert thresholds.hourly(41600, 1) == 20
+    assert thresholds.hourly(41600, 2) == 10

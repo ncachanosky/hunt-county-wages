@@ -4,7 +4,8 @@ import zipfile
 import numpy as np
 import pandas as pd
 
-from .config import CLEAN, CPI_ACS, CPI_MIT, HOURLY_RANGE, NAMES, RAW
+from . import thresholds
+from .config import CLEAN, CPI_2024, CPI_2025, HOURLY_RANGE, NAMES, RAW
 
 REPLICATES = [f"PWGTP{i}" for i in range(1, 81)]
 
@@ -29,17 +30,18 @@ def industry(naicsp: pd.Series) -> pd.Series:
         ["23", "31-33", "54", "61", "62"], ""), index=s.index)
 
 
-def family_type(adults, workers, children) -> str:
-    """MIT family type from household counts; 'other' has no MIT equivalent."""
-    if adults not in (1, 2) or not 1 <= workers <= adults:
-        return "other"
-    return f"{adults}A{workers}W{min(children, 3)}C"
+def household_type(adults, children) -> np.ndarray:
+    """Household type from the number of adults (18+) and children."""
+    one, two, kids = adults == 1, adults == 2, children > 0
+    return np.select([one & ~kids, one & kids, two & ~kids, two & kids],
+                     ["1 adult, no children", "1 adult, children",
+                      "2 adults, no children", "2 adults, children"], "3 or more adults")
 
 
 def main() -> None:
     county = puma_to_county()
     cols = ["SERIALNO", "PUMA", "PWGTP", "ADJINC", "AGEP", "COW", "WAGP", "WKHP",
-            "WKWN", "HISP", "NAICSP", "RELSHIPP", "PERNP"] + REPLICATES
+            "WKWN", "HISP", "NAICSP"] + REPLICATES
     text = {"SERIALNO": str, "PUMA": str, "NAICSP": str}
     with zipfile.ZipFile(RAW / "acs_persons.zip") as z:
         name = next(n for n in z.namelist() if n.startswith("psam_p"))
@@ -49,25 +51,38 @@ def main() -> None:
             parts.append(c[c["county"].notna()])
     d = pd.concat(parts, ignore_index=True)
 
-    # Household composition, counted over everyone in the household.
-    # RELSHIPP 37 and 38 are group quarters, which are not households.
+    # Household composition, counted over everyone in the household. Workers in
+    # group quarters have no household income and stay out of household results.
     d["adult"] = d["AGEP"] >= 18
-    d["earner"] = d["adult"] & (d["PERNP"] > 0)
-    h = d.groupby("SERIALNO").agg(household_size=("AGEP", "size"), adults=("adult", "sum"),
-                                  earners=("earner", "sum"))
-    d = d.join(h, on="SERIALNO")
-    kids = d["household_size"] - d["adults"]
-    d["family_type"] = [family_type(*x) for x in zip(d["adults"], d["earners"], kids)]
-    d.loc[d["RELSHIPP"].isin([37, 38]), ["family_type", "household_size"]] = ["other", np.nan]
+    d = d.join(d.groupby("SERIALNO").agg(household_size=("AGEP", "size"),
+                                         adults=("adult", "sum")), on="SERIALNO")
+    with zipfile.ZipFile(RAW / "acs_households.zip") as z:
+        name = next(n for n in z.namelist() if n.startswith("psam_h"))
+        h = pd.read_csv(z.open(name), usecols=["SERIALNO", "HINCP", "TEN"],
+                        dtype={"SERIALNO": str})
+    d = d.merge(h, on="SERIALNO", how="left", validate="m:1")
+    d = d[d["AGEP"] >= 16].copy()
+    children = d["household_size"] - d["adults"]
+    d["household_type"] = household_type(d["adults"], children)
+
+    # ADJINC puts amounts in 2024 dollars; the CPI step moves them to 2025.
+    real = d["ADJINC"] / 1e6 * CPI_2025 / CPI_2024
+
+    # Household income over the SPM threshold for its own size, tenure and metro.
+    # TEN: 1 mortgage, 2 owned outright, 3 rented, 4 occupied without rent (as renter).
+    tenure = d["TEN"].map(dict(zip([1, 2, 3, 4], thresholds.TENURES + ["renter"])))
+    line = pd.Series(thresholds.base().stack().reindex(
+        pd.MultiIndex.from_arrays([d["county"], tenure])).to_numpy(), index=d.index)
+    line *= thresholds.scale(d["adults"].clip(lower=1), children)
+    d["income_to_threshold"] = d["HINCP"] * real / line
+    d.loc[d["HINCP"].isna(), ["household_size", "household_type"]] = [np.nan, None]
 
     # Employees (private, nonprofit, government) aged 16+ with positive wages.
     d["industry"] = industry(d["NAICSP"])
-    d = d[(d["AGEP"] >= 16) & d["COW"].between(1, 5) & (d["WAGP"] > 0)
+    d = d[d["COW"].between(1, 5) & (d["WAGP"] > 0)
           & (d["WKHP"] > 0) & (d["WKWN"] > 0) & (d["industry"] != "")].copy()
 
-    # ADJINC puts wages in 2024 dollars; the CPI step matches MIT's dollars.
-    real = d["WAGP"] * d["ADJINC"] / 1e6 * CPI_MIT / CPI_ACS
-    d["hourly_wage"] = real / (d["WKHP"] * d["WKWN"])
+    d["hourly_wage"] = d["WAGP"] * real[d.index] / (d["WKHP"] * d["WKWN"])
     kept = d["hourly_wage"].between(*HOURLY_RANGE)
     print(f"  {len(d):,} workers; {(~kept).mean():.1%} dropped for implausible hourly wages")
     d = d[kept]
@@ -75,4 +90,4 @@ def main() -> None:
     d["full_time"] = (d["WKHP"] >= 35) & (d["WKWN"] >= 50)
     CLEAN.mkdir(parents=True, exist_ok=True)
     d[["county", "industry", "ethnicity", "full_time", "hourly_wage", "household_size",
-       "family_type", "PWGTP"] + REPLICATES].to_pickle(CLEAN / "acs_workers.pkl")
+       "household_type", "income_to_threshold", "PWGTP"] + REPLICATES].to_pickle(CLEAN / "acs_workers.pkl")
