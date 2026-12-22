@@ -239,6 +239,246 @@ Cameron,31-33,Manufacturing,Not Hispanic,"full-time, year-round",48,2x poverty t
 "Hidalgo, Webb and Cameron (pooled)",31-33,Manufacturing,Not Hispanic,all workers,145,2x poverty threshold,13.887,5.682,False
 "Hidalgo, Webb and Cameron (pooled)",31-33,Manufacturing,Not Hispanic,"full-time, year-round",121,1x poverty threshold,1.042,1.45,False
 "Hidalgo, Webb and Cameron (pooled)",31-33,Manufacturing,Not Hispanic,"full-time, year-round",121,2x poverty threshold,7.769,4.143,False
+El Paso,44-45,Retail trade,Hispanic,all workers,1418,1x poverty threshold,16.361,3.003,False
+El Paso,44-45,Retail trade,Hispanic,all workers,1418,2x poverty threshold,45.124,3.243,False
+El Paso,44-45,Retail trade,Hispanic,"full-time, year-round",797,1x poverty threshold,11.477,3.357,False
+El Paso,44-45,Retail trade,Hispanic,"full-time, year-round",797,2x poverty threshold,38.882,4.27,False
+El Paso,44-45,Retail trade,Not Hispanic,all workers,245,1x poverty threshold,6.59,2.821,False
+El Paso,44-45,Retail trade,Not Hispanic,all workers,245,2x poverty threshold,42.088,7.515,False
+El Paso,44-45,Retail trade,Not Hispanic,"full-time, year-round",132,1x poverty threshold,1.804,2.458,False
+El Paso,44-45,Retail trade,Not Hispanic,"full-time, year-round",132,2x poverty threshold,40.316,9.214,False
+Harris,44-45,Retail trade,Hispanic,all workers,3744,1x poverty threshold,14.039,1.34,False
+Harris,44-45,Retail trade,Hispanic,all workers,3744,2x poverty threshold,46.659,1.628,False
+Harris,44-45,Retail trade,Hispanic,"full-time, year-round",2180,1x poverty threshold,8.251,1.249,False
+Harris,44-45,Retail trade,Hispanic,"full-time, year-round",2180,2x poverty threshold,37.908,1.88,False
+Harris,44-45,Retail trade,Not Hispanic,all workers,4506,1x poverty threshold,12.176,1.345,False
+Harris,44-45,Retail trade,Not Hispanic,all workers,4506,2x poverty threshold,34.921,1.537,False
+Harris,44-45,Retail trade,Not Hispanic,"full-time, year-round",2697,1x poverty threshold,7.343,1.166,False
+Harris,44-45,Retail trade,Not Hispanic,"full-time, year-round",2697,2x poverty threshold,27.051,1.874,False
+Dallas,44-45,Retail trade,Hispanic,all workers,2040,1x poverty threshold,11.622,1.57,False
+Dallas,44-45,Retail trade,Hispanic,all workers,2040,2x poverty threshold,45.177,2.62,False
+Dallas,44-45,Retail trade,Hispanic,"full-time, year-round",1291,1x poverty threshold,7.18,1.481,False
+Dallas,44-45,Retail trade,Hispanic,"full-time, year-round",1291,2x poverty threshold,38.79,3.011,False
+Dallas,44-45,Retail trade,Not Hispanic,all workers,3563,1x poverty threshold,10.429,1.033,False
+Dallas,44-45,Retail trade,Not Hispanic,all workers,3563,2x poverty threshold,34.831,1.951,False
+Dallas,44-45,Retail trade,Not Hispanic,"full-time, year-round",2304,1x poverty threshold,6.496,1.235,False
+Dallas,44-45,Retail trade,Not Hispanic,"full-time, year-round",2304,2x poverty threshold,28.151,2.255,False
+Tarrant,44-45,Retail trade,Hispanic,all workers,1395,1x poverty threshold,11.08,1.783,False
+Tarrant,44-45,Retail trade,Hispanic,all workers,1395,2x poverty threshold,44.977,2.924,False
+Tarrant,44-45,Retail trade,Hispanic,"full-time, year-round",828,1x poverty threshold,7.152,1.785,False
+Tarrant,44-45,Retail trade,Hispanic,"full-time, year-round",828,2x poverty threshold,38.445,3.572,False
+Tarrant,44-45,Retail trade,Not Hispanic,all workers,3631,1x poverty threshold,8.298,1.108,False
+Tarrant,44-45,Retail trade,Not Hispanic,all workers,3631,2x poverty threshold,30.041,1.654,False
+Tarrant,44-45,Retail trade,Not Hispanic,"full-time, year-round",2256,1x poverty threshold,4.527,1.234,False
+Tarrant,44-45,Retail trade,Not Hispanic,"full-time, year-round",2256,2x poverty threshold,25.786,1.994,False
+Bexar,44-45,Retail trade,Hispanic,all workers,2589,1x poverty threshold,13.517,2.222,False
+Bexar,44-45,Retail trade,Hispanic,all workers,2589,2x poverty threshold,40.384,2.724,False
+Bexar,44-45,Retail trade,Hispanic,"full-time, year-round",1533,1x poverty threshold,6.598,1.821,False
+Bexar,44-45,Retail trade,Hispanic,"full-time, year-round",1533,2x poverty threshold,30.729,2.856,False
+Bexar,44-45,Retail trade,Not Hispanic,all workers,1627,1x poverty threshold,9.099,1.7,False
+Bexar,44-45,Retail trade,Not Hispanic,all workers,1627,2x poverty threshold,28.259,2.905,False
+Bexar,44-45,Retail trade,Not Hispanic,"full-time, year-round",990,1x poverty threshold,4.373,1.422,False
+Bexar,44-45,Retail trade,Not Hispanic,"full-time, year-round",990,2x poverty threshold,20.015,2.79,False
+Travis,44-45,Retail trade,Hispanic,all workers,720,1x poverty threshold,14.019,2.962,False
+Travis,44-45,Retail trade,Hispanic,all workers,720,2x poverty threshold,40.323,4.221,False
+Travis,44-45,Retail trade,Hispanic,"full-time, year-round",415,1x poverty threshold,6.028,2.517,False
+Travis,44-45,Retail trade,Hispanic,"full-time, year-round",415,2x poverty threshold,29.892,5.237,False
+Travis,44-45,Retail trade,Not Hispanic,all workers,1725,1x poverty threshold,7.094,1.322,False
+Travis,44-45,Retail trade,Not Hispanic,all workers,1725,2x poverty threshold,25.3,2.732,False
+Travis,44-45,Retail trade,Not Hispanic,"full-time, year-round",1096,1x poverty threshold,2.467,0.981,False
+Travis,44-45,Retail trade,Not Hispanic,"full-time, year-round",1096,2x poverty threshold,19.331,2.948,False
+Collin,44-45,Retail trade,Hispanic,all workers,374,1x poverty threshold,6.799,2.705,False
+Collin,44-45,Retail trade,Hispanic,all workers,374,2x poverty threshold,30.047,5.245,False
+Collin,44-45,Retail trade,Hispanic,"full-time, year-round",217,1x poverty threshold,4.511,2.523,False
+Collin,44-45,Retail trade,Hispanic,"full-time, year-round",217,2x poverty threshold,25.891,6.874,False
+Collin,44-45,Retail trade,Not Hispanic,all workers,2274,1x poverty threshold,5.578,1.316,False
+Collin,44-45,Retail trade,Not Hispanic,all workers,2274,2x poverty threshold,21.153,1.927,False
+Collin,44-45,Retail trade,Not Hispanic,"full-time, year-round",1333,1x poverty threshold,3.722,1.444,False
+Collin,44-45,Retail trade,Not Hispanic,"full-time, year-round",1333,2x poverty threshold,17.196,2.208,False
+Denton,44-45,Retail trade,Hispanic,all workers,441,1x poverty threshold,4.733,1.751,False
+Denton,44-45,Retail trade,Hispanic,all workers,441,2x poverty threshold,33.204,4.628,False
+Denton,44-45,Retail trade,Hispanic,"full-time, year-round",278,1x poverty threshold,1.42,1.083,False
+Denton,44-45,Retail trade,Hispanic,"full-time, year-round",278,2x poverty threshold,25.358,5.451,False
+Denton,44-45,Retail trade,Not Hispanic,all workers,2078,1x poverty threshold,5.548,0.952,False
+Denton,44-45,Retail trade,Not Hispanic,all workers,2078,2x poverty threshold,22.678,2.074,False
+Denton,44-45,Retail trade,Not Hispanic,"full-time, year-round",1298,1x poverty threshold,2.008,0.926,False
+Denton,44-45,Retail trade,Not Hispanic,"full-time, year-round",1298,2x poverty threshold,15.729,2.445,False
+Fort Bend,44-45,Retail trade,Hispanic,all workers,321,1x poverty threshold,10.073,3.642,False
+Fort Bend,44-45,Retail trade,Hispanic,all workers,321,2x poverty threshold,33.836,5.916,False
+Fort Bend,44-45,Retail trade,Hispanic,"full-time, year-round",189,1x poverty threshold,6.838,3.904,False
+Fort Bend,44-45,Retail trade,Hispanic,"full-time, year-round",189,2x poverty threshold,32.347,7.735,False
+Fort Bend,44-45,Retail trade,Not Hispanic,all workers,1019,1x poverty threshold,4.014,1.197,False
+Fort Bend,44-45,Retail trade,Not Hispanic,all workers,1019,2x poverty threshold,21.312,2.976,False
+Fort Bend,44-45,Retail trade,Not Hispanic,"full-time, year-round",591,1x poverty threshold,1.773,0.802,False
+Fort Bend,44-45,Retail trade,Not Hispanic,"full-time, year-round",591,2x poverty threshold,18.776,3.552,False
+Hidalgo,44-45,Retail trade,Hispanic,all workers,1640,1x poverty threshold,15.427,1.778,False
+Hidalgo,44-45,Retail trade,Hispanic,all workers,1640,2x poverty threshold,46.371,2.944,False
+Hidalgo,44-45,Retail trade,Hispanic,"full-time, year-round",912,1x poverty threshold,9.016,1.791,False
+Hidalgo,44-45,Retail trade,Hispanic,"full-time, year-round",912,2x poverty threshold,36.299,3.249,False
+Hidalgo,44-45,Retail trade,Not Hispanic,all workers,105,1x poverty threshold,15.464,11.888,True
+Hidalgo,44-45,Retail trade,Not Hispanic,all workers,105,2x poverty threshold,34.72,12.843,True
+Hidalgo,44-45,Retail trade,Not Hispanic,"full-time, year-round",64,1x poverty threshold,4.17,5.419,True
+Hidalgo,44-45,Retail trade,Not Hispanic,"full-time, year-round",64,2x poverty threshold,26.887,11.996,True
+Montgomery,44-45,Retail trade,Hispanic,all workers,302,1x poverty threshold,10.145,3.524,False
+Montgomery,44-45,Retail trade,Hispanic,all workers,302,2x poverty threshold,37.627,5.695,False
+Montgomery,44-45,Retail trade,Hispanic,"full-time, year-round",174,1x poverty threshold,3.155,2.101,False
+Montgomery,44-45,Retail trade,Hispanic,"full-time, year-round",174,2x poverty threshold,26.901,6.719,False
+Montgomery,44-45,Retail trade,Not Hispanic,all workers,836,1x poverty threshold,5.514,1.893,False
+Montgomery,44-45,Retail trade,Not Hispanic,all workers,836,2x poverty threshold,23.918,3.948,False
+Montgomery,44-45,Retail trade,Not Hispanic,"full-time, year-round",502,1x poverty threshold,4.156,1.944,False
+Montgomery,44-45,Retail trade,Not Hispanic,"full-time, year-round",502,2x poverty threshold,18.947,3.903,False
+Williamson,44-45,Retail trade,Hispanic,all workers,412,1x poverty threshold,7.049,2.649,False
+Williamson,44-45,Retail trade,Hispanic,all workers,412,2x poverty threshold,34.548,5.56,False
+Williamson,44-45,Retail trade,Hispanic,"full-time, year-round",224,1x poverty threshold,5.832,3.498,False
+Williamson,44-45,Retail trade,Hispanic,"full-time, year-round",224,2x poverty threshold,28.433,6.716,False
+Williamson,44-45,Retail trade,Not Hispanic,all workers,1290,1x poverty threshold,4.046,1.089,False
+Williamson,44-45,Retail trade,Not Hispanic,all workers,1290,2x poverty threshold,20.76,2.766,False
+Williamson,44-45,Retail trade,Not Hispanic,"full-time, year-round",820,1x poverty threshold,1.728,0.831,False
+Williamson,44-45,Retail trade,Not Hispanic,"full-time, year-round",820,2x poverty threshold,15.214,2.632,False
+Webb,44-45,Retail trade,Hispanic,all workers,616,1x poverty threshold,11.173,2.524,False
+Webb,44-45,Retail trade,Hispanic,all workers,616,2x poverty threshold,47.085,4.903,False
+Webb,44-45,Retail trade,Hispanic,"full-time, year-round",335,1x poverty threshold,8.312,2.976,False
+Webb,44-45,Retail trade,Hispanic,"full-time, year-round",335,2x poverty threshold,39.572,6.478,False
+Webb,44-45,Retail trade,Not Hispanic,all workers,21,1x poverty threshold,8.096,13.137,True
+Webb,44-45,Retail trade,Not Hispanic,all workers,21,2x poverty threshold,53.392,27.795,True
+Webb,44-45,Retail trade,Not Hispanic,"full-time, year-round",10,1x poverty threshold,0.0,0.0,True
+Webb,44-45,Retail trade,Not Hispanic,"full-time, year-round",10,2x poverty threshold,45.923,40.548,True
+Cameron,44-45,Retail trade,Hispanic,all workers,742,1x poverty threshold,12.095,2.478,False
+Cameron,44-45,Retail trade,Hispanic,all workers,742,2x poverty threshold,43.535,5.352,False
+Cameron,44-45,Retail trade,Hispanic,"full-time, year-round",421,1x poverty threshold,6.755,2.35,False
+Cameron,44-45,Retail trade,Hispanic,"full-time, year-round",421,2x poverty threshold,36.041,7.253,False
+Cameron,44-45,Retail trade,Not Hispanic,all workers,65,1x poverty threshold,12.773,9.288,True
+Cameron,44-45,Retail trade,Not Hispanic,all workers,65,2x poverty threshold,24.958,11.105,True
+Cameron,44-45,Retail trade,Not Hispanic,"full-time, year-round",36,1x poverty threshold,0.0,0.0,True
+Cameron,44-45,Retail trade,Not Hispanic,"full-time, year-round",36,2x poverty threshold,15.611,11.936,True
+"Hidalgo, Webb and Cameron (pooled)",44-45,Retail trade,Hispanic,all workers,2998,1x poverty threshold,13.735,1.325,False
+"Hidalgo, Webb and Cameron (pooled)",44-45,Retail trade,Hispanic,all workers,2998,2x poverty threshold,45.819,2.472,False
+"Hidalgo, Webb and Cameron (pooled)",44-45,Retail trade,Hispanic,"full-time, year-round",1668,1x poverty threshold,8.306,1.218,False
+"Hidalgo, Webb and Cameron (pooled)",44-45,Retail trade,Hispanic,"full-time, year-round",1668,2x poverty threshold,36.888,2.903,False
+"Hidalgo, Webb and Cameron (pooled)",44-45,Retail trade,Not Hispanic,all workers,191,1x poverty threshold,13.958,8.342,False
+"Hidalgo, Webb and Cameron (pooled)",44-45,Retail trade,Not Hispanic,all workers,191,2x poverty threshold,34.013,9.252,False
+"Hidalgo, Webb and Cameron (pooled)",44-45,Retail trade,Not Hispanic,"full-time, year-round",110,1x poverty threshold,2.518,3.327,False
+"Hidalgo, Webb and Cameron (pooled)",44-45,Retail trade,Not Hispanic,"full-time, year-round",110,2x poverty threshold,25.488,9.088,False
+El Paso,48-49,Transportation and warehousing,Hispanic,all workers,823,1x poverty threshold,9.459,2.373,False
+El Paso,48-49,Transportation and warehousing,Hispanic,all workers,823,2x poverty threshold,36.854,4.934,False
+El Paso,48-49,Transportation and warehousing,Hispanic,"full-time, year-round",611,1x poverty threshold,5.956,2.352,False
+El Paso,48-49,Transportation and warehousing,Hispanic,"full-time, year-round",611,2x poverty threshold,33.178,5.031,False
+El Paso,48-49,Transportation and warehousing,Not Hispanic,all workers,144,1x poverty threshold,6.669,7.831,False
+El Paso,48-49,Transportation and warehousing,Not Hispanic,all workers,144,2x poverty threshold,19.571,8.647,False
+El Paso,48-49,Transportation and warehousing,Not Hispanic,"full-time, year-round",102,1x poverty threshold,1.125,1.282,False
+El Paso,48-49,Transportation and warehousing,Not Hispanic,"full-time, year-round",102,2x poverty threshold,14.213,7.094,False
+Harris,48-49,Transportation and warehousing,Hispanic,all workers,1674,1x poverty threshold,9.991,1.592,False
+Harris,48-49,Transportation and warehousing,Hispanic,all workers,1674,2x poverty threshold,37.75,2.518,False
+Harris,48-49,Transportation and warehousing,Hispanic,"full-time, year-round",1208,1x poverty threshold,6.629,1.369,False
+Harris,48-49,Transportation and warehousing,Hispanic,"full-time, year-round",1208,2x poverty threshold,32.14,2.836,False
+Harris,48-49,Transportation and warehousing,Not Hispanic,all workers,2549,1x poverty threshold,9.049,1.377,False
+Harris,48-49,Transportation and warehousing,Not Hispanic,all workers,2549,2x poverty threshold,24.97,2.135,False
+Harris,48-49,Transportation and warehousing,Not Hispanic,"full-time, year-round",1803,1x poverty threshold,5.089,1.293,False
+Harris,48-49,Transportation and warehousing,Not Hispanic,"full-time, year-round",1803,2x poverty threshold,18.628,2.051,False
+Dallas,48-49,Transportation and warehousing,Hispanic,all workers,1052,1x poverty threshold,11.124,2.181,False
+Dallas,48-49,Transportation and warehousing,Hispanic,all workers,1052,2x poverty threshold,42.838,3.143,False
+Dallas,48-49,Transportation and warehousing,Hispanic,"full-time, year-round",781,1x poverty threshold,7.113,1.959,False
+Dallas,48-49,Transportation and warehousing,Hispanic,"full-time, year-round",781,2x poverty threshold,36.71,3.716,False
+Dallas,48-49,Transportation and warehousing,Not Hispanic,all workers,2007,1x poverty threshold,6.913,1.39,False
+Dallas,48-49,Transportation and warehousing,Not Hispanic,all workers,2007,2x poverty threshold,28.577,2.687,False
+Dallas,48-49,Transportation and warehousing,Not Hispanic,"full-time, year-round",1480,1x poverty threshold,3.683,1.059,False
+Dallas,48-49,Transportation and warehousing,Not Hispanic,"full-time, year-round",1480,2x poverty threshold,22.321,2.746,False
+Tarrant,48-49,Transportation and warehousing,Hispanic,all workers,815,1x poverty threshold,7.744,1.981,False
+Tarrant,48-49,Transportation and warehousing,Hispanic,all workers,815,2x poverty threshold,34.947,4.209,False
+Tarrant,48-49,Transportation and warehousing,Hispanic,"full-time, year-round",623,1x poverty threshold,5.094,1.659,False
+Tarrant,48-49,Transportation and warehousing,Hispanic,"full-time, year-round",623,2x poverty threshold,31.62,4.426,False
+Tarrant,48-49,Transportation and warehousing,Not Hispanic,all workers,2669,1x poverty threshold,6.527,1.185,False
+Tarrant,48-49,Transportation and warehousing,Not Hispanic,all workers,2669,2x poverty threshold,23.377,1.842,False
+Tarrant,48-49,Transportation and warehousing,Not Hispanic,"full-time, year-round",1983,1x poverty threshold,4.066,1.0,False
+Tarrant,48-49,Transportation and warehousing,Not Hispanic,"full-time, year-round",1983,2x poverty threshold,18.353,2.217,False
+Bexar,48-49,Transportation and warehousing,Hispanic,all workers,889,1x poverty threshold,9.596,2.089,False
+Bexar,48-49,Transportation and warehousing,Hispanic,all workers,889,2x poverty threshold,36.784,3.945,False
+Bexar,48-49,Transportation and warehousing,Hispanic,"full-time, year-round",635,1x poverty threshold,4.684,1.451,False
+Bexar,48-49,Transportation and warehousing,Hispanic,"full-time, year-round",635,2x poverty threshold,26.957,3.971,False
+Bexar,48-49,Transportation and warehousing,Not Hispanic,all workers,609,1x poverty threshold,9.73,3.137,False
+Bexar,48-49,Transportation and warehousing,Not Hispanic,all workers,609,2x poverty threshold,28.65,4.061,False
+Bexar,48-49,Transportation and warehousing,Not Hispanic,"full-time, year-round",410,1x poverty threshold,6.65,2.907,False
+Bexar,48-49,Transportation and warehousing,Not Hispanic,"full-time, year-round",410,2x poverty threshold,23.901,4.522,False
+Travis,48-49,Transportation and warehousing,Hispanic,all workers,212,1x poverty threshold,12.403,4.613,False
+Travis,48-49,Transportation and warehousing,Hispanic,all workers,212,2x poverty threshold,38.394,8.689,False
+Travis,48-49,Transportation and warehousing,Hispanic,"full-time, year-round",150,1x poverty threshold,6.107,3.223,False
+Travis,48-49,Transportation and warehousing,Hispanic,"full-time, year-round",150,2x poverty threshold,32.577,11.106,True
+Travis,48-49,Transportation and warehousing,Not Hispanic,all workers,479,1x poverty threshold,8.267,2.634,False
+Travis,48-49,Transportation and warehousing,Not Hispanic,all workers,479,2x poverty threshold,22.261,4.079,False
+Travis,48-49,Transportation and warehousing,Not Hispanic,"full-time, year-round",309,1x poverty threshold,3.363,2.115,False
+Travis,48-49,Transportation and warehousing,Not Hispanic,"full-time, year-round",309,2x poverty threshold,15.395,4.539,False
+Collin,48-49,Transportation and warehousing,Hispanic,all workers,109,1x poverty threshold,12.492,7.529,False
+Collin,48-49,Transportation and warehousing,Hispanic,all workers,109,2x poverty threshold,34.476,9.312,False
+Collin,48-49,Transportation and warehousing,Hispanic,"full-time, year-round",66,1x poverty threshold,10.941,9.737,True
+Collin,48-49,Transportation and warehousing,Hispanic,"full-time, year-round",66,2x poverty threshold,24.347,12.592,True
+Collin,48-49,Transportation and warehousing,Not Hispanic,all workers,690,1x poverty threshold,4.965,2.317,False
+Collin,48-49,Transportation and warehousing,Not Hispanic,all workers,690,2x poverty threshold,16.813,3.533,False
+Collin,48-49,Transportation and warehousing,Not Hispanic,"full-time, year-round",504,1x poverty threshold,1.946,1.314,False
+Collin,48-49,Transportation and warehousing,Not Hispanic,"full-time, year-round",504,2x poverty threshold,11.731,3.348,False
+Denton,48-49,Transportation and warehousing,Hispanic,all workers,206,1x poverty threshold,8.418,4.036,False
+Denton,48-49,Transportation and warehousing,Hispanic,all workers,206,2x poverty threshold,37.423,8.75,False
+Denton,48-49,Transportation and warehousing,Hispanic,"full-time, year-round",151,1x poverty threshold,7.375,4.983,False
+Denton,48-49,Transportation and warehousing,Hispanic,"full-time, year-round",151,2x poverty threshold,29.959,8.941,False
+Denton,48-49,Transportation and warehousing,Not Hispanic,all workers,989,1x poverty threshold,3.814,1.4,False
+Denton,48-49,Transportation and warehousing,Not Hispanic,all workers,989,2x poverty threshold,18.104,2.692,False
+Denton,48-49,Transportation and warehousing,Not Hispanic,"full-time, year-round",750,1x poverty threshold,2.099,1.167,False
+Denton,48-49,Transportation and warehousing,Not Hispanic,"full-time, year-round",750,2x poverty threshold,15.324,2.967,False
+Fort Bend,48-49,Transportation and warehousing,Hispanic,all workers,115,1x poverty threshold,5.446,4.737,False
+Fort Bend,48-49,Transportation and warehousing,Hispanic,all workers,115,2x poverty threshold,37.566,11.87,True
+Fort Bend,48-49,Transportation and warehousing,Hispanic,"full-time, year-round",80,1x poverty threshold,0.0,0.0,True
+Fort Bend,48-49,Transportation and warehousing,Hispanic,"full-time, year-round",80,2x poverty threshold,25.484,11.218,True
+Fort Bend,48-49,Transportation and warehousing,Not Hispanic,all workers,426,1x poverty threshold,3.081,1.964,False
+Fort Bend,48-49,Transportation and warehousing,Not Hispanic,all workers,426,2x poverty threshold,17.991,3.837,False
+Fort Bend,48-49,Transportation and warehousing,Not Hispanic,"full-time, year-round",297,1x poverty threshold,1.599,1.789,False
+Fort Bend,48-49,Transportation and warehousing,Not Hispanic,"full-time, year-round",297,2x poverty threshold,12.119,3.938,False
+Hidalgo,48-49,Transportation and warehousing,Hispanic,all workers,644,1x poverty threshold,9.176,2.175,False
+Hidalgo,48-49,Transportation and warehousing,Hispanic,all workers,644,2x poverty threshold,42.639,4.132,False
+Hidalgo,48-49,Transportation and warehousing,Hispanic,"full-time, year-round",451,1x poverty threshold,7.53,2.649,False
+Hidalgo,48-49,Transportation and warehousing,Hispanic,"full-time, year-round",451,2x poverty threshold,36.459,4.712,False
+Hidalgo,48-49,Transportation and warehousing,Not Hispanic,all workers,57,1x poverty threshold,11.645,10.685,True
+Hidalgo,48-49,Transportation and warehousing,Not Hispanic,all workers,57,2x poverty threshold,34.196,14.342,True
+Hidalgo,48-49,Transportation and warehousing,Not Hispanic,"full-time, year-round",38,1x poverty threshold,4.874,8.009,True
+Hidalgo,48-49,Transportation and warehousing,Not Hispanic,"full-time, year-round",38,2x poverty threshold,16.544,12.066,True
+Montgomery,48-49,Transportation and warehousing,Hispanic,all workers,110,1x poverty threshold,5.866,5.112,False
+Montgomery,48-49,Transportation and warehousing,Hispanic,all workers,110,2x poverty threshold,23.183,6.513,False
+Montgomery,48-49,Transportation and warehousing,Hispanic,"full-time, year-round",89,1x poverty threshold,6.997,6.071,True
+Montgomery,48-49,Transportation and warehousing,Hispanic,"full-time, year-round",89,2x poverty threshold,23.558,7.845,True
+Montgomery,48-49,Transportation and warehousing,Not Hispanic,all workers,486,1x poverty threshold,3.061,1.508,False
+Montgomery,48-49,Transportation and warehousing,Not Hispanic,all workers,486,2x poverty threshold,11.875,4.009,False
+Montgomery,48-49,Transportation and warehousing,Not Hispanic,"full-time, year-round",368,1x poverty threshold,1.377,1.184,False
+Montgomery,48-49,Transportation and warehousing,Not Hispanic,"full-time, year-round",368,2x poverty threshold,10.08,4.44,False
+Williamson,48-49,Transportation and warehousing,Hispanic,all workers,128,1x poverty threshold,4.108,2.626,False
+Williamson,48-49,Transportation and warehousing,Hispanic,all workers,128,2x poverty threshold,23.662,8.971,False
+Williamson,48-49,Transportation and warehousing,Hispanic,"full-time, year-round",88,1x poverty threshold,1.277,1.641,True
+Williamson,48-49,Transportation and warehousing,Hispanic,"full-time, year-round",88,2x poverty threshold,20.255,9.854,True
+Williamson,48-49,Transportation and warehousing,Not Hispanic,all workers,305,1x poverty threshold,9.64,3.532,False
+Williamson,48-49,Transportation and warehousing,Not Hispanic,all workers,305,2x poverty threshold,23.549,5.038,False
+Williamson,48-49,Transportation and warehousing,Not Hispanic,"full-time, year-round",186,1x poverty threshold,6.926,3.746,False
+Williamson,48-49,Transportation and warehousing,Not Hispanic,"full-time, year-round",186,2x poverty threshold,20.635,6.041,False
+Webb,48-49,Transportation and warehousing,Hispanic,all workers,650,1x poverty threshold,8.675,2.81,False
+Webb,48-49,Transportation and warehousing,Hispanic,all workers,650,2x poverty threshold,41.045,4.516,False
+Webb,48-49,Transportation and warehousing,Hispanic,"full-time, year-round",514,1x poverty threshold,7.166,3.148,False
+Webb,48-49,Transportation and warehousing,Hispanic,"full-time, year-round",514,2x poverty threshold,37.72,4.585,False
+Webb,48-49,Transportation and warehousing,Not Hispanic,all workers,21,1x poverty threshold,0.0,0.0,True
+Webb,48-49,Transportation and warehousing,Not Hispanic,all workers,21,2x poverty threshold,0.0,0.0,True
+Webb,48-49,Transportation and warehousing,Not Hispanic,"full-time, year-round",18,1x poverty threshold,0.0,0.0,True
+Webb,48-49,Transportation and warehousing,Not Hispanic,"full-time, year-round",18,2x poverty threshold,0.0,0.0,True
+Cameron,48-49,Transportation and warehousing,Hispanic,all workers,301,1x poverty threshold,6.413,2.773,False
+Cameron,48-49,Transportation and warehousing,Hispanic,all workers,301,2x poverty threshold,29.656,4.692,False
+Cameron,48-49,Transportation and warehousing,Hispanic,"full-time, year-round",212,1x poverty threshold,6.707,3.453,False
+Cameron,48-49,Transportation and warehousing,Hispanic,"full-time, year-round",212,2x poverty threshold,22.292,4.327,False
+Cameron,48-49,Transportation and warehousing,Not Hispanic,all workers,39,1x poverty threshold,3.965,6.306,True
+Cameron,48-49,Transportation and warehousing,Not Hispanic,all workers,39,2x poverty threshold,19.95,13.691,True
+Cameron,48-49,Transportation and warehousing,Not Hispanic,"full-time, year-round",27,1x poverty threshold,0.0,0.0,True
+Cameron,48-49,Transportation and warehousing,Not Hispanic,"full-time, year-round",27,2x poverty threshold,5.045,6.459,True
+"Hidalgo, Webb and Cameron (pooled)",48-49,Transportation and warehousing,Hispanic,all workers,1595,1x poverty threshold,8.485,1.596,False
+"Hidalgo, Webb and Cameron (pooled)",48-49,Transportation and warehousing,Hispanic,all workers,1595,2x poverty threshold,39.715,2.626,False
+"Hidalgo, Webb and Cameron (pooled)",48-49,Transportation and warehousing,Hispanic,"full-time, year-round",1177,1x poverty threshold,7.225,1.866,False
+"Hidalgo, Webb and Cameron (pooled)",48-49,Transportation and warehousing,Hispanic,"full-time, year-round",1177,2x poverty threshold,34.681,2.987,False
+"Hidalgo, Webb and Cameron (pooled)",48-49,Transportation and warehousing,Not Hispanic,all workers,117,1x poverty threshold,6.35,5.676,False
+"Hidalgo, Webb and Cameron (pooled)",48-49,Transportation and warehousing,Not Hispanic,all workers,117,2x poverty threshold,21.342,8.469,False
+"Hidalgo, Webb and Cameron (pooled)",48-49,Transportation and warehousing,Not Hispanic,"full-time, year-round",83,1x poverty threshold,1.852,3.025,True
+"Hidalgo, Webb and Cameron (pooled)",48-49,Transportation and warehousing,Not Hispanic,"full-time, year-round",83,2x poverty threshold,7.856,5.28,True
 El Paso,54,"Professional, scientific and technical services",Hispanic,all workers,565,1x poverty threshold,6.522,2.479,False
 El Paso,54,"Professional, scientific and technical services",Hispanic,all workers,565,2x poverty threshold,24.62,4.06,False
 El Paso,54,"Professional, scientific and technical services",Hispanic,"full-time, year-round",415,1x poverty threshold,1.373,1.028,False
@@ -359,6 +599,126 @@ Cameron,54,"Professional, scientific and technical services",Not Hispanic,"full-
 "Hidalgo, Webb and Cameron (pooled)",54,"Professional, scientific and technical services",Not Hispanic,all workers,139,2x poverty threshold,18.689,8.218,False
 "Hidalgo, Webb and Cameron (pooled)",54,"Professional, scientific and technical services",Not Hispanic,"full-time, year-round",95,1x poverty threshold,5.231,5.273,True
 "Hidalgo, Webb and Cameron (pooled)",54,"Professional, scientific and technical services",Not Hispanic,"full-time, year-round",95,2x poverty threshold,14.946,8.081,True
+El Paso,56,"Administrative, support and waste services",Hispanic,all workers,746,1x poverty threshold,16.398,3.535,False
+El Paso,56,"Administrative, support and waste services",Hispanic,all workers,746,2x poverty threshold,48.996,4.403,False
+El Paso,56,"Administrative, support and waste services",Hispanic,"full-time, year-round",471,1x poverty threshold,11.278,3.611,False
+El Paso,56,"Administrative, support and waste services",Hispanic,"full-time, year-round",471,2x poverty threshold,42.712,4.939,False
+El Paso,56,"Administrative, support and waste services",Not Hispanic,all workers,119,1x poverty threshold,11.873,7.149,False
+El Paso,56,"Administrative, support and waste services",Not Hispanic,all workers,119,2x poverty threshold,37.895,9.858,False
+El Paso,56,"Administrative, support and waste services",Not Hispanic,"full-time, year-round",69,1x poverty threshold,11.849,9.598,True
+El Paso,56,"Administrative, support and waste services",Not Hispanic,"full-time, year-round",69,2x poverty threshold,42.184,13.708,True
+Harris,56,"Administrative, support and waste services",Hispanic,all workers,1965,1x poverty threshold,25.016,2.427,False
+Harris,56,"Administrative, support and waste services",Hispanic,all workers,1965,2x poverty threshold,61.348,2.978,False
+Harris,56,"Administrative, support and waste services",Hispanic,"full-time, year-round",1281,1x poverty threshold,19.286,2.719,False
+Harris,56,"Administrative, support and waste services",Hispanic,"full-time, year-round",1281,2x poverty threshold,55.785,3.902,False
+Harris,56,"Administrative, support and waste services",Not Hispanic,all workers,1749,1x poverty threshold,12.725,2.094,False
+Harris,56,"Administrative, support and waste services",Not Hispanic,all workers,1749,2x poverty threshold,37.757,3.342,False
+Harris,56,"Administrative, support and waste services",Not Hispanic,"full-time, year-round",1161,1x poverty threshold,5.913,1.646,False
+Harris,56,"Administrative, support and waste services",Not Hispanic,"full-time, year-round",1161,2x poverty threshold,28.95,3.649,False
+Dallas,56,"Administrative, support and waste services",Hispanic,all workers,1028,1x poverty threshold,19.812,2.886,False
+Dallas,56,"Administrative, support and waste services",Hispanic,all workers,1028,2x poverty threshold,60.116,3.486,False
+Dallas,56,"Administrative, support and waste services",Hispanic,"full-time, year-round",691,1x poverty threshold,14.884,2.746,False
+Dallas,56,"Administrative, support and waste services",Hispanic,"full-time, year-round",691,2x poverty threshold,52.163,4.442,False
+Dallas,56,"Administrative, support and waste services",Not Hispanic,all workers,1263,1x poverty threshold,10.845,1.829,False
+Dallas,56,"Administrative, support and waste services",Not Hispanic,all workers,1263,2x poverty threshold,34.893,3.404,False
+Dallas,56,"Administrative, support and waste services",Not Hispanic,"full-time, year-round",848,1x poverty threshold,4.836,1.371,False
+Dallas,56,"Administrative, support and waste services",Not Hispanic,"full-time, year-round",848,2x poverty threshold,26.943,3.583,False
+Tarrant,56,"Administrative, support and waste services",Hispanic,all workers,548,1x poverty threshold,16.46,3.421,False
+Tarrant,56,"Administrative, support and waste services",Hispanic,all workers,548,2x poverty threshold,49.272,4.395,False
+Tarrant,56,"Administrative, support and waste services",Hispanic,"full-time, year-round",383,1x poverty threshold,9.652,3.099,False
+Tarrant,56,"Administrative, support and waste services",Hispanic,"full-time, year-round",383,2x poverty threshold,43.568,4.863,False
+Tarrant,56,"Administrative, support and waste services",Not Hispanic,all workers,1150,1x poverty threshold,12.758,2.146,False
+Tarrant,56,"Administrative, support and waste services",Not Hispanic,all workers,1150,2x poverty threshold,31.698,3.655,False
+Tarrant,56,"Administrative, support and waste services",Not Hispanic,"full-time, year-round",797,1x poverty threshold,5.921,1.79,False
+Tarrant,56,"Administrative, support and waste services",Not Hispanic,"full-time, year-round",797,2x poverty threshold,23.649,4.0,False
+Bexar,56,"Administrative, support and waste services",Hispanic,all workers,1012,1x poverty threshold,19.736,2.891,False
+Bexar,56,"Administrative, support and waste services",Hispanic,all workers,1012,2x poverty threshold,53.937,3.996,False
+Bexar,56,"Administrative, support and waste services",Hispanic,"full-time, year-round",623,1x poverty threshold,10.542,2.532,False
+Bexar,56,"Administrative, support and waste services",Hispanic,"full-time, year-round",623,2x poverty threshold,43.728,5.233,False
+Bexar,56,"Administrative, support and waste services",Not Hispanic,all workers,619,1x poverty threshold,9.413,2.651,False
+Bexar,56,"Administrative, support and waste services",Not Hispanic,all workers,619,2x poverty threshold,31.013,4.526,False
+Bexar,56,"Administrative, support and waste services",Not Hispanic,"full-time, year-round",402,1x poverty threshold,3.379,2.146,False
+Bexar,56,"Administrative, support and waste services",Not Hispanic,"full-time, year-round",402,2x poverty threshold,23.215,4.577,False
+Travis,56,"Administrative, support and waste services",Hispanic,all workers,304,1x poverty threshold,16.701,5.377,False
+Travis,56,"Administrative, support and waste services",Hispanic,all workers,304,2x poverty threshold,52.618,7.374,False
+Travis,56,"Administrative, support and waste services",Hispanic,"full-time, year-round",187,1x poverty threshold,6.085,4.529,False
+Travis,56,"Administrative, support and waste services",Hispanic,"full-time, year-round",187,2x poverty threshold,37.959,10.952,True
+Travis,56,"Administrative, support and waste services",Not Hispanic,all workers,598,1x poverty threshold,7.76,2.875,False
+Travis,56,"Administrative, support and waste services",Not Hispanic,all workers,598,2x poverty threshold,24.511,4.707,False
+Travis,56,"Administrative, support and waste services",Not Hispanic,"full-time, year-round",429,1x poverty threshold,3.996,3.057,False
+Travis,56,"Administrative, support and waste services",Not Hispanic,"full-time, year-round",429,2x poverty threshold,18.548,5.811,False
+Collin,56,"Administrative, support and waste services",Hispanic,all workers,140,1x poverty threshold,9.709,5.25,False
+Collin,56,"Administrative, support and waste services",Hispanic,all workers,140,2x poverty threshold,37.389,9.268,False
+Collin,56,"Administrative, support and waste services",Hispanic,"full-time, year-round",102,1x poverty threshold,6.82,4.554,False
+Collin,56,"Administrative, support and waste services",Hispanic,"full-time, year-round",102,2x poverty threshold,40.764,11.167,True
+Collin,56,"Administrative, support and waste services",Not Hispanic,all workers,629,1x poverty threshold,4.628,1.993,False
+Collin,56,"Administrative, support and waste services",Not Hispanic,all workers,629,2x poverty threshold,16.387,3.224,False
+Collin,56,"Administrative, support and waste services",Not Hispanic,"full-time, year-round",457,1x poverty threshold,2.447,1.607,False
+Collin,56,"Administrative, support and waste services",Not Hispanic,"full-time, year-round",457,2x poverty threshold,12.295,3.246,False
+Denton,56,"Administrative, support and waste services",Hispanic,all workers,156,1x poverty threshold,5.839,3.759,False
+Denton,56,"Administrative, support and waste services",Hispanic,all workers,156,2x poverty threshold,40.631,10.788,True
+Denton,56,"Administrative, support and waste services",Hispanic,"full-time, year-round",106,1x poverty threshold,3.865,3.258,False
+Denton,56,"Administrative, support and waste services",Hispanic,"full-time, year-round",106,2x poverty threshold,33.616,12.936,True
+Denton,56,"Administrative, support and waste services",Not Hispanic,all workers,559,1x poverty threshold,5.696,1.953,False
+Denton,56,"Administrative, support and waste services",Not Hispanic,all workers,559,2x poverty threshold,21.389,3.951,False
+Denton,56,"Administrative, support and waste services",Not Hispanic,"full-time, year-round",407,1x poverty threshold,3.554,1.878,False
+Denton,56,"Administrative, support and waste services",Not Hispanic,"full-time, year-round",407,2x poverty threshold,17.698,4.26,False
+Fort Bend,56,"Administrative, support and waste services",Hispanic,all workers,144,1x poverty threshold,10.305,5.974,False
+Fort Bend,56,"Administrative, support and waste services",Hispanic,all workers,144,2x poverty threshold,45.621,9.83,False
+Fort Bend,56,"Administrative, support and waste services",Hispanic,"full-time, year-round",99,1x poverty threshold,8.226,5.719,True
+Fort Bend,56,"Administrative, support and waste services",Hispanic,"full-time, year-round",99,2x poverty threshold,41.758,10.405,True
+Fort Bend,56,"Administrative, support and waste services",Not Hispanic,all workers,295,1x poverty threshold,3.947,2.192,False
+Fort Bend,56,"Administrative, support and waste services",Not Hispanic,all workers,295,2x poverty threshold,15.489,4.452,False
+Fort Bend,56,"Administrative, support and waste services",Not Hispanic,"full-time, year-round",188,1x poverty threshold,1.314,1.892,False
+Fort Bend,56,"Administrative, support and waste services",Not Hispanic,"full-time, year-round",188,2x poverty threshold,8.959,4.523,False
+Hidalgo,56,"Administrative, support and waste services",Hispanic,all workers,520,1x poverty threshold,19.795,4.085,False
+Hidalgo,56,"Administrative, support and waste services",Hispanic,all workers,520,2x poverty threshold,48.565,3.966,False
+Hidalgo,56,"Administrative, support and waste services",Hispanic,"full-time, year-round",348,1x poverty threshold,11.246,3.345,False
+Hidalgo,56,"Administrative, support and waste services",Hispanic,"full-time, year-round",348,2x poverty threshold,38.863,3.961,False
+Hidalgo,56,"Administrative, support and waste services",Not Hispanic,all workers,31,1x poverty threshold,10.731,15.949,True
+Hidalgo,56,"Administrative, support and waste services",Not Hispanic,all workers,31,2x poverty threshold,28.892,18.513,True
+Hidalgo,56,"Administrative, support and waste services",Not Hispanic,"full-time, year-round",23,1x poverty threshold,12.364,18.24,True
+Hidalgo,56,"Administrative, support and waste services",Not Hispanic,"full-time, year-round",23,2x poverty threshold,31.386,22.246,True
+Montgomery,56,"Administrative, support and waste services",Hispanic,all workers,134,1x poverty threshold,11.186,5.052,False
+Montgomery,56,"Administrative, support and waste services",Hispanic,all workers,134,2x poverty threshold,48.549,9.549,False
+Montgomery,56,"Administrative, support and waste services",Hispanic,"full-time, year-round",82,1x poverty threshold,4.246,3.02,True
+Montgomery,56,"Administrative, support and waste services",Hispanic,"full-time, year-round",82,2x poverty threshold,40.981,11.373,True
+Montgomery,56,"Administrative, support and waste services",Not Hispanic,all workers,286,1x poverty threshold,8.902,4.293,False
+Montgomery,56,"Administrative, support and waste services",Not Hispanic,all workers,286,2x poverty threshold,25.846,6.438,False
+Montgomery,56,"Administrative, support and waste services",Not Hispanic,"full-time, year-round",213,1x poverty threshold,4.236,3.873,False
+Montgomery,56,"Administrative, support and waste services",Not Hispanic,"full-time, year-round",213,2x poverty threshold,14.649,5.358,False
+Williamson,56,"Administrative, support and waste services",Hispanic,all workers,137,1x poverty threshold,11.441,6.01,False
+Williamson,56,"Administrative, support and waste services",Hispanic,all workers,137,2x poverty threshold,41.42,10.943,True
+Williamson,56,"Administrative, support and waste services",Hispanic,"full-time, year-round",102,1x poverty threshold,6.293,4.556,False
+Williamson,56,"Administrative, support and waste services",Hispanic,"full-time, year-round",102,2x poverty threshold,35.245,13.317,True
+Williamson,56,"Administrative, support and waste services",Not Hispanic,all workers,343,1x poverty threshold,2.938,1.992,False
+Williamson,56,"Administrative, support and waste services",Not Hispanic,all workers,343,2x poverty threshold,14.266,4.019,False
+Williamson,56,"Administrative, support and waste services",Not Hispanic,"full-time, year-round",241,1x poverty threshold,1.526,1.172,False
+Williamson,56,"Administrative, support and waste services",Not Hispanic,"full-time, year-round",241,2x poverty threshold,9.091,3.42,False
+Webb,56,"Administrative, support and waste services",Hispanic,all workers,209,1x poverty threshold,14.562,4.336,False
+Webb,56,"Administrative, support and waste services",Hispanic,all workers,209,2x poverty threshold,46.229,7.205,False
+Webb,56,"Administrative, support and waste services",Hispanic,"full-time, year-round",144,1x poverty threshold,9.017,3.897,False
+Webb,56,"Administrative, support and waste services",Hispanic,"full-time, year-round",144,2x poverty threshold,40.723,8.881,False
+Webb,56,"Administrative, support and waste services",Not Hispanic,all workers,10,1x poverty threshold,2.4,4.08,True
+Webb,56,"Administrative, support and waste services",Not Hispanic,all workers,10,2x poverty threshold,2.4,4.08,True
+Webb,56,"Administrative, support and waste services",Not Hispanic,"full-time, year-round",7,1x poverty threshold,3.261,6.2,True
+Webb,56,"Administrative, support and waste services",Not Hispanic,"full-time, year-round",7,2x poverty threshold,3.261,6.2,True
+Cameron,56,"Administrative, support and waste services",Hispanic,all workers,306,1x poverty threshold,16.746,4.898,False
+Cameron,56,"Administrative, support and waste services",Hispanic,all workers,306,2x poverty threshold,47.942,7.749,False
+Cameron,56,"Administrative, support and waste services",Hispanic,"full-time, year-round",197,1x poverty threshold,9.435,5.128,False
+Cameron,56,"Administrative, support and waste services",Hispanic,"full-time, year-round",197,2x poverty threshold,40.187,8.441,False
+Cameron,56,"Administrative, support and waste services",Not Hispanic,all workers,27,1x poverty threshold,17.574,20.581,True
+Cameron,56,"Administrative, support and waste services",Not Hispanic,all workers,27,2x poverty threshold,49.752,21.539,True
+Cameron,56,"Administrative, support and waste services",Not Hispanic,"full-time, year-round",17,1x poverty threshold,15.101,22.969,True
+Cameron,56,"Administrative, support and waste services",Not Hispanic,"full-time, year-round",17,2x poverty threshold,42.282,27.046,True
+"Hidalgo, Webb and Cameron (pooled)",56,"Administrative, support and waste services",Hispanic,all workers,1035,1x poverty threshold,17.985,2.755,False
+"Hidalgo, Webb and Cameron (pooled)",56,"Administrative, support and waste services",Hispanic,all workers,1035,2x poverty threshold,47.964,2.843,False
+"Hidalgo, Webb and Cameron (pooled)",56,"Administrative, support and waste services",Hispanic,"full-time, year-round",689,1x poverty threshold,10.326,2.41,False
+"Hidalgo, Webb and Cameron (pooled)",56,"Administrative, support and waste services",Hispanic,"full-time, year-round",689,2x poverty threshold,39.579,3.226,False
+"Hidalgo, Webb and Cameron (pooled)",56,"Administrative, support and waste services",Not Hispanic,all workers,68,1x poverty threshold,11.185,10.518,True
+"Hidalgo, Webb and Cameron (pooled)",56,"Administrative, support and waste services",Not Hispanic,all workers,68,2x poverty threshold,30.093,12.584,True
+"Hidalgo, Webb and Cameron (pooled)",56,"Administrative, support and waste services",Not Hispanic,"full-time, year-round",47,1x poverty threshold,11.658,12.366,True
+"Hidalgo, Webb and Cameron (pooled)",56,"Administrative, support and waste services",Not Hispanic,"full-time, year-round",47,2x poverty threshold,29.803,15.824,True
 El Paso,61,Educational services,Hispanic,all workers,1574,1x poverty threshold,7.264,1.413,False
 El Paso,61,Educational services,Hispanic,all workers,1574,2x poverty threshold,26.579,2.886,False
 El Paso,61,Educational services,Hispanic,"full-time, year-round",1126,1x poverty threshold,3.067,1.252,False
@@ -599,3 +959,123 @@ Cameron,62,Health care and social assistance,Not Hispanic,"full-time, year-round
 "Hidalgo, Webb and Cameron (pooled)",62,Health care and social assistance,Not Hispanic,all workers,396,2x poverty threshold,19.554,5.428,False
 "Hidalgo, Webb and Cameron (pooled)",62,Health care and social assistance,Not Hispanic,"full-time, year-round",301,1x poverty threshold,1.787,1.337,False
 "Hidalgo, Webb and Cameron (pooled)",62,Health care and social assistance,Not Hispanic,"full-time, year-round",301,2x poverty threshold,10.755,3.621,False
+El Paso,72,Accommodation and food services,Hispanic,all workers,1062,1x poverty threshold,17.282,2.815,False
+El Paso,72,Accommodation and food services,Hispanic,all workers,1062,2x poverty threshold,46.346,3.602,False
+El Paso,72,Accommodation and food services,Hispanic,"full-time, year-round",398,1x poverty threshold,9.798,2.655,False
+El Paso,72,Accommodation and food services,Hispanic,"full-time, year-round",398,2x poverty threshold,38.273,4.9,False
+El Paso,72,Accommodation and food services,Not Hispanic,all workers,166,1x poverty threshold,13.278,6.494,False
+El Paso,72,Accommodation and food services,Not Hispanic,all workers,166,2x poverty threshold,39.976,8.784,False
+El Paso,72,Accommodation and food services,Not Hispanic,"full-time, year-round",53,1x poverty threshold,4.707,4.258,True
+El Paso,72,Accommodation and food services,Not Hispanic,"full-time, year-round",53,2x poverty threshold,30.423,13.975,True
+Harris,72,Accommodation and food services,Hispanic,all workers,2934,1x poverty threshold,23.577,1.714,False
+Harris,72,Accommodation and food services,Hispanic,all workers,2934,2x poverty threshold,60.87,2.208,False
+Harris,72,Accommodation and food services,Hispanic,"full-time, year-round",1405,1x poverty threshold,18.597,2.051,False
+Harris,72,Accommodation and food services,Hispanic,"full-time, year-round",1405,2x poverty threshold,56.815,2.978,False
+Harris,72,Accommodation and food services,Not Hispanic,all workers,2442,1x poverty threshold,15.416,1.84,False
+Harris,72,Accommodation and food services,Not Hispanic,all workers,2442,2x poverty threshold,41.761,2.279,False
+Harris,72,Accommodation and food services,Not Hispanic,"full-time, year-round",991,1x poverty threshold,6.761,1.899,False
+Harris,72,Accommodation and food services,Not Hispanic,"full-time, year-round",991,2x poverty threshold,37.306,3.679,False
+Dallas,72,Accommodation and food services,Hispanic,all workers,1678,1x poverty threshold,20.251,2.289,False
+Dallas,72,Accommodation and food services,Hispanic,all workers,1678,2x poverty threshold,61.356,2.902,False
+Dallas,72,Accommodation and food services,Hispanic,"full-time, year-round",864,1x poverty threshold,15.268,2.391,False
+Dallas,72,Accommodation and food services,Hispanic,"full-time, year-round",864,2x poverty threshold,56.982,3.797,False
+Dallas,72,Accommodation and food services,Not Hispanic,all workers,1604,1x poverty threshold,13.952,1.594,False
+Dallas,72,Accommodation and food services,Not Hispanic,all workers,1604,2x poverty threshold,39.293,2.77,False
+Dallas,72,Accommodation and food services,Not Hispanic,"full-time, year-round",685,1x poverty threshold,9.146,2.896,False
+Dallas,72,Accommodation and food services,Not Hispanic,"full-time, year-round",685,2x poverty threshold,31.608,3.992,False
+Tarrant,72,Accommodation and food services,Hispanic,all workers,1178,1x poverty threshold,13.0,2.266,False
+Tarrant,72,Accommodation and food services,Hispanic,all workers,1178,2x poverty threshold,50.943,3.583,False
+Tarrant,72,Accommodation and food services,Hispanic,"full-time, year-round",505,1x poverty threshold,8.443,2.48,False
+Tarrant,72,Accommodation and food services,Hispanic,"full-time, year-round",505,2x poverty threshold,41.966,5.038,False
+Tarrant,72,Accommodation and food services,Not Hispanic,all workers,1786,1x poverty threshold,13.061,2.32,False
+Tarrant,72,Accommodation and food services,Not Hispanic,all workers,1786,2x poverty threshold,41.417,3.263,False
+Tarrant,72,Accommodation and food services,Not Hispanic,"full-time, year-round",665,1x poverty threshold,4.844,1.601,False
+Tarrant,72,Accommodation and food services,Not Hispanic,"full-time, year-round",665,2x poverty threshold,30.876,4.058,False
+Bexar,72,Accommodation and food services,Hispanic,all workers,2112,1x poverty threshold,18.66,2.097,False
+Bexar,72,Accommodation and food services,Hispanic,all workers,2112,2x poverty threshold,54.873,2.757,False
+Bexar,72,Accommodation and food services,Hispanic,"full-time, year-round",933,1x poverty threshold,13.424,2.422,False
+Bexar,72,Accommodation and food services,Hispanic,"full-time, year-round",933,2x poverty threshold,50.54,3.692,False
+Bexar,72,Accommodation and food services,Not Hispanic,all workers,1029,1x poverty threshold,12.44,2.065,False
+Bexar,72,Accommodation and food services,Not Hispanic,all workers,1029,2x poverty threshold,38.755,3.549,False
+Bexar,72,Accommodation and food services,Not Hispanic,"full-time, year-round",373,1x poverty threshold,6.723,2.413,False
+Bexar,72,Accommodation and food services,Not Hispanic,"full-time, year-round",373,2x poverty threshold,33.506,5.735,False
+Travis,72,Accommodation and food services,Hispanic,all workers,528,1x poverty threshold,24.849,4.392,False
+Travis,72,Accommodation and food services,Hispanic,all workers,528,2x poverty threshold,54.894,4.877,False
+Travis,72,Accommodation and food services,Hispanic,"full-time, year-round",258,1x poverty threshold,18.479,5.236,False
+Travis,72,Accommodation and food services,Hispanic,"full-time, year-round",258,2x poverty threshold,51.303,7.858,False
+Travis,72,Accommodation and food services,Not Hispanic,all workers,937,1x poverty threshold,15.739,3.559,False
+Travis,72,Accommodation and food services,Not Hispanic,all workers,937,2x poverty threshold,37.436,3.528,False
+Travis,72,Accommodation and food services,Not Hispanic,"full-time, year-round",379,1x poverty threshold,11.018,4.709,False
+Travis,72,Accommodation and food services,Not Hispanic,"full-time, year-round",379,2x poverty threshold,27.336,5.515,False
+Collin,72,Accommodation and food services,Hispanic,all workers,349,1x poverty threshold,10.172,3.634,False
+Collin,72,Accommodation and food services,Hispanic,all workers,349,2x poverty threshold,45.445,6.877,False
+Collin,72,Accommodation and food services,Hispanic,"full-time, year-round",148,1x poverty threshold,11.027,7.575,False
+Collin,72,Accommodation and food services,Hispanic,"full-time, year-round",148,2x poverty threshold,48.655,10.987,True
+Collin,72,Accommodation and food services,Not Hispanic,all workers,1152,1x poverty threshold,5.968,1.513,False
+Collin,72,Accommodation and food services,Not Hispanic,all workers,1152,2x poverty threshold,25.679,3.774,False
+Collin,72,Accommodation and food services,Not Hispanic,"full-time, year-round",407,1x poverty threshold,5.279,2.513,False
+Collin,72,Accommodation and food services,Not Hispanic,"full-time, year-round",407,2x poverty threshold,30.809,7.617,False
+Denton,72,Accommodation and food services,Hispanic,all workers,354,1x poverty threshold,16.633,5.527,False
+Denton,72,Accommodation and food services,Hispanic,all workers,354,2x poverty threshold,47.781,6.005,False
+Denton,72,Accommodation and food services,Hispanic,"full-time, year-round",162,1x poverty threshold,18.172,7.991,False
+Denton,72,Accommodation and food services,Hispanic,"full-time, year-round",162,2x poverty threshold,51.278,9.334,False
+Denton,72,Accommodation and food services,Not Hispanic,all workers,1017,1x poverty threshold,12.249,2.583,False
+Denton,72,Accommodation and food services,Not Hispanic,all workers,1017,2x poverty threshold,31.405,4.149,False
+Denton,72,Accommodation and food services,Not Hispanic,"full-time, year-round",369,1x poverty threshold,6.209,2.753,False
+Denton,72,Accommodation and food services,Not Hispanic,"full-time, year-round",369,2x poverty threshold,24.247,5.891,False
+Fort Bend,72,Accommodation and food services,Hispanic,all workers,236,1x poverty threshold,10.135,3.695,False
+Fort Bend,72,Accommodation and food services,Hispanic,all workers,236,2x poverty threshold,38.37,6.93,False
+Fort Bend,72,Accommodation and food services,Hispanic,"full-time, year-round",92,1x poverty threshold,7.703,5.52,True
+Fort Bend,72,Accommodation and food services,Hispanic,"full-time, year-round",92,2x poverty threshold,31.807,9.986,True
+Fort Bend,72,Accommodation and food services,Not Hispanic,all workers,457,1x poverty threshold,8.581,2.974,False
+Fort Bend,72,Accommodation and food services,Not Hispanic,all workers,457,2x poverty threshold,30.78,4.916,False
+Fort Bend,72,Accommodation and food services,Not Hispanic,"full-time, year-round",154,1x poverty threshold,7.283,4.004,False
+Fort Bend,72,Accommodation and food services,Not Hispanic,"full-time, year-round",154,2x poverty threshold,27.922,6.936,False
+Hidalgo,72,Accommodation and food services,Hispanic,all workers,1061,1x poverty threshold,24.985,2.714,False
+Hidalgo,72,Accommodation and food services,Hispanic,all workers,1061,2x poverty threshold,59.764,3.231,False
+Hidalgo,72,Accommodation and food services,Hispanic,"full-time, year-round",437,1x poverty threshold,17.549,3.759,False
+Hidalgo,72,Accommodation and food services,Hispanic,"full-time, year-round",437,2x poverty threshold,50.215,5.458,False
+Hidalgo,72,Accommodation and food services,Not Hispanic,all workers,78,1x poverty threshold,15.717,11.907,True
+Hidalgo,72,Accommodation and food services,Not Hispanic,all workers,78,2x poverty threshold,38.197,12.91,True
+Hidalgo,72,Accommodation and food services,Not Hispanic,"full-time, year-round",30,1x poverty threshold,2.867,4.205,True
+Hidalgo,72,Accommodation and food services,Not Hispanic,"full-time, year-round",30,2x poverty threshold,26.644,15.494,True
+Montgomery,72,Accommodation and food services,Hispanic,all workers,219,1x poverty threshold,19.285,6.551,False
+Montgomery,72,Accommodation and food services,Hispanic,all workers,219,2x poverty threshold,44.117,7.911,False
+Montgomery,72,Accommodation and food services,Hispanic,"full-time, year-round",93,1x poverty threshold,25.461,10.961,True
+Montgomery,72,Accommodation and food services,Hispanic,"full-time, year-round",93,2x poverty threshold,50.896,12.425,True
+Montgomery,72,Accommodation and food services,Not Hispanic,all workers,442,1x poverty threshold,12.627,4.05,False
+Montgomery,72,Accommodation and food services,Not Hispanic,all workers,442,2x poverty threshold,32.373,6.519,False
+Montgomery,72,Accommodation and food services,Not Hispanic,"full-time, year-round",135,1x poverty threshold,5.875,3.437,False
+Montgomery,72,Accommodation and food services,Not Hispanic,"full-time, year-round",135,2x poverty threshold,25.254,10.313,True
+Williamson,72,Accommodation and food services,Hispanic,all workers,268,1x poverty threshold,8.469,3.153,False
+Williamson,72,Accommodation and food services,Hispanic,all workers,268,2x poverty threshold,51.039,6.575,False
+Williamson,72,Accommodation and food services,Hispanic,"full-time, year-round",101,1x poverty threshold,4.593,4.467,False
+Williamson,72,Accommodation and food services,Hispanic,"full-time, year-round",101,2x poverty threshold,41.506,8.925,False
+Williamson,72,Accommodation and food services,Not Hispanic,all workers,574,1x poverty threshold,6.087,2.055,False
+Williamson,72,Accommodation and food services,Not Hispanic,all workers,574,2x poverty threshold,27.527,3.863,False
+Williamson,72,Accommodation and food services,Not Hispanic,"full-time, year-round",189,1x poverty threshold,6.792,4.758,False
+Williamson,72,Accommodation and food services,Not Hispanic,"full-time, year-round",189,2x poverty threshold,25.646,7.079,False
+Webb,72,Accommodation and food services,Hispanic,all workers,395,1x poverty threshold,19.198,4.677,False
+Webb,72,Accommodation and food services,Hispanic,all workers,395,2x poverty threshold,51.316,5.862,False
+Webb,72,Accommodation and food services,Hispanic,"full-time, year-round",180,1x poverty threshold,12.305,5.408,False
+Webb,72,Accommodation and food services,Hispanic,"full-time, year-round",180,2x poverty threshold,45.931,8.128,False
+Webb,72,Accommodation and food services,Not Hispanic,all workers,12,1x poverty threshold,0.0,0.0,True
+Webb,72,Accommodation and food services,Not Hispanic,all workers,12,2x poverty threshold,47.443,25.86,True
+Webb,72,Accommodation and food services,Not Hispanic,"full-time, year-round",3,1x poverty threshold,0.0,0.0,True
+Webb,72,Accommodation and food services,Not Hispanic,"full-time, year-round",3,2x poverty threshold,0.0,0.0,True
+Cameron,72,Accommodation and food services,Hispanic,all workers,538,1x poverty threshold,22.819,3.891,False
+Cameron,72,Accommodation and food services,Hispanic,all workers,538,2x poverty threshold,57.292,5.806,False
+Cameron,72,Accommodation and food services,Hispanic,"full-time, year-round",221,1x poverty threshold,18.273,5.192,False
+Cameron,72,Accommodation and food services,Hispanic,"full-time, year-round",221,2x poverty threshold,49.309,7.721,False
+Cameron,72,Accommodation and food services,Not Hispanic,all workers,54,1x poverty threshold,12.906,7.288,True
+Cameron,72,Accommodation and food services,Not Hispanic,all workers,54,2x poverty threshold,37.094,13.567,True
+Cameron,72,Accommodation and food services,Not Hispanic,"full-time, year-round",21,1x poverty threshold,6.331,5.978,True
+Cameron,72,Accommodation and food services,Not Hispanic,"full-time, year-round",21,2x poverty threshold,22.565,18.34,True
+"Hidalgo, Webb and Cameron (pooled)",72,Accommodation and food services,Hispanic,all workers,1994,1x poverty threshold,23.359,2.303,False
+"Hidalgo, Webb and Cameron (pooled)",72,Accommodation and food services,Hispanic,all workers,1994,2x poverty threshold,57.568,2.499,False
+"Hidalgo, Webb and Cameron (pooled)",72,Accommodation and food services,Hispanic,"full-time, year-round",838,1x poverty threshold,16.678,3.043,False
+"Hidalgo, Webb and Cameron (pooled)",72,Accommodation and food services,Hispanic,"full-time, year-round",838,2x poverty threshold,49.121,3.87,False
+"Hidalgo, Webb and Cameron (pooled)",72,Accommodation and food services,Not Hispanic,all workers,144,1x poverty threshold,12.889,6.904,False
+"Hidalgo, Webb and Cameron (pooled)",72,Accommodation and food services,Not Hispanic,all workers,144,2x poverty threshold,38.793,9.507,False
+"Hidalgo, Webb and Cameron (pooled)",72,Accommodation and food services,Not Hispanic,"full-time, year-round",54,1x poverty threshold,4.361,3.366,True
+"Hidalgo, Webb and Cameron (pooled)",72,Accommodation and food services,Not Hispanic,"full-time, year-round",54,2x poverty threshold,23.131,10.079,True

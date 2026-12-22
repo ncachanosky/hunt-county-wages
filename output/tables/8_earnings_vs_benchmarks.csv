@@ -671,6 +671,678 @@ Cameron,31-33,Manufacturing,Not Hispanic,6951.5,"2 adults (1 working), 2 childre
 Cameron,31-33,Manufacturing,Not Hispanic,6951.5,"2 adults (both working), 2 children",1x poverty threshold,1455.833,477.493
 Cameron,31-33,Manufacturing,Not Hispanic,6951.5,"2 adults (both working), 2 children",2x poverty threshold,2911.667,238.746
 Cameron,31-33,Manufacturing,Not Hispanic,6951.5,"2 adults (both working), 2 children",living wage (own estimate),3527.221,197.082
+El Paso,44-45,Retail trade,Hispanic,3352.0,1 adult,1x poverty threshold,1420.785,235.926
+El Paso,44-45,Retail trade,Hispanic,3352.0,1 adult,2x poverty threshold,2841.569,117.963
+El Paso,44-45,Retail trade,Hispanic,3352.0,1 adult,living wage (own estimate),2853.212,117.482
+El Paso,44-45,Retail trade,Hispanic,3352.0,"1 adult, 2 children",1x poverty threshold,2545.293,131.694
+El Paso,44-45,Retail trade,Hispanic,3352.0,"1 adult, 2 children",2x poverty threshold,5090.585,65.847
+El Paso,44-45,Retail trade,Hispanic,3352.0,"1 adult, 2 children",living wage (own estimate),6022.804,55.655
+El Paso,44-45,Retail trade,Hispanic,3352.0,"2 adults (1 working), 2 children",1x poverty threshold,3065.583,109.343
+El Paso,44-45,Retail trade,Hispanic,3352.0,"2 adults (1 working), 2 children",2x poverty threshold,6131.167,54.671
+El Paso,44-45,Retail trade,Hispanic,3352.0,"2 adults (1 working), 2 children",living wage (own estimate),4720.832,71.004
+El Paso,44-45,Retail trade,Hispanic,3352.0,"2 adults (both working), 2 children",1x poverty threshold,1532.792,218.686
+El Paso,44-45,Retail trade,Hispanic,3352.0,"2 adults (both working), 2 children",2x poverty threshold,3065.583,109.343
+El Paso,44-45,Retail trade,Hispanic,3352.0,"2 adults (both working), 2 children",living wage (own estimate),3372.481,99.393
+El Paso,44-45,Retail trade,Not Hispanic,4098.25,1 adult,1x poverty threshold,1420.785,288.45
+El Paso,44-45,Retail trade,Not Hispanic,4098.25,1 adult,2x poverty threshold,2841.569,144.225
+El Paso,44-45,Retail trade,Not Hispanic,4098.25,1 adult,living wage (own estimate),2853.212,143.636
+El Paso,44-45,Retail trade,Not Hispanic,4098.25,"1 adult, 2 children",1x poverty threshold,2545.293,161.013
+El Paso,44-45,Retail trade,Not Hispanic,4098.25,"1 adult, 2 children",2x poverty threshold,5090.585,80.506
+El Paso,44-45,Retail trade,Not Hispanic,4098.25,"1 adult, 2 children",living wage (own estimate),6022.804,68.046
+El Paso,44-45,Retail trade,Not Hispanic,4098.25,"2 adults (1 working), 2 children",1x poverty threshold,3065.583,133.686
+El Paso,44-45,Retail trade,Not Hispanic,4098.25,"2 adults (1 working), 2 children",2x poverty threshold,6131.167,66.843
+El Paso,44-45,Retail trade,Not Hispanic,4098.25,"2 adults (1 working), 2 children",living wage (own estimate),4720.832,86.812
+El Paso,44-45,Retail trade,Not Hispanic,4098.25,"2 adults (both working), 2 children",1x poverty threshold,1532.792,267.372
+El Paso,44-45,Retail trade,Not Hispanic,4098.25,"2 adults (both working), 2 children",2x poverty threshold,3065.583,133.686
+El Paso,44-45,Retail trade,Not Hispanic,4098.25,"2 adults (both working), 2 children",living wage (own estimate),3372.481,121.52
+Harris,44-45,Retail trade,Hispanic,3676.25,1 adult,1x poverty threshold,1625.558,226.153
+Harris,44-45,Retail trade,Hispanic,3676.25,1 adult,2x poverty threshold,3251.116,113.077
+Harris,44-45,Retail trade,Hispanic,3676.25,1 adult,living wage (own estimate),3503.04,104.945
+Harris,44-45,Retail trade,Hispanic,3676.25,"1 adult, 2 children",1x poverty threshold,2912.138,126.239
+Harris,44-45,Retail trade,Hispanic,3676.25,"1 adult, 2 children",2x poverty threshold,5824.276,63.119
+Harris,44-45,Retail trade,Hispanic,3676.25,"1 adult, 2 children",living wage (own estimate),7124.602,51.599
+Harris,44-45,Retail trade,Hispanic,3676.25,"2 adults (1 working), 2 children",1x poverty threshold,3507.417,104.814
+Harris,44-45,Retail trade,Hispanic,3676.25,"2 adults (1 working), 2 children",2x poverty threshold,7014.833,52.407
+Harris,44-45,Retail trade,Hispanic,3676.25,"2 adults (1 working), 2 children",living wage (own estimate),5607.413,65.561
+Harris,44-45,Retail trade,Hispanic,3676.25,"2 adults (both working), 2 children",1x poverty threshold,1753.708,209.627
+Harris,44-45,Retail trade,Hispanic,3676.25,"2 adults (both working), 2 children",2x poverty threshold,3507.417,104.814
+Harris,44-45,Retail trade,Hispanic,3676.25,"2 adults (both working), 2 children",living wage (own estimate),3953.165,92.995
+Harris,44-45,Retail trade,Not Hispanic,4407.25,1 adult,1x poverty threshold,1625.558,271.122
+Harris,44-45,Retail trade,Not Hispanic,4407.25,1 adult,2x poverty threshold,3251.116,135.561
+Harris,44-45,Retail trade,Not Hispanic,4407.25,1 adult,living wage (own estimate),3503.04,125.812
+Harris,44-45,Retail trade,Not Hispanic,4407.25,"1 adult, 2 children",1x poverty threshold,2912.138,151.341
+Harris,44-45,Retail trade,Not Hispanic,4407.25,"1 adult, 2 children",2x poverty threshold,5824.276,75.67
+Harris,44-45,Retail trade,Not Hispanic,4407.25,"1 adult, 2 children",living wage (own estimate),7124.602,61.86
+Harris,44-45,Retail trade,Not Hispanic,4407.25,"2 adults (1 working), 2 children",1x poverty threshold,3507.417,125.655
+Harris,44-45,Retail trade,Not Hispanic,4407.25,"2 adults (1 working), 2 children",2x poverty threshold,7014.833,62.828
+Harris,44-45,Retail trade,Not Hispanic,4407.25,"2 adults (1 working), 2 children",living wage (own estimate),5607.413,78.597
+Harris,44-45,Retail trade,Not Hispanic,4407.25,"2 adults (both working), 2 children",1x poverty threshold,1753.708,251.31
+Harris,44-45,Retail trade,Not Hispanic,4407.25,"2 adults (both working), 2 children",2x poverty threshold,3507.417,125.655
+Harris,44-45,Retail trade,Not Hispanic,4407.25,"2 adults (both working), 2 children",living wage (own estimate),3953.165,111.487
+Dallas,44-45,Retail trade,Hispanic,3745.25,1 adult,1x poverty threshold,1733.275,216.079
+Dallas,44-45,Retail trade,Hispanic,3745.25,1 adult,2x poverty threshold,3466.549,108.04
+Dallas,44-45,Retail trade,Hispanic,3745.25,1 adult,living wage (own estimate),3824.488,97.928
+Dallas,44-45,Retail trade,Hispanic,3745.25,"1 adult, 2 children",1x poverty threshold,3105.109,120.616
+Dallas,44-45,Retail trade,Hispanic,3745.25,"1 adult, 2 children",2x poverty threshold,6210.218,60.308
+Dallas,44-45,Retail trade,Hispanic,3745.25,"1 adult, 2 children",living wage (own estimate),7649.754,48.959
+Dallas,44-45,Retail trade,Hispanic,3745.25,"2 adults (1 working), 2 children",1x poverty threshold,3739.833,100.145
+Dallas,44-45,Retail trade,Hispanic,3745.25,"2 adults (1 working), 2 children",2x poverty threshold,7479.667,50.072
+Dallas,44-45,Retail trade,Hispanic,3745.25,"2 adults (1 working), 2 children",living wage (own estimate),6113.813,61.259
+Dallas,44-45,Retail trade,Hispanic,3745.25,"2 adults (both working), 2 children",1x poverty threshold,1869.917,200.29
+Dallas,44-45,Retail trade,Hispanic,3745.25,"2 adults (both working), 2 children",2x poverty threshold,3739.833,100.145
+Dallas,44-45,Retail trade,Hispanic,3745.25,"2 adults (both working), 2 children",living wage (own estimate),4220.053,88.749
+Dallas,44-45,Retail trade,Not Hispanic,4924.75,1 adult,1x poverty threshold,1733.275,284.13
+Dallas,44-45,Retail trade,Not Hispanic,4924.75,1 adult,2x poverty threshold,3466.549,142.065
+Dallas,44-45,Retail trade,Not Hispanic,4924.75,1 adult,living wage (own estimate),3824.488,128.769
+Dallas,44-45,Retail trade,Not Hispanic,4924.75,"1 adult, 2 children",1x poverty threshold,3105.109,158.602
+Dallas,44-45,Retail trade,Not Hispanic,4924.75,"1 adult, 2 children",2x poverty threshold,6210.218,79.301
+Dallas,44-45,Retail trade,Not Hispanic,4924.75,"1 adult, 2 children",living wage (own estimate),7649.754,64.378
+Dallas,44-45,Retail trade,Not Hispanic,4924.75,"2 adults (1 working), 2 children",1x poverty threshold,3739.833,131.684
+Dallas,44-45,Retail trade,Not Hispanic,4924.75,"2 adults (1 working), 2 children",2x poverty threshold,7479.667,65.842
+Dallas,44-45,Retail trade,Not Hispanic,4924.75,"2 adults (1 working), 2 children",living wage (own estimate),6113.813,80.551
+Dallas,44-45,Retail trade,Not Hispanic,4924.75,"2 adults (both working), 2 children",1x poverty threshold,1869.917,263.367
+Dallas,44-45,Retail trade,Not Hispanic,4924.75,"2 adults (both working), 2 children",2x poverty threshold,3739.833,131.684
+Dallas,44-45,Retail trade,Not Hispanic,4924.75,"2 adults (both working), 2 children",living wage (own estimate),4220.053,116.699
+Tarrant,44-45,Retail trade,Hispanic,3733.25,1 adult,1x poverty threshold,1733.275,215.387
+Tarrant,44-45,Retail trade,Hispanic,3733.25,1 adult,2x poverty threshold,3466.549,107.694
+Tarrant,44-45,Retail trade,Hispanic,3733.25,1 adult,living wage (own estimate),3742.399,99.756
+Tarrant,44-45,Retail trade,Hispanic,3733.25,"1 adult, 2 children",1x poverty threshold,3105.109,120.229
+Tarrant,44-45,Retail trade,Hispanic,3733.25,"1 adult, 2 children",2x poverty threshold,6210.218,60.115
+Tarrant,44-45,Retail trade,Hispanic,3733.25,"1 adult, 2 children",living wage (own estimate),7568.051,49.329
+Tarrant,44-45,Retail trade,Hispanic,3733.25,"2 adults (1 working), 2 children",1x poverty threshold,3739.833,99.824
+Tarrant,44-45,Retail trade,Hispanic,3733.25,"2 adults (1 working), 2 children",2x poverty threshold,7479.667,49.912
+Tarrant,44-45,Retail trade,Hispanic,3733.25,"2 adults (1 working), 2 children",living wage (own estimate),5976.576,62.465
+Tarrant,44-45,Retail trade,Hispanic,3733.25,"2 adults (both working), 2 children",1x poverty threshold,1869.917,199.648
+Tarrant,44-45,Retail trade,Hispanic,3733.25,"2 adults (both working), 2 children",2x poverty threshold,3739.833,99.824
+Tarrant,44-45,Retail trade,Hispanic,3733.25,"2 adults (both working), 2 children",living wage (own estimate),4179.201,89.329
+Tarrant,44-45,Retail trade,Not Hispanic,4443.75,1 adult,1x poverty threshold,1733.275,256.379
+Tarrant,44-45,Retail trade,Not Hispanic,4443.75,1 adult,2x poverty threshold,3466.549,128.189
+Tarrant,44-45,Retail trade,Not Hispanic,4443.75,1 adult,living wage (own estimate),3742.399,118.741
+Tarrant,44-45,Retail trade,Not Hispanic,4443.75,"1 adult, 2 children",1x poverty threshold,3105.109,143.111
+Tarrant,44-45,Retail trade,Not Hispanic,4443.75,"1 adult, 2 children",2x poverty threshold,6210.218,71.555
+Tarrant,44-45,Retail trade,Not Hispanic,4443.75,"1 adult, 2 children",living wage (own estimate),7568.051,58.717
+Tarrant,44-45,Retail trade,Not Hispanic,4443.75,"2 adults (1 working), 2 children",1x poverty threshold,3739.833,118.822
+Tarrant,44-45,Retail trade,Not Hispanic,4443.75,"2 adults (1 working), 2 children",2x poverty threshold,7479.667,59.411
+Tarrant,44-45,Retail trade,Not Hispanic,4443.75,"2 adults (1 working), 2 children",living wage (own estimate),5976.576,74.353
+Tarrant,44-45,Retail trade,Not Hispanic,4443.75,"2 adults (both working), 2 children",1x poverty threshold,1869.917,237.644
+Tarrant,44-45,Retail trade,Not Hispanic,4443.75,"2 adults (both working), 2 children",2x poverty threshold,3739.833,118.822
+Tarrant,44-45,Retail trade,Not Hispanic,4443.75,"2 adults (both working), 2 children",living wage (own estimate),4179.201,106.33
+Bexar,44-45,Retail trade,Hispanic,3903.0,1 adult,1x poverty threshold,1602.732,243.522
+Bexar,44-45,Retail trade,Hispanic,3903.0,1 adult,2x poverty threshold,3205.465,121.761
+Bexar,44-45,Retail trade,Hispanic,3903.0,1 adult,living wage (own estimate),3171.818,123.052
+Bexar,44-45,Retail trade,Hispanic,3903.0,"1 adult, 2 children",1x poverty threshold,2871.247,135.934
+Bexar,44-45,Retail trade,Hispanic,3903.0,"1 adult, 2 children",2x poverty threshold,5742.494,67.967
+Bexar,44-45,Retail trade,Hispanic,3903.0,"1 adult, 2 children",living wage (own estimate),6781.568,57.553
+Bexar,44-45,Retail trade,Hispanic,3903.0,"2 adults (1 working), 2 children",1x poverty threshold,3458.167,112.863
+Bexar,44-45,Retail trade,Hispanic,3903.0,"2 adults (1 working), 2 children",2x poverty threshold,6916.333,56.432
+Bexar,44-45,Retail trade,Hispanic,3903.0,"2 adults (1 working), 2 children",living wage (own estimate),5104.255,76.466
+Bexar,44-45,Retail trade,Hispanic,3903.0,"2 adults (both working), 2 children",1x poverty threshold,1729.083,225.727
+Bexar,44-45,Retail trade,Hispanic,3903.0,"2 adults (both working), 2 children",2x poverty threshold,3458.167,112.863
+Bexar,44-45,Retail trade,Hispanic,3903.0,"2 adults (both working), 2 children",living wage (own estimate),3751.863,104.028
+Bexar,44-45,Retail trade,Not Hispanic,4727.25,1 adult,1x poverty threshold,1602.732,294.949
+Bexar,44-45,Retail trade,Not Hispanic,4727.25,1 adult,2x poverty threshold,3205.465,147.475
+Bexar,44-45,Retail trade,Not Hispanic,4727.25,1 adult,living wage (own estimate),3171.818,149.039
+Bexar,44-45,Retail trade,Not Hispanic,4727.25,"1 adult, 2 children",1x poverty threshold,2871.247,164.641
+Bexar,44-45,Retail trade,Not Hispanic,4727.25,"1 adult, 2 children",2x poverty threshold,5742.494,82.321
+Bexar,44-45,Retail trade,Not Hispanic,4727.25,"1 adult, 2 children",living wage (own estimate),6781.568,69.707
+Bexar,44-45,Retail trade,Not Hispanic,4727.25,"2 adults (1 working), 2 children",1x poverty threshold,3458.167,136.698
+Bexar,44-45,Retail trade,Not Hispanic,4727.25,"2 adults (1 working), 2 children",2x poverty threshold,6916.333,68.349
+Bexar,44-45,Retail trade,Not Hispanic,4727.25,"2 adults (1 working), 2 children",living wage (own estimate),5104.255,92.614
+Bexar,44-45,Retail trade,Not Hispanic,4727.25,"2 adults (both working), 2 children",1x poverty threshold,1729.083,273.396
+Bexar,44-45,Retail trade,Not Hispanic,4727.25,"2 adults (both working), 2 children",2x poverty threshold,3458.167,136.698
+Bexar,44-45,Retail trade,Not Hispanic,4727.25,"2 adults (both working), 2 children",living wage (own estimate),3751.863,125.997
+Travis,44-45,Retail trade,Hispanic,4235.5,1 adult,1x poverty threshold,1813.917,233.5
+Travis,44-45,Retail trade,Hispanic,4235.5,1 adult,2x poverty threshold,3627.834,116.75
+Travis,44-45,Retail trade,Hispanic,4235.5,1 adult,living wage (own estimate),3670.205,115.402
+Travis,44-45,Retail trade,Hispanic,4235.5,"1 adult, 2 children",1x poverty threshold,3249.578,130.34
+Travis,44-45,Retail trade,Hispanic,4235.5,"1 adult, 2 children",2x poverty threshold,6499.156,65.17
+Travis,44-45,Retail trade,Hispanic,4235.5,"1 adult, 2 children",living wage (own estimate),7833.64,54.068
+Travis,44-45,Retail trade,Hispanic,4235.5,"2 adults (1 working), 2 children",1x poverty threshold,3913.833,108.219
+Travis,44-45,Retail trade,Hispanic,4235.5,"2 adults (1 working), 2 children",2x poverty threshold,7827.667,54.109
+Travis,44-45,Retail trade,Hispanic,4235.5,"2 adults (1 working), 2 children",living wage (own estimate),5824.421,72.72
+Travis,44-45,Retail trade,Hispanic,4235.5,"2 adults (both working), 2 children",1x poverty threshold,1956.917,216.437
+Travis,44-45,Retail trade,Hispanic,4235.5,"2 adults (both working), 2 children",2x poverty threshold,3913.833,108.219
+Travis,44-45,Retail trade,Hispanic,4235.5,"2 adults (both working), 2 children",living wage (own estimate),4277.899,99.009
+Travis,44-45,Retail trade,Not Hispanic,5331.5,1 adult,1x poverty threshold,1813.917,293.922
+Travis,44-45,Retail trade,Not Hispanic,5331.5,1 adult,2x poverty threshold,3627.834,146.961
+Travis,44-45,Retail trade,Not Hispanic,5331.5,1 adult,living wage (own estimate),3670.205,145.264
+Travis,44-45,Retail trade,Not Hispanic,5331.5,"1 adult, 2 children",1x poverty threshold,3249.578,164.067
+Travis,44-45,Retail trade,Not Hispanic,5331.5,"1 adult, 2 children",2x poverty threshold,6499.156,82.034
+Travis,44-45,Retail trade,Not Hispanic,5331.5,"1 adult, 2 children",living wage (own estimate),7833.64,68.059
+Travis,44-45,Retail trade,Not Hispanic,5331.5,"2 adults (1 working), 2 children",1x poverty threshold,3913.833,136.222
+Travis,44-45,Retail trade,Not Hispanic,5331.5,"2 adults (1 working), 2 children",2x poverty threshold,7827.667,68.111
+Travis,44-45,Retail trade,Not Hispanic,5331.5,"2 adults (1 working), 2 children",living wage (own estimate),5824.421,91.537
+Travis,44-45,Retail trade,Not Hispanic,5331.5,"2 adults (both working), 2 children",1x poverty threshold,1956.917,272.444
+Travis,44-45,Retail trade,Not Hispanic,5331.5,"2 adults (both working), 2 children",2x poverty threshold,3913.833,136.222
+Travis,44-45,Retail trade,Not Hispanic,5331.5,"2 adults (both working), 2 children",living wage (own estimate),4277.899,124.629
+Collin,44-45,Retail trade,Hispanic,3939.75,1 adult,1x poverty threshold,1733.275,227.301
+Collin,44-45,Retail trade,Hispanic,3939.75,1 adult,2x poverty threshold,3466.549,113.65
+Collin,44-45,Retail trade,Hispanic,3939.75,1 adult,living wage (own estimate),4238.707,92.947
+Collin,44-45,Retail trade,Hispanic,3939.75,"1 adult, 2 children",1x poverty threshold,3105.109,126.88
+Collin,44-45,Retail trade,Hispanic,3939.75,"1 adult, 2 children",2x poverty threshold,6210.218,63.44
+Collin,44-45,Retail trade,Hispanic,3939.75,"1 adult, 2 children",living wage (own estimate),8412.119,46.834
+Collin,44-45,Retail trade,Hispanic,3939.75,"2 adults (1 working), 2 children",1x poverty threshold,3739.833,105.346
+Collin,44-45,Retail trade,Hispanic,3939.75,"2 adults (1 working), 2 children",2x poverty threshold,7479.667,52.673
+Collin,44-45,Retail trade,Hispanic,3939.75,"2 adults (1 working), 2 children",living wage (own estimate),6619.411,59.518
+Collin,44-45,Retail trade,Hispanic,3939.75,"2 adults (both working), 2 children",1x poverty threshold,1869.917,210.691
+Collin,44-45,Retail trade,Hispanic,3939.75,"2 adults (both working), 2 children",2x poverty threshold,3739.833,105.346
+Collin,44-45,Retail trade,Hispanic,3939.75,"2 adults (both working), 2 children",living wage (own estimate),4577.602,86.066
+Collin,44-45,Retail trade,Not Hispanic,4987.5,1 adult,1x poverty threshold,1733.275,287.75
+Collin,44-45,Retail trade,Not Hispanic,4987.5,1 adult,2x poverty threshold,3466.549,143.875
+Collin,44-45,Retail trade,Not Hispanic,4987.5,1 adult,living wage (own estimate),4238.707,117.666
+Collin,44-45,Retail trade,Not Hispanic,4987.5,"1 adult, 2 children",1x poverty threshold,3105.109,160.622
+Collin,44-45,Retail trade,Not Hispanic,4987.5,"1 adult, 2 children",2x poverty threshold,6210.218,80.311
+Collin,44-45,Retail trade,Not Hispanic,4987.5,"1 adult, 2 children",living wage (own estimate),8412.119,59.289
+Collin,44-45,Retail trade,Not Hispanic,4987.5,"2 adults (1 working), 2 children",1x poverty threshold,3739.833,133.362
+Collin,44-45,Retail trade,Not Hispanic,4987.5,"2 adults (1 working), 2 children",2x poverty threshold,7479.667,66.681
+Collin,44-45,Retail trade,Not Hispanic,4987.5,"2 adults (1 working), 2 children",living wage (own estimate),6619.411,75.347
+Collin,44-45,Retail trade,Not Hispanic,4987.5,"2 adults (both working), 2 children",1x poverty threshold,1869.917,266.723
+Collin,44-45,Retail trade,Not Hispanic,4987.5,"2 adults (both working), 2 children",2x poverty threshold,3739.833,133.362
+Collin,44-45,Retail trade,Not Hispanic,4987.5,"2 adults (both working), 2 children",living wage (own estimate),4577.602,108.954
+Denton,44-45,Retail trade,Hispanic,3808.0,1 adult,1x poverty threshold,1733.275,219.7
+Denton,44-45,Retail trade,Hispanic,3808.0,1 adult,2x poverty threshold,3466.549,109.85
+Denton,44-45,Retail trade,Hispanic,3808.0,1 adult,living wage (own estimate),4012.042,94.914
+Denton,44-45,Retail trade,Hispanic,3808.0,"1 adult, 2 children",1x poverty threshold,3105.109,122.637
+Denton,44-45,Retail trade,Hispanic,3808.0,"1 adult, 2 children",2x poverty threshold,6210.218,61.318
+Denton,44-45,Retail trade,Hispanic,3808.0,"1 adult, 2 children",living wage (own estimate),8096.123,47.035
+Denton,44-45,Retail trade,Hispanic,3808.0,"2 adults (1 working), 2 children",1x poverty threshold,3739.833,101.823
+Denton,44-45,Retail trade,Hispanic,3808.0,"2 adults (1 working), 2 children",2x poverty threshold,7479.667,50.911
+Denton,44-45,Retail trade,Hispanic,3808.0,"2 adults (1 working), 2 children",living wage (own estimate),6342.743,60.037
+Denton,44-45,Retail trade,Hispanic,3808.0,"2 adults (both working), 2 children",1x poverty threshold,1869.917,203.645
+Denton,44-45,Retail trade,Hispanic,3808.0,"2 adults (both working), 2 children",2x poverty threshold,3739.833,101.823
+Denton,44-45,Retail trade,Hispanic,3808.0,"2 adults (both working), 2 children",living wage (own estimate),4439.268,85.78
+Denton,44-45,Retail trade,Not Hispanic,4609.75,1 adult,1x poverty threshold,1733.275,265.956
+Denton,44-45,Retail trade,Not Hispanic,4609.75,1 adult,2x poverty threshold,3466.549,132.978
+Denton,44-45,Retail trade,Not Hispanic,4609.75,1 adult,living wage (own estimate),4012.042,114.898
+Denton,44-45,Retail trade,Not Hispanic,4609.75,"1 adult, 2 children",1x poverty threshold,3105.109,148.457
+Denton,44-45,Retail trade,Not Hispanic,4609.75,"1 adult, 2 children",2x poverty threshold,6210.218,74.228
+Denton,44-45,Retail trade,Not Hispanic,4609.75,"1 adult, 2 children",living wage (own estimate),8096.123,56.938
+Denton,44-45,Retail trade,Not Hispanic,4609.75,"2 adults (1 working), 2 children",1x poverty threshold,3739.833,123.261
+Denton,44-45,Retail trade,Not Hispanic,4609.75,"2 adults (1 working), 2 children",2x poverty threshold,7479.667,61.63
+Denton,44-45,Retail trade,Not Hispanic,4609.75,"2 adults (1 working), 2 children",living wage (own estimate),6342.743,72.678
+Denton,44-45,Retail trade,Not Hispanic,4609.75,"2 adults (both working), 2 children",1x poverty threshold,1869.917,246.522
+Denton,44-45,Retail trade,Not Hispanic,4609.75,"2 adults (both working), 2 children",2x poverty threshold,3739.833,123.261
+Denton,44-45,Retail trade,Not Hispanic,4609.75,"2 adults (both working), 2 children",living wage (own estimate),4439.268,103.84
+Fort Bend,44-45,Retail trade,Hispanic,3454.75,1 adult,1x poverty threshold,1625.558,212.527
+Fort Bend,44-45,Retail trade,Hispanic,3454.75,1 adult,2x poverty threshold,3251.116,106.264
+Fort Bend,44-45,Retail trade,Hispanic,3454.75,1 adult,living wage (own estimate),3867.118,89.337
+Fort Bend,44-45,Retail trade,Hispanic,3454.75,"1 adult, 2 children",1x poverty threshold,2912.138,118.633
+Fort Bend,44-45,Retail trade,Hispanic,3454.75,"1 adult, 2 children",2x poverty threshold,5824.276,59.316
+Fort Bend,44-45,Retail trade,Hispanic,3454.75,"1 adult, 2 children",living wage (own estimate),7572.02,45.625
+Fort Bend,44-45,Retail trade,Hispanic,3454.75,"2 adults (1 working), 2 children",1x poverty threshold,3507.417,98.498
+Fort Bend,44-45,Retail trade,Hispanic,3454.75,"2 adults (1 working), 2 children",2x poverty threshold,7014.833,49.249
+Fort Bend,44-45,Retail trade,Hispanic,3454.75,"2 adults (1 working), 2 children",living wage (own estimate),6165.224,56.036
+Fort Bend,44-45,Retail trade,Hispanic,3454.75,"2 adults (both working), 2 children",1x poverty threshold,1753.708,196.997
+Fort Bend,44-45,Retail trade,Hispanic,3454.75,"2 adults (both working), 2 children",2x poverty threshold,3507.417,98.498
+Fort Bend,44-45,Retail trade,Hispanic,3454.75,"2 adults (both working), 2 children",living wage (own estimate),4176.874,82.711
+Fort Bend,44-45,Retail trade,Not Hispanic,3994.0,1 adult,1x poverty threshold,1625.558,245.7
+Fort Bend,44-45,Retail trade,Not Hispanic,3994.0,1 adult,2x poverty threshold,3251.116,122.85
+Fort Bend,44-45,Retail trade,Not Hispanic,3994.0,1 adult,living wage (own estimate),3867.118,103.281
+Fort Bend,44-45,Retail trade,Not Hispanic,3994.0,"1 adult, 2 children",1x poverty threshold,2912.138,137.15
+Fort Bend,44-45,Retail trade,Not Hispanic,3994.0,"1 adult, 2 children",2x poverty threshold,5824.276,68.575
+Fort Bend,44-45,Retail trade,Not Hispanic,3994.0,"1 adult, 2 children",living wage (own estimate),7572.02,52.747
+Fort Bend,44-45,Retail trade,Not Hispanic,3994.0,"2 adults (1 working), 2 children",1x poverty threshold,3507.417,113.873
+Fort Bend,44-45,Retail trade,Not Hispanic,3994.0,"2 adults (1 working), 2 children",2x poverty threshold,7014.833,56.936
+Fort Bend,44-45,Retail trade,Not Hispanic,3994.0,"2 adults (1 working), 2 children",living wage (own estimate),6165.224,64.783
+Fort Bend,44-45,Retail trade,Not Hispanic,3994.0,"2 adults (both working), 2 children",1x poverty threshold,1753.708,227.746
+Fort Bend,44-45,Retail trade,Not Hispanic,3994.0,"2 adults (both working), 2 children",2x poverty threshold,3507.417,113.873
+Fort Bend,44-45,Retail trade,Not Hispanic,3994.0,"2 adults (both working), 2 children",living wage (own estimate),4176.874,95.622
+Hidalgo,44-45,Retail trade,Hispanic,3399.75,1 adult,1x poverty threshold,1383.669,245.705
+Hidalgo,44-45,Retail trade,Hispanic,3399.75,1 adult,2x poverty threshold,2767.338,122.853
+Hidalgo,44-45,Retail trade,Hispanic,3399.75,1 adult,living wage (own estimate),2879.347,118.074
+Hidalgo,44-45,Retail trade,Hispanic,3399.75,"1 adult, 2 children",1x poverty threshold,2478.801,137.153
+Hidalgo,44-45,Retail trade,Hispanic,3399.75,"1 adult, 2 children",2x poverty threshold,4957.602,68.576
+Hidalgo,44-45,Retail trade,Hispanic,3399.75,"1 adult, 2 children",living wage (own estimate),6057.237,56.127
+Hidalgo,44-45,Retail trade,Hispanic,3399.75,"2 adults (1 working), 2 children",1x poverty threshold,2985.5,113.875
+Hidalgo,44-45,Retail trade,Hispanic,3399.75,"2 adults (1 working), 2 children",2x poverty threshold,5971.0,56.938
+Hidalgo,44-45,Retail trade,Hispanic,3399.75,"2 adults (1 working), 2 children",living wage (own estimate),4507.094,75.431
+Hidalgo,44-45,Retail trade,Hispanic,3399.75,"2 adults (both working), 2 children",1x poverty threshold,1492.75,227.751
+Hidalgo,44-45,Retail trade,Hispanic,3399.75,"2 adults (both working), 2 children",2x poverty threshold,2985.5,113.875
+Hidalgo,44-45,Retail trade,Hispanic,3399.75,"2 adults (both working), 2 children",living wage (own estimate),3389.697,100.297
+Hidalgo,44-45,Retail trade,Not Hispanic,3282.0,1 adult,1x poverty threshold,1383.669,237.195
+Hidalgo,44-45,Retail trade,Not Hispanic,3282.0,1 adult,2x poverty threshold,2767.338,118.598
+Hidalgo,44-45,Retail trade,Not Hispanic,3282.0,1 adult,living wage (own estimate),2879.347,113.984
+Hidalgo,44-45,Retail trade,Not Hispanic,3282.0,"1 adult, 2 children",1x poverty threshold,2478.801,132.403
+Hidalgo,44-45,Retail trade,Not Hispanic,3282.0,"1 adult, 2 children",2x poverty threshold,4957.602,66.201
+Hidalgo,44-45,Retail trade,Not Hispanic,3282.0,"1 adult, 2 children",living wage (own estimate),6057.237,54.183
+Hidalgo,44-45,Retail trade,Not Hispanic,3282.0,"2 adults (1 working), 2 children",1x poverty threshold,2985.5,109.931
+Hidalgo,44-45,Retail trade,Not Hispanic,3282.0,"2 adults (1 working), 2 children",2x poverty threshold,5971.0,54.966
+Hidalgo,44-45,Retail trade,Not Hispanic,3282.0,"2 adults (1 working), 2 children",living wage (own estimate),4507.094,72.819
+Hidalgo,44-45,Retail trade,Not Hispanic,3282.0,"2 adults (both working), 2 children",1x poverty threshold,1492.75,219.863
+Hidalgo,44-45,Retail trade,Not Hispanic,3282.0,"2 adults (both working), 2 children",2x poverty threshold,2985.5,109.931
+Hidalgo,44-45,Retail trade,Not Hispanic,3282.0,"2 adults (both working), 2 children",living wage (own estimate),3389.697,96.823
+Montgomery,44-45,Retail trade,Hispanic,3476.0,1 adult,1x poverty threshold,1625.558,213.834
+Montgomery,44-45,Retail trade,Hispanic,3476.0,1 adult,2x poverty threshold,3251.116,106.917
+Montgomery,44-45,Retail trade,Hispanic,3476.0,1 adult,living wage (own estimate),3629.584,95.769
+Montgomery,44-45,Retail trade,Hispanic,3476.0,"1 adult, 2 children",1x poverty threshold,2912.138,119.362
+Montgomery,44-45,Retail trade,Hispanic,3476.0,"1 adult, 2 children",2x poverty threshold,5824.276,59.681
+Montgomery,44-45,Retail trade,Hispanic,3476.0,"1 adult, 2 children",living wage (own estimate),7280.112,47.747
+Montgomery,44-45,Retail trade,Hispanic,3476.0,"2 adults (1 working), 2 children",1x poverty threshold,3507.417,99.104
+Montgomery,44-45,Retail trade,Hispanic,3476.0,"2 adults (1 working), 2 children",2x poverty threshold,7014.833,49.552
+Montgomery,44-45,Retail trade,Hispanic,3476.0,"2 adults (1 working), 2 children",living wage (own estimate),5818.161,59.744
+Montgomery,44-45,Retail trade,Hispanic,3476.0,"2 adults (both working), 2 children",1x poverty threshold,1753.708,198.209
+Montgomery,44-45,Retail trade,Hispanic,3476.0,"2 adults (both working), 2 children",2x poverty threshold,3507.417,99.104
+Montgomery,44-45,Retail trade,Hispanic,3476.0,"2 adults (both working), 2 children",living wage (own estimate),4030.92,86.233
+Montgomery,44-45,Retail trade,Not Hispanic,4208.0,1 adult,1x poverty threshold,1625.558,258.865
+Montgomery,44-45,Retail trade,Not Hispanic,4208.0,1 adult,2x poverty threshold,3251.116,129.432
+Montgomery,44-45,Retail trade,Not Hispanic,4208.0,1 adult,living wage (own estimate),3629.584,115.936
+Montgomery,44-45,Retail trade,Not Hispanic,4208.0,"1 adult, 2 children",1x poverty threshold,2912.138,144.499
+Montgomery,44-45,Retail trade,Not Hispanic,4208.0,"1 adult, 2 children",2x poverty threshold,5824.276,72.249
+Montgomery,44-45,Retail trade,Not Hispanic,4208.0,"1 adult, 2 children",living wage (own estimate),7280.112,57.801
+Montgomery,44-45,Retail trade,Not Hispanic,4208.0,"2 adults (1 working), 2 children",1x poverty threshold,3507.417,119.974
+Montgomery,44-45,Retail trade,Not Hispanic,4208.0,"2 adults (1 working), 2 children",2x poverty threshold,7014.833,59.987
+Montgomery,44-45,Retail trade,Not Hispanic,4208.0,"2 adults (1 working), 2 children",living wage (own estimate),5818.161,72.325
+Montgomery,44-45,Retail trade,Not Hispanic,4208.0,"2 adults (both working), 2 children",1x poverty threshold,1753.708,239.949
+Montgomery,44-45,Retail trade,Not Hispanic,4208.0,"2 adults (both working), 2 children",2x poverty threshold,3507.417,119.974
+Montgomery,44-45,Retail trade,Not Hispanic,4208.0,"2 adults (both working), 2 children",living wage (own estimate),4030.92,104.393
+Williamson,44-45,Retail trade,Hispanic,4183.75,1 adult,1x poverty threshold,1813.917,230.647
+Williamson,44-45,Retail trade,Hispanic,4183.75,1 adult,2x poverty threshold,3627.834,115.324
+Williamson,44-45,Retail trade,Hispanic,4183.75,1 adult,living wage (own estimate),3643.561,114.826
+Williamson,44-45,Retail trade,Hispanic,4183.75,"1 adult, 2 children",1x poverty threshold,3249.578,128.747
+Williamson,44-45,Retail trade,Hispanic,4183.75,"1 adult, 2 children",2x poverty threshold,6499.156,64.374
+Williamson,44-45,Retail trade,Hispanic,4183.75,"1 adult, 2 children",living wage (own estimate),7421.403,56.374
+Williamson,44-45,Retail trade,Hispanic,4183.75,"2 adults (1 working), 2 children",1x poverty threshold,3913.833,106.896
+Williamson,44-45,Retail trade,Hispanic,4183.75,"2 adults (1 working), 2 children",2x poverty threshold,7827.667,53.448
+Williamson,44-45,Retail trade,Hispanic,4183.75,"2 adults (1 working), 2 children",living wage (own estimate),5779.052,72.395
+Williamson,44-45,Retail trade,Hispanic,4183.75,"2 adults (both working), 2 children",1x poverty threshold,1956.917,213.793
+Williamson,44-45,Retail trade,Hispanic,4183.75,"2 adults (both working), 2 children",2x poverty threshold,3913.833,106.896
+Williamson,44-45,Retail trade,Hispanic,4183.75,"2 adults (both working), 2 children",living wage (own estimate),4071.78,102.75
+Williamson,44-45,Retail trade,Not Hispanic,6007.75,1 adult,1x poverty threshold,1813.917,331.203
+Williamson,44-45,Retail trade,Not Hispanic,6007.75,1 adult,2x poverty threshold,3627.834,165.602
+Williamson,44-45,Retail trade,Not Hispanic,6007.75,1 adult,living wage (own estimate),3643.561,164.887
+Williamson,44-45,Retail trade,Not Hispanic,6007.75,"1 adult, 2 children",1x poverty threshold,3249.578,184.878
+Williamson,44-45,Retail trade,Not Hispanic,6007.75,"1 adult, 2 children",2x poverty threshold,6499.156,92.439
+Williamson,44-45,Retail trade,Not Hispanic,6007.75,"1 adult, 2 children",living wage (own estimate),7421.403,80.952
+Williamson,44-45,Retail trade,Not Hispanic,6007.75,"2 adults (1 working), 2 children",1x poverty threshold,3913.833,153.5
+Williamson,44-45,Retail trade,Not Hispanic,6007.75,"2 adults (1 working), 2 children",2x poverty threshold,7827.667,76.75
+Williamson,44-45,Retail trade,Not Hispanic,6007.75,"2 adults (1 working), 2 children",living wage (own estimate),5779.052,103.957
+Williamson,44-45,Retail trade,Not Hispanic,6007.75,"2 adults (both working), 2 children",1x poverty threshold,1956.917,307.001
+Williamson,44-45,Retail trade,Not Hispanic,6007.75,"2 adults (both working), 2 children",2x poverty threshold,3913.833,153.5
+Williamson,44-45,Retail trade,Not Hispanic,6007.75,"2 adults (both working), 2 children",living wage (own estimate),4071.78,147.546
+Webb,44-45,Retail trade,Hispanic,3147.5,1 adult,1x poverty threshold,1407.228,223.667
+Webb,44-45,Retail trade,Hispanic,3147.5,1 adult,2x poverty threshold,2814.457,111.833
+Webb,44-45,Retail trade,Hispanic,3147.5,1 adult,living wage (own estimate),3021.227,104.18
+Webb,44-45,Retail trade,Hispanic,3147.5,"1 adult, 2 children",1x poverty threshold,2521.007,124.851
+Webb,44-45,Retail trade,Hispanic,3147.5,"1 adult, 2 children",2x poverty threshold,5042.014,62.425
+Webb,44-45,Retail trade,Hispanic,3147.5,"1 adult, 2 children",living wage (own estimate),5996.669,52.487
+Webb,44-45,Retail trade,Hispanic,3147.5,"2 adults (1 working), 2 children",1x poverty threshold,3036.333,103.661
+Webb,44-45,Retail trade,Hispanic,3147.5,"2 adults (1 working), 2 children",2x poverty threshold,6072.667,51.831
+Webb,44-45,Retail trade,Hispanic,3147.5,"2 adults (1 working), 2 children",living wage (own estimate),4671.884,67.371
+Webb,44-45,Retail trade,Hispanic,3147.5,"2 adults (both working), 2 children",1x poverty threshold,1518.167,207.322
+Webb,44-45,Retail trade,Hispanic,3147.5,"2 adults (both working), 2 children",2x poverty threshold,3036.333,103.661
+Webb,44-45,Retail trade,Hispanic,3147.5,"2 adults (both working), 2 children",living wage (own estimate),3359.413,93.692
+Webb,44-45,Retail trade,Not Hispanic,2878.0,1 adult,1x poverty threshold,1407.228,204.515
+Webb,44-45,Retail trade,Not Hispanic,2878.0,1 adult,2x poverty threshold,2814.457,102.258
+Webb,44-45,Retail trade,Not Hispanic,2878.0,1 adult,living wage (own estimate),3021.227,95.259
+Webb,44-45,Retail trade,Not Hispanic,2878.0,"1 adult, 2 children",1x poverty threshold,2521.007,114.161
+Webb,44-45,Retail trade,Not Hispanic,2878.0,"1 adult, 2 children",2x poverty threshold,5042.014,57.08
+Webb,44-45,Retail trade,Not Hispanic,2878.0,"1 adult, 2 children",living wage (own estimate),5996.669,47.993
+Webb,44-45,Retail trade,Not Hispanic,2878.0,"2 adults (1 working), 2 children",1x poverty threshold,3036.333,94.785
+Webb,44-45,Retail trade,Not Hispanic,2878.0,"2 adults (1 working), 2 children",2x poverty threshold,6072.667,47.393
+Webb,44-45,Retail trade,Not Hispanic,2878.0,"2 adults (1 working), 2 children",living wage (own estimate),4671.884,61.603
+Webb,44-45,Retail trade,Not Hispanic,2878.0,"2 adults (both working), 2 children",1x poverty threshold,1518.167,189.571
+Webb,44-45,Retail trade,Not Hispanic,2878.0,"2 adults (both working), 2 children",2x poverty threshold,3036.333,94.785
+Webb,44-45,Retail trade,Not Hispanic,2878.0,"2 adults (both working), 2 children",living wage (own estimate),3359.413,85.67
+Cameron,44-45,Retail trade,Hispanic,3328.25,1 adult,1x poverty threshold,1349.45,246.638
+Cameron,44-45,Retail trade,Hispanic,3328.25,1 adult,2x poverty threshold,2698.9,123.319
+Cameron,44-45,Retail trade,Hispanic,3328.25,1 adult,living wage (own estimate),2793.473,119.144
+Cameron,44-45,Retail trade,Hispanic,3328.25,"1 adult, 2 children",1x poverty threshold,2417.499,137.673
+Cameron,44-45,Retail trade,Hispanic,3328.25,"1 adult, 2 children",2x poverty threshold,4834.998,68.837
+Cameron,44-45,Retail trade,Hispanic,3328.25,"1 adult, 2 children",living wage (own estimate),6332.284,52.56
+Cameron,44-45,Retail trade,Hispanic,3328.25,"2 adults (1 working), 2 children",1x poverty threshold,2911.667,114.307
+Cameron,44-45,Retail trade,Hispanic,3328.25,"2 adults (1 working), 2 children",2x poverty threshold,5823.333,57.154
+Cameron,44-45,Retail trade,Hispanic,3328.25,"2 adults (1 working), 2 children",living wage (own estimate),4485.883,74.194
+Cameron,44-45,Retail trade,Hispanic,3328.25,"2 adults (both working), 2 children",1x poverty threshold,1455.833,228.615
+Cameron,44-45,Retail trade,Hispanic,3328.25,"2 adults (both working), 2 children",2x poverty threshold,2911.667,114.307
+Cameron,44-45,Retail trade,Hispanic,3328.25,"2 adults (both working), 2 children",living wage (own estimate),3527.221,94.359
+Cameron,44-45,Retail trade,Not Hispanic,3083.75,1 adult,1x poverty threshold,1349.45,228.519
+Cameron,44-45,Retail trade,Not Hispanic,3083.75,1 adult,2x poverty threshold,2698.9,114.26
+Cameron,44-45,Retail trade,Not Hispanic,3083.75,1 adult,living wage (own estimate),2793.473,110.391
+Cameron,44-45,Retail trade,Not Hispanic,3083.75,"1 adult, 2 children",1x poverty threshold,2417.499,127.56
+Cameron,44-45,Retail trade,Not Hispanic,3083.75,"1 adult, 2 children",2x poverty threshold,4834.998,63.78
+Cameron,44-45,Retail trade,Not Hispanic,3083.75,"1 adult, 2 children",living wage (own estimate),6332.284,48.699
+Cameron,44-45,Retail trade,Not Hispanic,3083.75,"2 adults (1 working), 2 children",1x poverty threshold,2911.667,105.91
+Cameron,44-45,Retail trade,Not Hispanic,3083.75,"2 adults (1 working), 2 children",2x poverty threshold,5823.333,52.955
+Cameron,44-45,Retail trade,Not Hispanic,3083.75,"2 adults (1 working), 2 children",living wage (own estimate),4485.883,68.743
+Cameron,44-45,Retail trade,Not Hispanic,3083.75,"2 adults (both working), 2 children",1x poverty threshold,1455.833,211.82
+Cameron,44-45,Retail trade,Not Hispanic,3083.75,"2 adults (both working), 2 children",2x poverty threshold,2911.667,105.91
+Cameron,44-45,Retail trade,Not Hispanic,3083.75,"2 adults (both working), 2 children",living wage (own estimate),3527.221,87.427
+El Paso,48-49,Transportation and warehousing,Hispanic,4864.0,1 adult,1x poverty threshold,1420.785,342.346
+El Paso,48-49,Transportation and warehousing,Hispanic,4864.0,1 adult,2x poverty threshold,2841.569,171.173
+El Paso,48-49,Transportation and warehousing,Hispanic,4864.0,1 adult,living wage (own estimate),2853.212,170.475
+El Paso,48-49,Transportation and warehousing,Hispanic,4864.0,"1 adult, 2 children",1x poverty threshold,2545.293,191.098
+El Paso,48-49,Transportation and warehousing,Hispanic,4864.0,"1 adult, 2 children",2x poverty threshold,5090.585,95.549
+El Paso,48-49,Transportation and warehousing,Hispanic,4864.0,"1 adult, 2 children",living wage (own estimate),6022.804,80.76
+El Paso,48-49,Transportation and warehousing,Hispanic,4864.0,"2 adults (1 working), 2 children",1x poverty threshold,3065.583,158.665
+El Paso,48-49,Transportation and warehousing,Hispanic,4864.0,"2 adults (1 working), 2 children",2x poverty threshold,6131.167,79.332
+El Paso,48-49,Transportation and warehousing,Hispanic,4864.0,"2 adults (1 working), 2 children",living wage (own estimate),4720.832,103.033
+El Paso,48-49,Transportation and warehousing,Hispanic,4864.0,"2 adults (both working), 2 children",1x poverty threshold,1532.792,317.329
+El Paso,48-49,Transportation and warehousing,Hispanic,4864.0,"2 adults (both working), 2 children",2x poverty threshold,3065.583,158.665
+El Paso,48-49,Transportation and warehousing,Hispanic,4864.0,"2 adults (both working), 2 children",living wage (own estimate),3372.481,144.226
+El Paso,48-49,Transportation and warehousing,Not Hispanic,7215.5,1 adult,1x poverty threshold,1420.785,507.853
+El Paso,48-49,Transportation and warehousing,Not Hispanic,7215.5,1 adult,2x poverty threshold,2841.569,253.927
+El Paso,48-49,Transportation and warehousing,Not Hispanic,7215.5,1 adult,living wage (own estimate),2853.212,252.89
+El Paso,48-49,Transportation and warehousing,Not Hispanic,7215.5,"1 adult, 2 children",1x poverty threshold,2545.293,283.484
+El Paso,48-49,Transportation and warehousing,Not Hispanic,7215.5,"1 adult, 2 children",2x poverty threshold,5090.585,141.742
+El Paso,48-49,Transportation and warehousing,Not Hispanic,7215.5,"1 adult, 2 children",living wage (own estimate),6022.804,119.803
+El Paso,48-49,Transportation and warehousing,Not Hispanic,7215.5,"2 adults (1 working), 2 children",1x poverty threshold,3065.583,235.371
+El Paso,48-49,Transportation and warehousing,Not Hispanic,7215.5,"2 adults (1 working), 2 children",2x poverty threshold,6131.167,117.686
+El Paso,48-49,Transportation and warehousing,Not Hispanic,7215.5,"2 adults (1 working), 2 children",living wage (own estimate),4720.832,152.844
+El Paso,48-49,Transportation and warehousing,Not Hispanic,7215.5,"2 adults (both working), 2 children",1x poverty threshold,1532.792,470.742
+El Paso,48-49,Transportation and warehousing,Not Hispanic,7215.5,"2 adults (both working), 2 children",2x poverty threshold,3065.583,235.371
+El Paso,48-49,Transportation and warehousing,Not Hispanic,7215.5,"2 adults (both working), 2 children",living wage (own estimate),3372.481,213.952
+Harris,48-49,Transportation and warehousing,Hispanic,6142.25,1 adult,1x poverty threshold,1625.558,377.855
+Harris,48-49,Transportation and warehousing,Hispanic,6142.25,1 adult,2x poverty threshold,3251.116,188.927
+Harris,48-49,Transportation and warehousing,Hispanic,6142.25,1 adult,living wage (own estimate),3503.04,175.341
+Harris,48-49,Transportation and warehousing,Hispanic,6142.25,"1 adult, 2 children",1x poverty threshold,2912.138,210.919
+Harris,48-49,Transportation and warehousing,Hispanic,6142.25,"1 adult, 2 children",2x poverty threshold,5824.276,105.459
+Harris,48-49,Transportation and warehousing,Hispanic,6142.25,"1 adult, 2 children",living wage (own estimate),7124.602,86.212
+Harris,48-49,Transportation and warehousing,Hispanic,6142.25,"2 adults (1 working), 2 children",1x poverty threshold,3507.417,175.122
+Harris,48-49,Transportation and warehousing,Hispanic,6142.25,"2 adults (1 working), 2 children",2x poverty threshold,7014.833,87.561
+Harris,48-49,Transportation and warehousing,Hispanic,6142.25,"2 adults (1 working), 2 children",living wage (own estimate),5607.413,109.538
+Harris,48-49,Transportation and warehousing,Hispanic,6142.25,"2 adults (both working), 2 children",1x poverty threshold,1753.708,350.244
+Harris,48-49,Transportation and warehousing,Hispanic,6142.25,"2 adults (both working), 2 children",2x poverty threshold,3507.417,175.122
+Harris,48-49,Transportation and warehousing,Hispanic,6142.25,"2 adults (both working), 2 children",living wage (own estimate),3953.165,155.375
+Harris,48-49,Transportation and warehousing,Not Hispanic,8757.75,1 adult,1x poverty threshold,1625.558,538.753
+Harris,48-49,Transportation and warehousing,Not Hispanic,8757.75,1 adult,2x poverty threshold,3251.116,269.377
+Harris,48-49,Transportation and warehousing,Not Hispanic,8757.75,1 adult,living wage (own estimate),3503.04,250.004
+Harris,48-49,Transportation and warehousing,Not Hispanic,8757.75,"1 adult, 2 children",1x poverty threshold,2912.138,300.733
+Harris,48-49,Transportation and warehousing,Not Hispanic,8757.75,"1 adult, 2 children",2x poverty threshold,5824.276,150.366
+Harris,48-49,Transportation and warehousing,Not Hispanic,8757.75,"1 adult, 2 children",living wage (own estimate),7124.602,122.923
+Harris,48-49,Transportation and warehousing,Not Hispanic,8757.75,"2 adults (1 working), 2 children",1x poverty threshold,3507.417,249.692
+Harris,48-49,Transportation and warehousing,Not Hispanic,8757.75,"2 adults (1 working), 2 children",2x poverty threshold,7014.833,124.846
+Harris,48-49,Transportation and warehousing,Not Hispanic,8757.75,"2 adults (1 working), 2 children",living wage (own estimate),5607.413,156.182
+Harris,48-49,Transportation and warehousing,Not Hispanic,8757.75,"2 adults (both working), 2 children",1x poverty threshold,1753.708,499.385
+Harris,48-49,Transportation and warehousing,Not Hispanic,8757.75,"2 adults (both working), 2 children",2x poverty threshold,3507.417,249.692
+Harris,48-49,Transportation and warehousing,Not Hispanic,8757.75,"2 adults (both working), 2 children",living wage (own estimate),3953.165,221.538
+Dallas,48-49,Transportation and warehousing,Hispanic,5021.75,1 adult,1x poverty threshold,1733.275,289.726
+Dallas,48-49,Transportation and warehousing,Hispanic,5021.75,1 adult,2x poverty threshold,3466.549,144.863
+Dallas,48-49,Transportation and warehousing,Hispanic,5021.75,1 adult,living wage (own estimate),3824.488,131.305
+Dallas,48-49,Transportation and warehousing,Hispanic,5021.75,"1 adult, 2 children",1x poverty threshold,3105.109,161.725
+Dallas,48-49,Transportation and warehousing,Hispanic,5021.75,"1 adult, 2 children",2x poverty threshold,6210.218,80.863
+Dallas,48-49,Transportation and warehousing,Hispanic,5021.75,"1 adult, 2 children",living wage (own estimate),7649.754,65.646
+Dallas,48-49,Transportation and warehousing,Hispanic,5021.75,"2 adults (1 working), 2 children",1x poverty threshold,3739.833,134.277
+Dallas,48-49,Transportation and warehousing,Hispanic,5021.75,"2 adults (1 working), 2 children",2x poverty threshold,7479.667,67.139
+Dallas,48-49,Transportation and warehousing,Hispanic,5021.75,"2 adults (1 working), 2 children",living wage (own estimate),6113.813,82.138
+Dallas,48-49,Transportation and warehousing,Hispanic,5021.75,"2 adults (both working), 2 children",1x poverty threshold,1869.917,268.555
+Dallas,48-49,Transportation and warehousing,Hispanic,5021.75,"2 adults (both working), 2 children",2x poverty threshold,3739.833,134.277
+Dallas,48-49,Transportation and warehousing,Hispanic,5021.75,"2 adults (both working), 2 children",living wage (own estimate),4220.053,118.997
+Dallas,48-49,Transportation and warehousing,Not Hispanic,6891.5,1 adult,1x poverty threshold,1733.275,397.6
+Dallas,48-49,Transportation and warehousing,Not Hispanic,6891.5,1 adult,2x poverty threshold,3466.549,198.8
+Dallas,48-49,Transportation and warehousing,Not Hispanic,6891.5,1 adult,living wage (own estimate),3824.488,180.194
+Dallas,48-49,Transportation and warehousing,Not Hispanic,6891.5,"1 adult, 2 children",1x poverty threshold,3105.109,221.941
+Dallas,48-49,Transportation and warehousing,Not Hispanic,6891.5,"1 adult, 2 children",2x poverty threshold,6210.218,110.97
+Dallas,48-49,Transportation and warehousing,Not Hispanic,6891.5,"1 adult, 2 children",living wage (own estimate),7649.754,90.088
+Dallas,48-49,Transportation and warehousing,Not Hispanic,6891.5,"2 adults (1 working), 2 children",1x poverty threshold,3739.833,184.273
+Dallas,48-49,Transportation and warehousing,Not Hispanic,6891.5,"2 adults (1 working), 2 children",2x poverty threshold,7479.667,92.136
+Dallas,48-49,Transportation and warehousing,Not Hispanic,6891.5,"2 adults (1 working), 2 children",living wage (own estimate),6113.813,112.72
+Dallas,48-49,Transportation and warehousing,Not Hispanic,6891.5,"2 adults (both working), 2 children",1x poverty threshold,1869.917,368.546
+Dallas,48-49,Transportation and warehousing,Not Hispanic,6891.5,"2 adults (both working), 2 children",2x poverty threshold,3739.833,184.273
+Dallas,48-49,Transportation and warehousing,Not Hispanic,6891.5,"2 adults (both working), 2 children",living wage (own estimate),4220.053,163.304
+Tarrant,48-49,Transportation and warehousing,Hispanic,5517.5,1 adult,1x poverty threshold,1733.275,318.328
+Tarrant,48-49,Transportation and warehousing,Hispanic,5517.5,1 adult,2x poverty threshold,3466.549,159.164
+Tarrant,48-49,Transportation and warehousing,Hispanic,5517.5,1 adult,living wage (own estimate),3742.399,147.432
+Tarrant,48-49,Transportation and warehousing,Hispanic,5517.5,"1 adult, 2 children",1x poverty threshold,3105.109,177.691
+Tarrant,48-49,Transportation and warehousing,Hispanic,5517.5,"1 adult, 2 children",2x poverty threshold,6210.218,88.846
+Tarrant,48-49,Transportation and warehousing,Hispanic,5517.5,"1 adult, 2 children",living wage (own estimate),7568.051,72.905
+Tarrant,48-49,Transportation and warehousing,Hispanic,5517.5,"2 adults (1 working), 2 children",1x poverty threshold,3739.833,147.533
+Tarrant,48-49,Transportation and warehousing,Hispanic,5517.5,"2 adults (1 working), 2 children",2x poverty threshold,7479.667,73.767
+Tarrant,48-49,Transportation and warehousing,Hispanic,5517.5,"2 adults (1 working), 2 children",living wage (own estimate),5976.576,92.319
+Tarrant,48-49,Transportation and warehousing,Hispanic,5517.5,"2 adults (both working), 2 children",1x poverty threshold,1869.917,295.067
+Tarrant,48-49,Transportation and warehousing,Hispanic,5517.5,"2 adults (both working), 2 children",2x poverty threshold,3739.833,147.533
+Tarrant,48-49,Transportation and warehousing,Hispanic,5517.5,"2 adults (both working), 2 children",living wage (own estimate),4179.201,132.023
+Tarrant,48-49,Transportation and warehousing,Not Hispanic,7751.0,1 adult,1x poverty threshold,1733.275,447.188
+Tarrant,48-49,Transportation and warehousing,Not Hispanic,7751.0,1 adult,2x poverty threshold,3466.549,223.594
+Tarrant,48-49,Transportation and warehousing,Not Hispanic,7751.0,1 adult,living wage (own estimate),3742.399,207.113
+Tarrant,48-49,Transportation and warehousing,Not Hispanic,7751.0,"1 adult, 2 children",1x poverty threshold,3105.109,249.621
+Tarrant,48-49,Transportation and warehousing,Not Hispanic,7751.0,"1 adult, 2 children",2x poverty threshold,6210.218,124.81
+Tarrant,48-49,Transportation and warehousing,Not Hispanic,7751.0,"1 adult, 2 children",living wage (own estimate),7568.051,102.417
+Tarrant,48-49,Transportation and warehousing,Not Hispanic,7751.0,"2 adults (1 working), 2 children",1x poverty threshold,3739.833,207.255
+Tarrant,48-49,Transportation and warehousing,Not Hispanic,7751.0,"2 adults (1 working), 2 children",2x poverty threshold,7479.667,103.628
+Tarrant,48-49,Transportation and warehousing,Not Hispanic,7751.0,"2 adults (1 working), 2 children",living wage (own estimate),5976.576,129.69
+Tarrant,48-49,Transportation and warehousing,Not Hispanic,7751.0,"2 adults (both working), 2 children",1x poverty threshold,1869.917,414.51
+Tarrant,48-49,Transportation and warehousing,Not Hispanic,7751.0,"2 adults (both working), 2 children",2x poverty threshold,3739.833,207.255
+Tarrant,48-49,Transportation and warehousing,Not Hispanic,7751.0,"2 adults (both working), 2 children",living wage (own estimate),4179.201,185.466
+Bexar,48-49,Transportation and warehousing,Hispanic,4906.5,1 adult,1x poverty threshold,1602.732,306.133
+Bexar,48-49,Transportation and warehousing,Hispanic,4906.5,1 adult,2x poverty threshold,3205.465,153.067
+Bexar,48-49,Transportation and warehousing,Hispanic,4906.5,1 adult,living wage (own estimate),3171.818,154.69
+Bexar,48-49,Transportation and warehousing,Hispanic,4906.5,"1 adult, 2 children",1x poverty threshold,2871.247,170.884
+Bexar,48-49,Transportation and warehousing,Hispanic,4906.5,"1 adult, 2 children",2x poverty threshold,5742.494,85.442
+Bexar,48-49,Transportation and warehousing,Hispanic,4906.5,"1 adult, 2 children",living wage (own estimate),6781.568,72.351
+Bexar,48-49,Transportation and warehousing,Hispanic,4906.5,"2 adults (1 working), 2 children",1x poverty threshold,3458.167,141.882
+Bexar,48-49,Transportation and warehousing,Hispanic,4906.5,"2 adults (1 working), 2 children",2x poverty threshold,6916.333,70.941
+Bexar,48-49,Transportation and warehousing,Hispanic,4906.5,"2 adults (1 working), 2 children",living wage (own estimate),5104.255,96.126
+Bexar,48-49,Transportation and warehousing,Hispanic,4906.5,"2 adults (both working), 2 children",1x poverty threshold,1729.083,283.763
+Bexar,48-49,Transportation and warehousing,Hispanic,4906.5,"2 adults (both working), 2 children",2x poverty threshold,3458.167,141.882
+Bexar,48-49,Transportation and warehousing,Hispanic,4906.5,"2 adults (both working), 2 children",living wage (own estimate),3751.863,130.775
+Bexar,48-49,Transportation and warehousing,Not Hispanic,6513.75,1 adult,1x poverty threshold,1602.732,406.415
+Bexar,48-49,Transportation and warehousing,Not Hispanic,6513.75,1 adult,2x poverty threshold,3205.465,203.208
+Bexar,48-49,Transportation and warehousing,Not Hispanic,6513.75,1 adult,living wage (own estimate),3171.818,205.363
+Bexar,48-49,Transportation and warehousing,Not Hispanic,6513.75,"1 adult, 2 children",1x poverty threshold,2871.247,226.861
+Bexar,48-49,Transportation and warehousing,Not Hispanic,6513.75,"1 adult, 2 children",2x poverty threshold,5742.494,113.431
+Bexar,48-49,Transportation and warehousing,Not Hispanic,6513.75,"1 adult, 2 children",living wage (own estimate),6781.568,96.051
+Bexar,48-49,Transportation and warehousing,Not Hispanic,6513.75,"2 adults (1 working), 2 children",1x poverty threshold,3458.167,188.358
+Bexar,48-49,Transportation and warehousing,Not Hispanic,6513.75,"2 adults (1 working), 2 children",2x poverty threshold,6916.333,94.179
+Bexar,48-49,Transportation and warehousing,Not Hispanic,6513.75,"2 adults (1 working), 2 children",living wage (own estimate),5104.255,127.614
+Bexar,48-49,Transportation and warehousing,Not Hispanic,6513.75,"2 adults (both working), 2 children",1x poverty threshold,1729.083,376.717
+Bexar,48-49,Transportation and warehousing,Not Hispanic,6513.75,"2 adults (both working), 2 children",2x poverty threshold,3458.167,188.358
+Bexar,48-49,Transportation and warehousing,Not Hispanic,6513.75,"2 adults (both working), 2 children",living wage (own estimate),3751.863,173.614
+Travis,48-49,Transportation and warehousing,Hispanic,5484.75,1 adult,1x poverty threshold,1813.917,302.37
+Travis,48-49,Transportation and warehousing,Hispanic,5484.75,1 adult,2x poverty threshold,3627.834,151.185
+Travis,48-49,Transportation and warehousing,Hispanic,5484.75,1 adult,living wage (own estimate),3670.205,149.44
+Travis,48-49,Transportation and warehousing,Hispanic,5484.75,"1 adult, 2 children",1x poverty threshold,3249.578,168.783
+Travis,48-49,Transportation and warehousing,Hispanic,5484.75,"1 adult, 2 children",2x poverty threshold,6499.156,84.392
+Travis,48-49,Transportation and warehousing,Hispanic,5484.75,"1 adult, 2 children",living wage (own estimate),7833.64,70.015
+Travis,48-49,Transportation and warehousing,Hispanic,5484.75,"2 adults (1 working), 2 children",1x poverty threshold,3913.833,140.138
+Travis,48-49,Transportation and warehousing,Hispanic,5484.75,"2 adults (1 working), 2 children",2x poverty threshold,7827.667,70.069
+Travis,48-49,Transportation and warehousing,Hispanic,5484.75,"2 adults (1 working), 2 children",living wage (own estimate),5824.421,94.168
+Travis,48-49,Transportation and warehousing,Hispanic,5484.75,"2 adults (both working), 2 children",1x poverty threshold,1956.917,280.275
+Travis,48-49,Transportation and warehousing,Hispanic,5484.75,"2 adults (both working), 2 children",2x poverty threshold,3913.833,140.138
+Travis,48-49,Transportation and warehousing,Hispanic,5484.75,"2 adults (both working), 2 children",living wage (own estimate),4277.899,128.211
+Travis,48-49,Transportation and warehousing,Not Hispanic,8165.0,1 adult,1x poverty threshold,1813.917,450.131
+Travis,48-49,Transportation and warehousing,Not Hispanic,8165.0,1 adult,2x poverty threshold,3627.834,225.065
+Travis,48-49,Transportation and warehousing,Not Hispanic,8165.0,1 adult,living wage (own estimate),3670.205,222.467
+Travis,48-49,Transportation and warehousing,Not Hispanic,8165.0,"1 adult, 2 children",1x poverty threshold,3249.578,251.263
+Travis,48-49,Transportation and warehousing,Not Hispanic,8165.0,"1 adult, 2 children",2x poverty threshold,6499.156,125.632
+Travis,48-49,Transportation and warehousing,Not Hispanic,8165.0,"1 adult, 2 children",living wage (own estimate),7833.64,104.23
+Travis,48-49,Transportation and warehousing,Not Hispanic,8165.0,"2 adults (1 working), 2 children",1x poverty threshold,3913.833,208.619
+Travis,48-49,Transportation and warehousing,Not Hispanic,8165.0,"2 adults (1 working), 2 children",2x poverty threshold,7827.667,104.31
+Travis,48-49,Transportation and warehousing,Not Hispanic,8165.0,"2 adults (1 working), 2 children",living wage (own estimate),5824.421,140.186
+Travis,48-49,Transportation and warehousing,Not Hispanic,8165.0,"2 adults (both working), 2 children",1x poverty threshold,1956.917,417.238
+Travis,48-49,Transportation and warehousing,Not Hispanic,8165.0,"2 adults (both working), 2 children",2x poverty threshold,3913.833,208.619
+Travis,48-49,Transportation and warehousing,Not Hispanic,8165.0,"2 adults (both working), 2 children",living wage (own estimate),4277.899,190.865
+Collin,48-49,Transportation and warehousing,Hispanic,5051.0,1 adult,1x poverty threshold,1733.275,291.414
+Collin,48-49,Transportation and warehousing,Hispanic,5051.0,1 adult,2x poverty threshold,3466.549,145.707
+Collin,48-49,Transportation and warehousing,Hispanic,5051.0,1 adult,living wage (own estimate),4238.707,119.164
+Collin,48-49,Transportation and warehousing,Hispanic,5051.0,"1 adult, 2 children",1x poverty threshold,3105.109,162.667
+Collin,48-49,Transportation and warehousing,Hispanic,5051.0,"1 adult, 2 children",2x poverty threshold,6210.218,81.334
+Collin,48-49,Transportation and warehousing,Hispanic,5051.0,"1 adult, 2 children",living wage (own estimate),8412.119,60.044
+Collin,48-49,Transportation and warehousing,Hispanic,5051.0,"2 adults (1 working), 2 children",1x poverty threshold,3739.833,135.059
+Collin,48-49,Transportation and warehousing,Hispanic,5051.0,"2 adults (1 working), 2 children",2x poverty threshold,7479.667,67.53
+Collin,48-49,Transportation and warehousing,Hispanic,5051.0,"2 adults (1 working), 2 children",living wage (own estimate),6619.411,76.306
+Collin,48-49,Transportation and warehousing,Hispanic,5051.0,"2 adults (both working), 2 children",1x poverty threshold,1869.917,270.119
+Collin,48-49,Transportation and warehousing,Hispanic,5051.0,"2 adults (both working), 2 children",2x poverty threshold,3739.833,135.059
+Collin,48-49,Transportation and warehousing,Hispanic,5051.0,"2 adults (both working), 2 children",living wage (own estimate),4577.602,110.342
+Collin,48-49,Transportation and warehousing,Not Hispanic,7254.0,1 adult,1x poverty threshold,1733.275,418.514
+Collin,48-49,Transportation and warehousing,Not Hispanic,7254.0,1 adult,2x poverty threshold,3466.549,209.257
+Collin,48-49,Transportation and warehousing,Not Hispanic,7254.0,1 adult,living wage (own estimate),4238.707,171.137
+Collin,48-49,Transportation and warehousing,Not Hispanic,7254.0,"1 adult, 2 children",1x poverty threshold,3105.109,233.615
+Collin,48-49,Transportation and warehousing,Not Hispanic,7254.0,"1 adult, 2 children",2x poverty threshold,6210.218,116.807
+Collin,48-49,Transportation and warehousing,Not Hispanic,7254.0,"1 adult, 2 children",living wage (own estimate),8412.119,86.233
+Collin,48-49,Transportation and warehousing,Not Hispanic,7254.0,"2 adults (1 working), 2 children",1x poverty threshold,3739.833,193.966
+Collin,48-49,Transportation and warehousing,Not Hispanic,7254.0,"2 adults (1 working), 2 children",2x poverty threshold,7479.667,96.983
+Collin,48-49,Transportation and warehousing,Not Hispanic,7254.0,"2 adults (1 working), 2 children",living wage (own estimate),6619.411,109.587
+Collin,48-49,Transportation and warehousing,Not Hispanic,7254.0,"2 adults (both working), 2 children",1x poverty threshold,1869.917,387.932
+Collin,48-49,Transportation and warehousing,Not Hispanic,7254.0,"2 adults (both working), 2 children",2x poverty threshold,3739.833,193.966
+Collin,48-49,Transportation and warehousing,Not Hispanic,7254.0,"2 adults (both working), 2 children",living wage (own estimate),4577.602,158.467
+Denton,48-49,Transportation and warehousing,Hispanic,4592.5,1 adult,1x poverty threshold,1733.275,264.961
+Denton,48-49,Transportation and warehousing,Hispanic,4592.5,1 adult,2x poverty threshold,3466.549,132.48
+Denton,48-49,Transportation and warehousing,Hispanic,4592.5,1 adult,living wage (own estimate),4012.042,114.468
+Denton,48-49,Transportation and warehousing,Hispanic,4592.5,"1 adult, 2 children",1x poverty threshold,3105.109,147.901
+Denton,48-49,Transportation and warehousing,Hispanic,4592.5,"1 adult, 2 children",2x poverty threshold,6210.218,73.951
+Denton,48-49,Transportation and warehousing,Hispanic,4592.5,"1 adult, 2 children",living wage (own estimate),8096.123,56.725
+Denton,48-49,Transportation and warehousing,Hispanic,4592.5,"2 adults (1 working), 2 children",1x poverty threshold,3739.833,122.8
+Denton,48-49,Transportation and warehousing,Hispanic,4592.5,"2 adults (1 working), 2 children",2x poverty threshold,7479.667,61.4
+Denton,48-49,Transportation and warehousing,Hispanic,4592.5,"2 adults (1 working), 2 children",living wage (own estimate),6342.743,72.406
+Denton,48-49,Transportation and warehousing,Hispanic,4592.5,"2 adults (both working), 2 children",1x poverty threshold,1869.917,245.599
+Denton,48-49,Transportation and warehousing,Hispanic,4592.5,"2 adults (both working), 2 children",2x poverty threshold,3739.833,122.8
+Denton,48-49,Transportation and warehousing,Hispanic,4592.5,"2 adults (both working), 2 children",living wage (own estimate),4439.268,103.452
+Denton,48-49,Transportation and warehousing,Not Hispanic,5592.0,1 adult,1x poverty threshold,1733.275,322.626
+Denton,48-49,Transportation and warehousing,Not Hispanic,5592.0,1 adult,2x poverty threshold,3466.549,161.313
+Denton,48-49,Transportation and warehousing,Not Hispanic,5592.0,1 adult,living wage (own estimate),4012.042,139.38
+Denton,48-49,Transportation and warehousing,Not Hispanic,5592.0,"1 adult, 2 children",1x poverty threshold,3105.109,180.09
+Denton,48-49,Transportation and warehousing,Not Hispanic,5592.0,"1 adult, 2 children",2x poverty threshold,6210.218,90.045
+Denton,48-49,Transportation and warehousing,Not Hispanic,5592.0,"1 adult, 2 children",living wage (own estimate),8096.123,69.07
+Denton,48-49,Transportation and warehousing,Not Hispanic,5592.0,"2 adults (1 working), 2 children",1x poverty threshold,3739.833,149.525
+Denton,48-49,Transportation and warehousing,Not Hispanic,5592.0,"2 adults (1 working), 2 children",2x poverty threshold,7479.667,74.763
+Denton,48-49,Transportation and warehousing,Not Hispanic,5592.0,"2 adults (1 working), 2 children",living wage (own estimate),6342.743,88.164
+Denton,48-49,Transportation and warehousing,Not Hispanic,5592.0,"2 adults (both working), 2 children",1x poverty threshold,1869.917,299.051
+Denton,48-49,Transportation and warehousing,Not Hispanic,5592.0,"2 adults (both working), 2 children",2x poverty threshold,3739.833,149.525
+Denton,48-49,Transportation and warehousing,Not Hispanic,5592.0,"2 adults (both working), 2 children",living wage (own estimate),4439.268,125.967
+Fort Bend,48-49,Transportation and warehousing,Hispanic,4512.0,1 adult,1x poverty threshold,1625.558,277.566
+Fort Bend,48-49,Transportation and warehousing,Hispanic,4512.0,1 adult,2x poverty threshold,3251.116,138.783
+Fort Bend,48-49,Transportation and warehousing,Hispanic,4512.0,1 adult,living wage (own estimate),3867.118,116.676
+Fort Bend,48-49,Transportation and warehousing,Hispanic,4512.0,"1 adult, 2 children",1x poverty threshold,2912.138,154.938
+Fort Bend,48-49,Transportation and warehousing,Hispanic,4512.0,"1 adult, 2 children",2x poverty threshold,5824.276,77.469
+Fort Bend,48-49,Transportation and warehousing,Hispanic,4512.0,"1 adult, 2 children",living wage (own estimate),7572.02,59.588
+Fort Bend,48-49,Transportation and warehousing,Hispanic,4512.0,"2 adults (1 working), 2 children",1x poverty threshold,3507.417,128.642
+Fort Bend,48-49,Transportation and warehousing,Hispanic,4512.0,"2 adults (1 working), 2 children",2x poverty threshold,7014.833,64.321
+Fort Bend,48-49,Transportation and warehousing,Hispanic,4512.0,"2 adults (1 working), 2 children",living wage (own estimate),6165.224,73.185
+Fort Bend,48-49,Transportation and warehousing,Hispanic,4512.0,"2 adults (both working), 2 children",1x poverty threshold,1753.708,257.283
+Fort Bend,48-49,Transportation and warehousing,Hispanic,4512.0,"2 adults (both working), 2 children",2x poverty threshold,3507.417,128.642
+Fort Bend,48-49,Transportation and warehousing,Hispanic,4512.0,"2 adults (both working), 2 children",living wage (own estimate),4176.874,108.023
+Fort Bend,48-49,Transportation and warehousing,Not Hispanic,5610.25,1 adult,1x poverty threshold,1625.558,345.128
+Fort Bend,48-49,Transportation and warehousing,Not Hispanic,5610.25,1 adult,2x poverty threshold,3251.116,172.564
+Fort Bend,48-49,Transportation and warehousing,Not Hispanic,5610.25,1 adult,living wage (own estimate),3867.118,145.076
+Fort Bend,48-49,Transportation and warehousing,Not Hispanic,5610.25,"1 adult, 2 children",1x poverty threshold,2912.138,192.651
+Fort Bend,48-49,Transportation and warehousing,Not Hispanic,5610.25,"1 adult, 2 children",2x poverty threshold,5824.276,96.325
+Fort Bend,48-49,Transportation and warehousing,Not Hispanic,5610.25,"1 adult, 2 children",living wage (own estimate),7572.02,74.092
+Fort Bend,48-49,Transportation and warehousing,Not Hispanic,5610.25,"2 adults (1 working), 2 children",1x poverty threshold,3507.417,159.954
+Fort Bend,48-49,Transportation and warehousing,Not Hispanic,5610.25,"2 adults (1 working), 2 children",2x poverty threshold,7014.833,79.977
+Fort Bend,48-49,Transportation and warehousing,Not Hispanic,5610.25,"2 adults (1 working), 2 children",living wage (own estimate),6165.224,90.998
+Fort Bend,48-49,Transportation and warehousing,Not Hispanic,5610.25,"2 adults (both working), 2 children",1x poverty threshold,1753.708,319.908
+Fort Bend,48-49,Transportation and warehousing,Not Hispanic,5610.25,"2 adults (both working), 2 children",2x poverty threshold,3507.417,159.954
+Fort Bend,48-49,Transportation and warehousing,Not Hispanic,5610.25,"2 adults (both working), 2 children",living wage (own estimate),4176.874,134.317
+Hidalgo,48-49,Transportation and warehousing,Hispanic,4209.5,1 adult,1x poverty threshold,1383.669,304.227
+Hidalgo,48-49,Transportation and warehousing,Hispanic,4209.5,1 adult,2x poverty threshold,2767.338,152.114
+Hidalgo,48-49,Transportation and warehousing,Hispanic,4209.5,1 adult,living wage (own estimate),2879.347,146.196
+Hidalgo,48-49,Transportation and warehousing,Hispanic,4209.5,"1 adult, 2 children",1x poverty threshold,2478.801,169.82
+Hidalgo,48-49,Transportation and warehousing,Hispanic,4209.5,"1 adult, 2 children",2x poverty threshold,4957.602,84.91
+Hidalgo,48-49,Transportation and warehousing,Hispanic,4209.5,"1 adult, 2 children",living wage (own estimate),6057.237,69.495
+Hidalgo,48-49,Transportation and warehousing,Hispanic,4209.5,"2 adults (1 working), 2 children",1x poverty threshold,2985.5,140.998
+Hidalgo,48-49,Transportation and warehousing,Hispanic,4209.5,"2 adults (1 working), 2 children",2x poverty threshold,5971.0,70.499
+Hidalgo,48-49,Transportation and warehousing,Hispanic,4209.5,"2 adults (1 working), 2 children",living wage (own estimate),4507.094,93.397
+Hidalgo,48-49,Transportation and warehousing,Hispanic,4209.5,"2 adults (both working), 2 children",1x poverty threshold,1492.75,281.996
+Hidalgo,48-49,Transportation and warehousing,Hispanic,4209.5,"2 adults (both working), 2 children",2x poverty threshold,2985.5,140.998
+Hidalgo,48-49,Transportation and warehousing,Hispanic,4209.5,"2 adults (both working), 2 children",living wage (own estimate),3389.697,124.185
+Hidalgo,48-49,Transportation and warehousing,Not Hispanic,4311.5,1 adult,1x poverty threshold,1383.669,311.599
+Hidalgo,48-49,Transportation and warehousing,Not Hispanic,4311.5,1 adult,2x poverty threshold,2767.338,155.8
+Hidalgo,48-49,Transportation and warehousing,Not Hispanic,4311.5,1 adult,living wage (own estimate),2879.347,149.739
+Hidalgo,48-49,Transportation and warehousing,Not Hispanic,4311.5,"1 adult, 2 children",1x poverty threshold,2478.801,173.935
+Hidalgo,48-49,Transportation and warehousing,Not Hispanic,4311.5,"1 adult, 2 children",2x poverty threshold,4957.602,86.967
+Hidalgo,48-49,Transportation and warehousing,Not Hispanic,4311.5,"1 adult, 2 children",living wage (own estimate),6057.237,71.179
+Hidalgo,48-49,Transportation and warehousing,Not Hispanic,4311.5,"2 adults (1 working), 2 children",1x poverty threshold,2985.5,144.415
+Hidalgo,48-49,Transportation and warehousing,Not Hispanic,4311.5,"2 adults (1 working), 2 children",2x poverty threshold,5971.0,72.207
+Hidalgo,48-49,Transportation and warehousing,Not Hispanic,4311.5,"2 adults (1 working), 2 children",living wage (own estimate),4507.094,95.66
+Hidalgo,48-49,Transportation and warehousing,Not Hispanic,4311.5,"2 adults (both working), 2 children",1x poverty threshold,1492.75,288.829
+Hidalgo,48-49,Transportation and warehousing,Not Hispanic,4311.5,"2 adults (both working), 2 children",2x poverty threshold,2985.5,144.415
+Hidalgo,48-49,Transportation and warehousing,Not Hispanic,4311.5,"2 adults (both working), 2 children",living wage (own estimate),3389.697,127.194
+Montgomery,48-49,Transportation and warehousing,Hispanic,7245.5,1 adult,1x poverty threshold,1625.558,445.724
+Montgomery,48-49,Transportation and warehousing,Hispanic,7245.5,1 adult,2x poverty threshold,3251.116,222.862
+Montgomery,48-49,Transportation and warehousing,Hispanic,7245.5,1 adult,living wage (own estimate),3629.584,199.623
+Montgomery,48-49,Transportation and warehousing,Hispanic,7245.5,"1 adult, 2 children",1x poverty threshold,2912.138,248.803
+Montgomery,48-49,Transportation and warehousing,Hispanic,7245.5,"1 adult, 2 children",2x poverty threshold,5824.276,124.402
+Montgomery,48-49,Transportation and warehousing,Hispanic,7245.5,"1 adult, 2 children",living wage (own estimate),7280.112,99.525
+Montgomery,48-49,Transportation and warehousing,Hispanic,7245.5,"2 adults (1 working), 2 children",1x poverty threshold,3507.417,206.577
+Montgomery,48-49,Transportation and warehousing,Hispanic,7245.5,"2 adults (1 working), 2 children",2x poverty threshold,7014.833,103.288
+Montgomery,48-49,Transportation and warehousing,Hispanic,7245.5,"2 adults (1 working), 2 children",living wage (own estimate),5818.161,124.532
+Montgomery,48-49,Transportation and warehousing,Hispanic,7245.5,"2 adults (both working), 2 children",1x poverty threshold,1753.708,413.153
+Montgomery,48-49,Transportation and warehousing,Hispanic,7245.5,"2 adults (both working), 2 children",2x poverty threshold,3507.417,206.577
+Montgomery,48-49,Transportation and warehousing,Hispanic,7245.5,"2 adults (both working), 2 children",living wage (own estimate),4030.92,179.748
+Montgomery,48-49,Transportation and warehousing,Not Hispanic,10242.5,1 adult,1x poverty threshold,1625.558,630.091
+Montgomery,48-49,Transportation and warehousing,Not Hispanic,10242.5,1 adult,2x poverty threshold,3251.116,315.046
+Montgomery,48-49,Transportation and warehousing,Not Hispanic,10242.5,1 adult,living wage (own estimate),3629.584,282.195
+Montgomery,48-49,Transportation and warehousing,Not Hispanic,10242.5,"1 adult, 2 children",1x poverty threshold,2912.138,351.718
+Montgomery,48-49,Transportation and warehousing,Not Hispanic,10242.5,"1 adult, 2 children",2x poverty threshold,5824.276,175.859
+Montgomery,48-49,Transportation and warehousing,Not Hispanic,10242.5,"1 adult, 2 children",living wage (own estimate),7280.112,140.692
+Montgomery,48-49,Transportation and warehousing,Not Hispanic,10242.5,"2 adults (1 working), 2 children",1x poverty threshold,3507.417,292.024
+Montgomery,48-49,Transportation and warehousing,Not Hispanic,10242.5,"2 adults (1 working), 2 children",2x poverty threshold,7014.833,146.012
+Montgomery,48-49,Transportation and warehousing,Not Hispanic,10242.5,"2 adults (1 working), 2 children",living wage (own estimate),5818.161,176.044
+Montgomery,48-49,Transportation and warehousing,Not Hispanic,10242.5,"2 adults (both working), 2 children",1x poverty threshold,1753.708,584.048
+Montgomery,48-49,Transportation and warehousing,Not Hispanic,10242.5,"2 adults (both working), 2 children",2x poverty threshold,3507.417,292.024
+Montgomery,48-49,Transportation and warehousing,Not Hispanic,10242.5,"2 adults (both working), 2 children",living wage (own estimate),4030.92,254.098
+Williamson,48-49,Transportation and warehousing,Hispanic,5247.0,1 adult,1x poverty threshold,1813.917,289.263
+Williamson,48-49,Transportation and warehousing,Hispanic,5247.0,1 adult,2x poverty threshold,3627.834,144.632
+Williamson,48-49,Transportation and warehousing,Hispanic,5247.0,1 adult,living wage (own estimate),3643.561,144.007
+Williamson,48-49,Transportation and warehousing,Hispanic,5247.0,"1 adult, 2 children",1x poverty threshold,3249.578,161.467
+Williamson,48-49,Transportation and warehousing,Hispanic,5247.0,"1 adult, 2 children",2x poverty threshold,6499.156,80.734
+Williamson,48-49,Transportation and warehousing,Hispanic,5247.0,"1 adult, 2 children",living wage (own estimate),7421.403,70.701
+Williamson,48-49,Transportation and warehousing,Hispanic,5247.0,"2 adults (1 working), 2 children",1x poverty threshold,3913.833,134.063
+Williamson,48-49,Transportation and warehousing,Hispanic,5247.0,"2 adults (1 working), 2 children",2x poverty threshold,7827.667,67.031
+Williamson,48-49,Transportation and warehousing,Hispanic,5247.0,"2 adults (1 working), 2 children",living wage (own estimate),5779.052,90.793
+Williamson,48-49,Transportation and warehousing,Hispanic,5247.0,"2 adults (both working), 2 children",1x poverty threshold,1956.917,268.126
+Williamson,48-49,Transportation and warehousing,Hispanic,5247.0,"2 adults (both working), 2 children",2x poverty threshold,3913.833,134.063
+Williamson,48-49,Transportation and warehousing,Hispanic,5247.0,"2 adults (both working), 2 children",living wage (own estimate),4071.78,128.863
+Williamson,48-49,Transportation and warehousing,Not Hispanic,6972.75,1 adult,1x poverty threshold,1813.917,384.403
+Williamson,48-49,Transportation and warehousing,Not Hispanic,6972.75,1 adult,2x poverty threshold,3627.834,192.201
+Williamson,48-49,Transportation and warehousing,Not Hispanic,6972.75,1 adult,living wage (own estimate),3643.561,191.372
+Williamson,48-49,Transportation and warehousing,Not Hispanic,6972.75,"1 adult, 2 children",1x poverty threshold,3249.578,214.574
+Williamson,48-49,Transportation and warehousing,Not Hispanic,6972.75,"1 adult, 2 children",2x poverty threshold,6499.156,107.287
+Williamson,48-49,Transportation and warehousing,Not Hispanic,6972.75,"1 adult, 2 children",living wage (own estimate),7421.403,93.955
+Williamson,48-49,Transportation and warehousing,Not Hispanic,6972.75,"2 adults (1 working), 2 children",1x poverty threshold,3913.833,178.157
+Williamson,48-49,Transportation and warehousing,Not Hispanic,6972.75,"2 adults (1 working), 2 children",2x poverty threshold,7827.667,89.078
+Williamson,48-49,Transportation and warehousing,Not Hispanic,6972.75,"2 adults (1 working), 2 children",living wage (own estimate),5779.052,120.656
+Williamson,48-49,Transportation and warehousing,Not Hispanic,6972.75,"2 adults (both working), 2 children",1x poverty threshold,1956.917,356.313
+Williamson,48-49,Transportation and warehousing,Not Hispanic,6972.75,"2 adults (both working), 2 children",2x poverty threshold,3913.833,178.157
+Williamson,48-49,Transportation and warehousing,Not Hispanic,6972.75,"2 adults (both working), 2 children",living wage (own estimate),4071.78,171.246
+Webb,48-49,Transportation and warehousing,Hispanic,4560.75,1 adult,1x poverty threshold,1407.228,324.095
+Webb,48-49,Transportation and warehousing,Hispanic,4560.75,1 adult,2x poverty threshold,2814.457,162.047
+Webb,48-49,Transportation and warehousing,Hispanic,4560.75,1 adult,living wage (own estimate),3021.227,150.957
+Webb,48-49,Transportation and warehousing,Hispanic,4560.75,"1 adult, 2 children",1x poverty threshold,2521.007,180.91
+Webb,48-49,Transportation and warehousing,Hispanic,4560.75,"1 adult, 2 children",2x poverty threshold,5042.014,90.455
+Webb,48-49,Transportation and warehousing,Hispanic,4560.75,"1 adult, 2 children",living wage (own estimate),5996.669,76.055
+Webb,48-49,Transportation and warehousing,Hispanic,4560.75,"2 adults (1 working), 2 children",1x poverty threshold,3036.333,150.206
+Webb,48-49,Transportation and warehousing,Hispanic,4560.75,"2 adults (1 working), 2 children",2x poverty threshold,6072.667,75.103
+Webb,48-49,Transportation and warehousing,Hispanic,4560.75,"2 adults (1 working), 2 children",living wage (own estimate),4671.884,97.621
+Webb,48-49,Transportation and warehousing,Hispanic,4560.75,"2 adults (both working), 2 children",1x poverty threshold,1518.167,300.412
+Webb,48-49,Transportation and warehousing,Hispanic,4560.75,"2 adults (both working), 2 children",2x poverty threshold,3036.333,150.206
+Webb,48-49,Transportation and warehousing,Hispanic,4560.75,"2 adults (both working), 2 children",living wage (own estimate),3359.413,135.76
+Webb,48-49,Transportation and warehousing,Not Hispanic,5033.75,1 adult,1x poverty threshold,1407.228,357.707
+Webb,48-49,Transportation and warehousing,Not Hispanic,5033.75,1 adult,2x poverty threshold,2814.457,178.853
+Webb,48-49,Transportation and warehousing,Not Hispanic,5033.75,1 adult,living wage (own estimate),3021.227,166.613
+Webb,48-49,Transportation and warehousing,Not Hispanic,5033.75,"1 adult, 2 children",1x poverty threshold,2521.007,199.672
+Webb,48-49,Transportation and warehousing,Not Hispanic,5033.75,"1 adult, 2 children",2x poverty threshold,5042.014,99.836
+Webb,48-49,Transportation and warehousing,Not Hispanic,5033.75,"1 adult, 2 children",living wage (own estimate),5996.669,83.942
+Webb,48-49,Transportation and warehousing,Not Hispanic,5033.75,"2 adults (1 working), 2 children",1x poverty threshold,3036.333,165.784
+Webb,48-49,Transportation and warehousing,Not Hispanic,5033.75,"2 adults (1 working), 2 children",2x poverty threshold,6072.667,82.892
+Webb,48-49,Transportation and warehousing,Not Hispanic,5033.75,"2 adults (1 working), 2 children",living wage (own estimate),4671.884,107.746
+Webb,48-49,Transportation and warehousing,Not Hispanic,5033.75,"2 adults (both working), 2 children",1x poverty threshold,1518.167,331.568
+Webb,48-49,Transportation and warehousing,Not Hispanic,5033.75,"2 adults (both working), 2 children",2x poverty threshold,3036.333,165.784
+Webb,48-49,Transportation and warehousing,Not Hispanic,5033.75,"2 adults (both working), 2 children",living wage (own estimate),3359.413,149.84
+Cameron,48-49,Transportation and warehousing,Hispanic,4721.75,1 adult,1x poverty threshold,1349.45,349.902
+Cameron,48-49,Transportation and warehousing,Hispanic,4721.75,1 adult,2x poverty threshold,2698.9,174.951
+Cameron,48-49,Transportation and warehousing,Hispanic,4721.75,1 adult,living wage (own estimate),2793.473,169.028
+Cameron,48-49,Transportation and warehousing,Hispanic,4721.75,"1 adult, 2 children",1x poverty threshold,2417.499,195.316
+Cameron,48-49,Transportation and warehousing,Hispanic,4721.75,"1 adult, 2 children",2x poverty threshold,4834.998,97.658
+Cameron,48-49,Transportation and warehousing,Hispanic,4721.75,"1 adult, 2 children",living wage (own estimate),6332.284,74.566
+Cameron,48-49,Transportation and warehousing,Hispanic,4721.75,"2 adults (1 working), 2 children",1x poverty threshold,2911.667,162.167
+Cameron,48-49,Transportation and warehousing,Hispanic,4721.75,"2 adults (1 working), 2 children",2x poverty threshold,5823.333,81.083
+Cameron,48-49,Transportation and warehousing,Hispanic,4721.75,"2 adults (1 working), 2 children",living wage (own estimate),4485.883,105.258
+Cameron,48-49,Transportation and warehousing,Hispanic,4721.75,"2 adults (both working), 2 children",1x poverty threshold,1455.833,324.333
+Cameron,48-49,Transportation and warehousing,Hispanic,4721.75,"2 adults (both working), 2 children",2x poverty threshold,2911.667,162.167
+Cameron,48-49,Transportation and warehousing,Hispanic,4721.75,"2 adults (both working), 2 children",living wage (own estimate),3527.221,133.866
+Cameron,48-49,Transportation and warehousing,Not Hispanic,6312.5,1 adult,1x poverty threshold,1349.45,467.783
+Cameron,48-49,Transportation and warehousing,Not Hispanic,6312.5,1 adult,2x poverty threshold,2698.9,233.892
+Cameron,48-49,Transportation and warehousing,Not Hispanic,6312.5,1 adult,living wage (own estimate),2793.473,225.973
+Cameron,48-49,Transportation and warehousing,Not Hispanic,6312.5,"1 adult, 2 children",1x poverty threshold,2417.499,261.117
+Cameron,48-49,Transportation and warehousing,Not Hispanic,6312.5,"1 adult, 2 children",2x poverty threshold,4834.998,130.558
+Cameron,48-49,Transportation and warehousing,Not Hispanic,6312.5,"1 adult, 2 children",living wage (own estimate),6332.284,99.688
+Cameron,48-49,Transportation and warehousing,Not Hispanic,6312.5,"2 adults (1 working), 2 children",1x poverty threshold,2911.667,216.8
+Cameron,48-49,Transportation and warehousing,Not Hispanic,6312.5,"2 adults (1 working), 2 children",2x poverty threshold,5823.333,108.4
+Cameron,48-49,Transportation and warehousing,Not Hispanic,6312.5,"2 adults (1 working), 2 children",living wage (own estimate),4485.883,140.719
+Cameron,48-49,Transportation and warehousing,Not Hispanic,6312.5,"2 adults (both working), 2 children",1x poverty threshold,1455.833,433.6
+Cameron,48-49,Transportation and warehousing,Not Hispanic,6312.5,"2 adults (both working), 2 children",2x poverty threshold,2911.667,216.8
+Cameron,48-49,Transportation and warehousing,Not Hispanic,6312.5,"2 adults (both working), 2 children",living wage (own estimate),3527.221,178.965
 El Paso,54,"Professional, scientific and technical services",Hispanic,5326.5,1 adult,1x poverty threshold,1420.785,374.898
 El Paso,54,"Professional, scientific and technical services",Hispanic,5326.5,1 adult,2x poverty threshold,2841.569,187.449
 El Paso,54,"Professional, scientific and technical services",Hispanic,5326.5,1 adult,living wage (own estimate),2853.212,186.684
@@ -1007,6 +1679,342 @@ Cameron,54,"Professional, scientific and technical services",Not Hispanic,12433.
 Cameron,54,"Professional, scientific and technical services",Not Hispanic,12433.25,"2 adults (both working), 2 children",1x poverty threshold,1455.833,854.03
 Cameron,54,"Professional, scientific and technical services",Not Hispanic,12433.25,"2 adults (both working), 2 children",2x poverty threshold,2911.667,427.015
 Cameron,54,"Professional, scientific and technical services",Not Hispanic,12433.25,"2 adults (both working), 2 children",living wage (own estimate),3527.221,352.494
+El Paso,56,"Administrative, support and waste services",Hispanic,3934.75,1 adult,1x poverty threshold,1420.785,276.942
+El Paso,56,"Administrative, support and waste services",Hispanic,3934.75,1 adult,2x poverty threshold,2841.569,138.471
+El Paso,56,"Administrative, support and waste services",Hispanic,3934.75,1 adult,living wage (own estimate),2853.212,137.906
+El Paso,56,"Administrative, support and waste services",Hispanic,3934.75,"1 adult, 2 children",1x poverty threshold,2545.293,154.589
+El Paso,56,"Administrative, support and waste services",Hispanic,3934.75,"1 adult, 2 children",2x poverty threshold,5090.585,77.295
+El Paso,56,"Administrative, support and waste services",Hispanic,3934.75,"1 adult, 2 children",living wage (own estimate),6022.804,65.331
+El Paso,56,"Administrative, support and waste services",Hispanic,3934.75,"2 adults (1 working), 2 children",1x poverty threshold,3065.583,128.352
+El Paso,56,"Administrative, support and waste services",Hispanic,3934.75,"2 adults (1 working), 2 children",2x poverty threshold,6131.167,64.176
+El Paso,56,"Administrative, support and waste services",Hispanic,3934.75,"2 adults (1 working), 2 children",living wage (own estimate),4720.832,83.349
+El Paso,56,"Administrative, support and waste services",Hispanic,3934.75,"2 adults (both working), 2 children",1x poverty threshold,1532.792,256.705
+El Paso,56,"Administrative, support and waste services",Hispanic,3934.75,"2 adults (both working), 2 children",2x poverty threshold,3065.583,128.352
+El Paso,56,"Administrative, support and waste services",Hispanic,3934.75,"2 adults (both working), 2 children",living wage (own estimate),3372.481,116.672
+El Paso,56,"Administrative, support and waste services",Not Hispanic,5054.5,1 adult,1x poverty threshold,1420.785,355.754
+El Paso,56,"Administrative, support and waste services",Not Hispanic,5054.5,1 adult,2x poverty threshold,2841.569,177.877
+El Paso,56,"Administrative, support and waste services",Not Hispanic,5054.5,1 adult,living wage (own estimate),2853.212,177.151
+El Paso,56,"Administrative, support and waste services",Not Hispanic,5054.5,"1 adult, 2 children",1x poverty threshold,2545.293,198.582
+El Paso,56,"Administrative, support and waste services",Not Hispanic,5054.5,"1 adult, 2 children",2x poverty threshold,5090.585,99.291
+El Paso,56,"Administrative, support and waste services",Not Hispanic,5054.5,"1 adult, 2 children",living wage (own estimate),6022.804,83.923
+El Paso,56,"Administrative, support and waste services",Not Hispanic,5054.5,"2 adults (1 working), 2 children",1x poverty threshold,3065.583,164.879
+El Paso,56,"Administrative, support and waste services",Not Hispanic,5054.5,"2 adults (1 working), 2 children",2x poverty threshold,6131.167,82.439
+El Paso,56,"Administrative, support and waste services",Not Hispanic,5054.5,"2 adults (1 working), 2 children",living wage (own estimate),4720.832,107.068
+El Paso,56,"Administrative, support and waste services",Not Hispanic,5054.5,"2 adults (both working), 2 children",1x poverty threshold,1532.792,329.758
+El Paso,56,"Administrative, support and waste services",Not Hispanic,5054.5,"2 adults (both working), 2 children",2x poverty threshold,3065.583,164.879
+El Paso,56,"Administrative, support and waste services",Not Hispanic,5054.5,"2 adults (both working), 2 children",living wage (own estimate),3372.481,149.875
+Harris,56,"Administrative, support and waste services",Hispanic,4792.5,1 adult,1x poverty threshold,1625.558,294.822
+Harris,56,"Administrative, support and waste services",Hispanic,4792.5,1 adult,2x poverty threshold,3251.116,147.411
+Harris,56,"Administrative, support and waste services",Hispanic,4792.5,1 adult,living wage (own estimate),3503.04,136.81
+Harris,56,"Administrative, support and waste services",Hispanic,4792.5,"1 adult, 2 children",1x poverty threshold,2912.138,164.57
+Harris,56,"Administrative, support and waste services",Hispanic,4792.5,"1 adult, 2 children",2x poverty threshold,5824.276,82.285
+Harris,56,"Administrative, support and waste services",Hispanic,4792.5,"1 adult, 2 children",living wage (own estimate),7124.602,67.267
+Harris,56,"Administrative, support and waste services",Hispanic,4792.5,"2 adults (1 working), 2 children",1x poverty threshold,3507.417,136.639
+Harris,56,"Administrative, support and waste services",Hispanic,4792.5,"2 adults (1 working), 2 children",2x poverty threshold,7014.833,68.32
+Harris,56,"Administrative, support and waste services",Hispanic,4792.5,"2 adults (1 working), 2 children",living wage (own estimate),5607.413,85.467
+Harris,56,"Administrative, support and waste services",Hispanic,4792.5,"2 adults (both working), 2 children",1x poverty threshold,1753.708,273.278
+Harris,56,"Administrative, support and waste services",Hispanic,4792.5,"2 adults (both working), 2 children",2x poverty threshold,3507.417,136.639
+Harris,56,"Administrative, support and waste services",Hispanic,4792.5,"2 adults (both working), 2 children",living wage (own estimate),3953.165,121.232
+Harris,56,"Administrative, support and waste services",Not Hispanic,6803.0,1 adult,1x poverty threshold,1625.558,418.502
+Harris,56,"Administrative, support and waste services",Not Hispanic,6803.0,1 adult,2x poverty threshold,3251.116,209.251
+Harris,56,"Administrative, support and waste services",Not Hispanic,6803.0,1 adult,living wage (own estimate),3503.04,194.203
+Harris,56,"Administrative, support and waste services",Not Hispanic,6803.0,"1 adult, 2 children",1x poverty threshold,2912.138,233.608
+Harris,56,"Administrative, support and waste services",Not Hispanic,6803.0,"1 adult, 2 children",2x poverty threshold,5824.276,116.804
+Harris,56,"Administrative, support and waste services",Not Hispanic,6803.0,"1 adult, 2 children",living wage (own estimate),7124.602,95.486
+Harris,56,"Administrative, support and waste services",Not Hispanic,6803.0,"2 adults (1 working), 2 children",1x poverty threshold,3507.417,193.96
+Harris,56,"Administrative, support and waste services",Not Hispanic,6803.0,"2 adults (1 working), 2 children",2x poverty threshold,7014.833,96.98
+Harris,56,"Administrative, support and waste services",Not Hispanic,6803.0,"2 adults (1 working), 2 children",living wage (own estimate),5607.413,121.322
+Harris,56,"Administrative, support and waste services",Not Hispanic,6803.0,"2 adults (both working), 2 children",1x poverty threshold,1753.708,387.921
+Harris,56,"Administrative, support and waste services",Not Hispanic,6803.0,"2 adults (both working), 2 children",2x poverty threshold,3507.417,193.96
+Harris,56,"Administrative, support and waste services",Not Hispanic,6803.0,"2 adults (both working), 2 children",living wage (own estimate),3953.165,172.09
+Dallas,56,"Administrative, support and waste services",Hispanic,4541.5,1 adult,1x poverty threshold,1733.275,262.018
+Dallas,56,"Administrative, support and waste services",Hispanic,4541.5,1 adult,2x poverty threshold,3466.549,131.009
+Dallas,56,"Administrative, support and waste services",Hispanic,4541.5,1 adult,living wage (own estimate),3824.488,118.748
+Dallas,56,"Administrative, support and waste services",Hispanic,4541.5,"1 adult, 2 children",1x poverty threshold,3105.109,146.259
+Dallas,56,"Administrative, support and waste services",Hispanic,4541.5,"1 adult, 2 children",2x poverty threshold,6210.218,73.129
+Dallas,56,"Administrative, support and waste services",Hispanic,4541.5,"1 adult, 2 children",living wage (own estimate),7649.754,59.368
+Dallas,56,"Administrative, support and waste services",Hispanic,4541.5,"2 adults (1 working), 2 children",1x poverty threshold,3739.833,121.436
+Dallas,56,"Administrative, support and waste services",Hispanic,4541.5,"2 adults (1 working), 2 children",2x poverty threshold,7479.667,60.718
+Dallas,56,"Administrative, support and waste services",Hispanic,4541.5,"2 adults (1 working), 2 children",living wage (own estimate),6113.813,74.283
+Dallas,56,"Administrative, support and waste services",Hispanic,4541.5,"2 adults (both working), 2 children",1x poverty threshold,1869.917,242.872
+Dallas,56,"Administrative, support and waste services",Hispanic,4541.5,"2 adults (both working), 2 children",2x poverty threshold,3739.833,121.436
+Dallas,56,"Administrative, support and waste services",Hispanic,4541.5,"2 adults (both working), 2 children",living wage (own estimate),4220.053,107.617
+Dallas,56,"Administrative, support and waste services",Not Hispanic,6827.25,1 adult,1x poverty threshold,1733.275,393.893
+Dallas,56,"Administrative, support and waste services",Not Hispanic,6827.25,1 adult,2x poverty threshold,3466.549,196.947
+Dallas,56,"Administrative, support and waste services",Not Hispanic,6827.25,1 adult,living wage (own estimate),3824.488,178.514
+Dallas,56,"Administrative, support and waste services",Not Hispanic,6827.25,"1 adult, 2 children",1x poverty threshold,3105.109,219.872
+Dallas,56,"Administrative, support and waste services",Not Hispanic,6827.25,"1 adult, 2 children",2x poverty threshold,6210.218,109.936
+Dallas,56,"Administrative, support and waste services",Not Hispanic,6827.25,"1 adult, 2 children",living wage (own estimate),7649.754,89.248
+Dallas,56,"Administrative, support and waste services",Not Hispanic,6827.25,"2 adults (1 working), 2 children",1x poverty threshold,3739.833,182.555
+Dallas,56,"Administrative, support and waste services",Not Hispanic,6827.25,"2 adults (1 working), 2 children",2x poverty threshold,7479.667,91.277
+Dallas,56,"Administrative, support and waste services",Not Hispanic,6827.25,"2 adults (1 working), 2 children",living wage (own estimate),6113.813,111.669
+Dallas,56,"Administrative, support and waste services",Not Hispanic,6827.25,"2 adults (both working), 2 children",1x poverty threshold,1869.917,365.11
+Dallas,56,"Administrative, support and waste services",Not Hispanic,6827.25,"2 adults (both working), 2 children",2x poverty threshold,3739.833,182.555
+Dallas,56,"Administrative, support and waste services",Not Hispanic,6827.25,"2 adults (both working), 2 children",living wage (own estimate),4220.053,161.781
+Tarrant,56,"Administrative, support and waste services",Hispanic,4243.0,1 adult,1x poverty threshold,1733.275,244.797
+Tarrant,56,"Administrative, support and waste services",Hispanic,4243.0,1 adult,2x poverty threshold,3466.549,122.398
+Tarrant,56,"Administrative, support and waste services",Hispanic,4243.0,1 adult,living wage (own estimate),3742.399,113.376
+Tarrant,56,"Administrative, support and waste services",Hispanic,4243.0,"1 adult, 2 children",1x poverty threshold,3105.109,136.646
+Tarrant,56,"Administrative, support and waste services",Hispanic,4243.0,"1 adult, 2 children",2x poverty threshold,6210.218,68.323
+Tarrant,56,"Administrative, support and waste services",Hispanic,4243.0,"1 adult, 2 children",living wage (own estimate),7568.051,56.065
+Tarrant,56,"Administrative, support and waste services",Hispanic,4243.0,"2 adults (1 working), 2 children",1x poverty threshold,3739.833,113.454
+Tarrant,56,"Administrative, support and waste services",Hispanic,4243.0,"2 adults (1 working), 2 children",2x poverty threshold,7479.667,56.727
+Tarrant,56,"Administrative, support and waste services",Hispanic,4243.0,"2 adults (1 working), 2 children",living wage (own estimate),5976.576,70.994
+Tarrant,56,"Administrative, support and waste services",Hispanic,4243.0,"2 adults (both working), 2 children",1x poverty threshold,1869.917,226.909
+Tarrant,56,"Administrative, support and waste services",Hispanic,4243.0,"2 adults (both working), 2 children",2x poverty threshold,3739.833,113.454
+Tarrant,56,"Administrative, support and waste services",Hispanic,4243.0,"2 adults (both working), 2 children",living wage (own estimate),4179.201,101.527
+Tarrant,56,"Administrative, support and waste services",Not Hispanic,5887.5,1 adult,1x poverty threshold,1733.275,339.675
+Tarrant,56,"Administrative, support and waste services",Not Hispanic,5887.5,1 adult,2x poverty threshold,3466.549,169.837
+Tarrant,56,"Administrative, support and waste services",Not Hispanic,5887.5,1 adult,living wage (own estimate),3742.399,157.319
+Tarrant,56,"Administrative, support and waste services",Not Hispanic,5887.5,"1 adult, 2 children",1x poverty threshold,3105.109,189.607
+Tarrant,56,"Administrative, support and waste services",Not Hispanic,5887.5,"1 adult, 2 children",2x poverty threshold,6210.218,94.803
+Tarrant,56,"Administrative, support and waste services",Not Hispanic,5887.5,"1 adult, 2 children",living wage (own estimate),7568.051,77.794
+Tarrant,56,"Administrative, support and waste services",Not Hispanic,5887.5,"2 adults (1 working), 2 children",1x poverty threshold,3739.833,157.427
+Tarrant,56,"Administrative, support and waste services",Not Hispanic,5887.5,"2 adults (1 working), 2 children",2x poverty threshold,7479.667,78.713
+Tarrant,56,"Administrative, support and waste services",Not Hispanic,5887.5,"2 adults (1 working), 2 children",living wage (own estimate),5976.576,98.51
+Tarrant,56,"Administrative, support and waste services",Not Hispanic,5887.5,"2 adults (both working), 2 children",1x poverty threshold,1869.917,314.854
+Tarrant,56,"Administrative, support and waste services",Not Hispanic,5887.5,"2 adults (both working), 2 children",2x poverty threshold,3739.833,157.427
+Tarrant,56,"Administrative, support and waste services",Not Hispanic,5887.5,"2 adults (both working), 2 children",living wage (own estimate),4179.201,140.876
+Bexar,56,"Administrative, support and waste services",Hispanic,4403.25,1 adult,1x poverty threshold,1602.732,274.734
+Bexar,56,"Administrative, support and waste services",Hispanic,4403.25,1 adult,2x poverty threshold,3205.465,137.367
+Bexar,56,"Administrative, support and waste services",Hispanic,4403.25,1 adult,living wage (own estimate),3171.818,138.824
+Bexar,56,"Administrative, support and waste services",Hispanic,4403.25,"1 adult, 2 children",1x poverty threshold,2871.247,153.357
+Bexar,56,"Administrative, support and waste services",Hispanic,4403.25,"1 adult, 2 children",2x poverty threshold,5742.494,76.678
+Bexar,56,"Administrative, support and waste services",Hispanic,4403.25,"1 adult, 2 children",living wage (own estimate),6781.568,64.93
+Bexar,56,"Administrative, support and waste services",Hispanic,4403.25,"2 adults (1 working), 2 children",1x poverty threshold,3458.167,127.329
+Bexar,56,"Administrative, support and waste services",Hispanic,4403.25,"2 adults (1 working), 2 children",2x poverty threshold,6916.333,63.665
+Bexar,56,"Administrative, support and waste services",Hispanic,4403.25,"2 adults (1 working), 2 children",living wage (own estimate),5104.255,86.266
+Bexar,56,"Administrative, support and waste services",Hispanic,4403.25,"2 adults (both working), 2 children",1x poverty threshold,1729.083,254.658
+Bexar,56,"Administrative, support and waste services",Hispanic,4403.25,"2 adults (both working), 2 children",2x poverty threshold,3458.167,127.329
+Bexar,56,"Administrative, support and waste services",Hispanic,4403.25,"2 adults (both working), 2 children",living wage (own estimate),3751.863,117.362
+Bexar,56,"Administrative, support and waste services",Not Hispanic,5768.25,1 adult,1x poverty threshold,1602.732,359.901
+Bexar,56,"Administrative, support and waste services",Not Hispanic,5768.25,1 adult,2x poverty threshold,3205.465,179.95
+Bexar,56,"Administrative, support and waste services",Not Hispanic,5768.25,1 adult,living wage (own estimate),3171.818,181.859
+Bexar,56,"Administrative, support and waste services",Not Hispanic,5768.25,"1 adult, 2 children",1x poverty threshold,2871.247,200.897
+Bexar,56,"Administrative, support and waste services",Not Hispanic,5768.25,"1 adult, 2 children",2x poverty threshold,5742.494,100.449
+Bexar,56,"Administrative, support and waste services",Not Hispanic,5768.25,"1 adult, 2 children",living wage (own estimate),6781.568,85.058
+Bexar,56,"Administrative, support and waste services",Not Hispanic,5768.25,"2 adults (1 working), 2 children",1x poverty threshold,3458.167,166.801
+Bexar,56,"Administrative, support and waste services",Not Hispanic,5768.25,"2 adults (1 working), 2 children",2x poverty threshold,6916.333,83.4
+Bexar,56,"Administrative, support and waste services",Not Hispanic,5768.25,"2 adults (1 working), 2 children",living wage (own estimate),5104.255,113.009
+Bexar,56,"Administrative, support and waste services",Not Hispanic,5768.25,"2 adults (both working), 2 children",1x poverty threshold,1729.083,333.602
+Bexar,56,"Administrative, support and waste services",Not Hispanic,5768.25,"2 adults (both working), 2 children",2x poverty threshold,3458.167,166.801
+Bexar,56,"Administrative, support and waste services",Not Hispanic,5768.25,"2 adults (both working), 2 children",living wage (own estimate),3751.863,153.744
+Travis,56,"Administrative, support and waste services",Hispanic,4976.0,1 adult,1x poverty threshold,1813.917,274.323
+Travis,56,"Administrative, support and waste services",Hispanic,4976.0,1 adult,2x poverty threshold,3627.834,137.162
+Travis,56,"Administrative, support and waste services",Hispanic,4976.0,1 adult,living wage (own estimate),3670.205,135.578
+Travis,56,"Administrative, support and waste services",Hispanic,4976.0,"1 adult, 2 children",1x poverty threshold,3249.578,153.128
+Travis,56,"Administrative, support and waste services",Hispanic,4976.0,"1 adult, 2 children",2x poverty threshold,6499.156,76.564
+Travis,56,"Administrative, support and waste services",Hispanic,4976.0,"1 adult, 2 children",living wage (own estimate),7833.64,63.521
+Travis,56,"Administrative, support and waste services",Hispanic,4976.0,"2 adults (1 working), 2 children",1x poverty threshold,3913.833,127.139
+Travis,56,"Administrative, support and waste services",Hispanic,4976.0,"2 adults (1 working), 2 children",2x poverty threshold,7827.667,63.569
+Travis,56,"Administrative, support and waste services",Hispanic,4976.0,"2 adults (1 working), 2 children",living wage (own estimate),5824.421,85.433
+Travis,56,"Administrative, support and waste services",Hispanic,4976.0,"2 adults (both working), 2 children",1x poverty threshold,1956.917,254.278
+Travis,56,"Administrative, support and waste services",Hispanic,4976.0,"2 adults (both working), 2 children",2x poverty threshold,3913.833,127.139
+Travis,56,"Administrative, support and waste services",Hispanic,4976.0,"2 adults (both working), 2 children",living wage (own estimate),4277.899,116.319
+Travis,56,"Administrative, support and waste services",Not Hispanic,7430.0,1 adult,1x poverty threshold,1813.917,409.611
+Travis,56,"Administrative, support and waste services",Not Hispanic,7430.0,1 adult,2x poverty threshold,3627.834,204.805
+Travis,56,"Administrative, support and waste services",Not Hispanic,7430.0,1 adult,living wage (own estimate),3670.205,202.441
+Travis,56,"Administrative, support and waste services",Not Hispanic,7430.0,"1 adult, 2 children",1x poverty threshold,3249.578,228.645
+Travis,56,"Administrative, support and waste services",Not Hispanic,7430.0,"1 adult, 2 children",2x poverty threshold,6499.156,114.323
+Travis,56,"Administrative, support and waste services",Not Hispanic,7430.0,"1 adult, 2 children",living wage (own estimate),7833.64,94.847
+Travis,56,"Administrative, support and waste services",Not Hispanic,7430.0,"2 adults (1 working), 2 children",1x poverty threshold,3913.833,189.839
+Travis,56,"Administrative, support and waste services",Not Hispanic,7430.0,"2 adults (1 working), 2 children",2x poverty threshold,7827.667,94.92
+Travis,56,"Administrative, support and waste services",Not Hispanic,7430.0,"2 adults (1 working), 2 children",living wage (own estimate),5824.421,127.566
+Travis,56,"Administrative, support and waste services",Not Hispanic,7430.0,"2 adults (both working), 2 children",1x poverty threshold,1956.917,379.679
+Travis,56,"Administrative, support and waste services",Not Hispanic,7430.0,"2 adults (both working), 2 children",2x poverty threshold,3913.833,189.839
+Travis,56,"Administrative, support and waste services",Not Hispanic,7430.0,"2 adults (both working), 2 children",living wage (own estimate),4277.899,173.683
+Collin,56,"Administrative, support and waste services",Hispanic,4681.5,1 adult,1x poverty threshold,1733.275,270.096
+Collin,56,"Administrative, support and waste services",Hispanic,4681.5,1 adult,2x poverty threshold,3466.549,135.048
+Collin,56,"Administrative, support and waste services",Hispanic,4681.5,1 adult,living wage (own estimate),4238.707,110.446
+Collin,56,"Administrative, support and waste services",Hispanic,4681.5,"1 adult, 2 children",1x poverty threshold,3105.109,150.768
+Collin,56,"Administrative, support and waste services",Hispanic,4681.5,"1 adult, 2 children",2x poverty threshold,6210.218,75.384
+Collin,56,"Administrative, support and waste services",Hispanic,4681.5,"1 adult, 2 children",living wage (own estimate),8412.119,55.652
+Collin,56,"Administrative, support and waste services",Hispanic,4681.5,"2 adults (1 working), 2 children",1x poverty threshold,3739.833,125.179
+Collin,56,"Administrative, support and waste services",Hispanic,4681.5,"2 adults (1 working), 2 children",2x poverty threshold,7479.667,62.59
+Collin,56,"Administrative, support and waste services",Hispanic,4681.5,"2 adults (1 working), 2 children",living wage (own estimate),6619.411,70.724
+Collin,56,"Administrative, support and waste services",Hispanic,4681.5,"2 adults (both working), 2 children",1x poverty threshold,1869.917,250.359
+Collin,56,"Administrative, support and waste services",Hispanic,4681.5,"2 adults (both working), 2 children",2x poverty threshold,3739.833,125.179
+Collin,56,"Administrative, support and waste services",Hispanic,4681.5,"2 adults (both working), 2 children",living wage (own estimate),4577.602,102.27
+Collin,56,"Administrative, support and waste services",Not Hispanic,7171.5,1 adult,1x poverty threshold,1733.275,413.754
+Collin,56,"Administrative, support and waste services",Not Hispanic,7171.5,1 adult,2x poverty threshold,3466.549,206.877
+Collin,56,"Administrative, support and waste services",Not Hispanic,7171.5,1 adult,living wage (own estimate),4238.707,169.191
+Collin,56,"Administrative, support and waste services",Not Hispanic,7171.5,"1 adult, 2 children",1x poverty threshold,3105.109,230.958
+Collin,56,"Administrative, support and waste services",Not Hispanic,7171.5,"1 adult, 2 children",2x poverty threshold,6210.218,115.479
+Collin,56,"Administrative, support and waste services",Not Hispanic,7171.5,"1 adult, 2 children",living wage (own estimate),8412.119,85.252
+Collin,56,"Administrative, support and waste services",Not Hispanic,7171.5,"2 adults (1 working), 2 children",1x poverty threshold,3739.833,191.76
+Collin,56,"Administrative, support and waste services",Not Hispanic,7171.5,"2 adults (1 working), 2 children",2x poverty threshold,7479.667,95.88
+Collin,56,"Administrative, support and waste services",Not Hispanic,7171.5,"2 adults (1 working), 2 children",living wage (own estimate),6619.411,108.34
+Collin,56,"Administrative, support and waste services",Not Hispanic,7171.5,"2 adults (both working), 2 children",1x poverty threshold,1869.917,383.52
+Collin,56,"Administrative, support and waste services",Not Hispanic,7171.5,"2 adults (both working), 2 children",2x poverty threshold,3739.833,191.76
+Collin,56,"Administrative, support and waste services",Not Hispanic,7171.5,"2 adults (both working), 2 children",living wage (own estimate),4577.602,156.665
+Denton,56,"Administrative, support and waste services",Hispanic,4406.5,1 adult,1x poverty threshold,1733.275,254.23
+Denton,56,"Administrative, support and waste services",Hispanic,4406.5,1 adult,2x poverty threshold,3466.549,127.115
+Denton,56,"Administrative, support and waste services",Hispanic,4406.5,1 adult,living wage (own estimate),4012.042,109.832
+Denton,56,"Administrative, support and waste services",Hispanic,4406.5,"1 adult, 2 children",1x poverty threshold,3105.109,141.911
+Denton,56,"Administrative, support and waste services",Hispanic,4406.5,"1 adult, 2 children",2x poverty threshold,6210.218,70.956
+Denton,56,"Administrative, support and waste services",Hispanic,4406.5,"1 adult, 2 children",living wage (own estimate),8096.123,54.427
+Denton,56,"Administrative, support and waste services",Hispanic,4406.5,"2 adults (1 working), 2 children",1x poverty threshold,3739.833,117.826
+Denton,56,"Administrative, support and waste services",Hispanic,4406.5,"2 adults (1 working), 2 children",2x poverty threshold,7479.667,58.913
+Denton,56,"Administrative, support and waste services",Hispanic,4406.5,"2 adults (1 working), 2 children",living wage (own estimate),6342.743,69.473
+Denton,56,"Administrative, support and waste services",Hispanic,4406.5,"2 adults (both working), 2 children",1x poverty threshold,1869.917,235.652
+Denton,56,"Administrative, support and waste services",Hispanic,4406.5,"2 adults (both working), 2 children",2x poverty threshold,3739.833,117.826
+Denton,56,"Administrative, support and waste services",Hispanic,4406.5,"2 adults (both working), 2 children",living wage (own estimate),4439.268,99.262
+Denton,56,"Administrative, support and waste services",Not Hispanic,5753.25,1 adult,1x poverty threshold,1733.275,331.93
+Denton,56,"Administrative, support and waste services",Not Hispanic,5753.25,1 adult,2x poverty threshold,3466.549,165.965
+Denton,56,"Administrative, support and waste services",Not Hispanic,5753.25,1 adult,living wage (own estimate),4012.042,143.4
+Denton,56,"Administrative, support and waste services",Not Hispanic,5753.25,"1 adult, 2 children",1x poverty threshold,3105.109,185.283
+Denton,56,"Administrative, support and waste services",Not Hispanic,5753.25,"1 adult, 2 children",2x poverty threshold,6210.218,92.642
+Denton,56,"Administrative, support and waste services",Not Hispanic,5753.25,"1 adult, 2 children",living wage (own estimate),8096.123,71.062
+Denton,56,"Administrative, support and waste services",Not Hispanic,5753.25,"2 adults (1 working), 2 children",1x poverty threshold,3739.833,153.837
+Denton,56,"Administrative, support and waste services",Not Hispanic,5753.25,"2 adults (1 working), 2 children",2x poverty threshold,7479.667,76.919
+Denton,56,"Administrative, support and waste services",Not Hispanic,5753.25,"2 adults (1 working), 2 children",living wage (own estimate),6342.743,90.706
+Denton,56,"Administrative, support and waste services",Not Hispanic,5753.25,"2 adults (both working), 2 children",1x poverty threshold,1869.917,307.674
+Denton,56,"Administrative, support and waste services",Not Hispanic,5753.25,"2 adults (both working), 2 children",2x poverty threshold,3739.833,153.837
+Denton,56,"Administrative, support and waste services",Not Hispanic,5753.25,"2 adults (both working), 2 children",living wage (own estimate),4439.268,129.599
+Fort Bend,56,"Administrative, support and waste services",Hispanic,4289.5,1 adult,1x poverty threshold,1625.558,263.879
+Fort Bend,56,"Administrative, support and waste services",Hispanic,4289.5,1 adult,2x poverty threshold,3251.116,131.939
+Fort Bend,56,"Administrative, support and waste services",Hispanic,4289.5,1 adult,living wage (own estimate),3867.118,110.922
+Fort Bend,56,"Administrative, support and waste services",Hispanic,4289.5,"1 adult, 2 children",1x poverty threshold,2912.138,147.297
+Fort Bend,56,"Administrative, support and waste services",Hispanic,4289.5,"1 adult, 2 children",2x poverty threshold,5824.276,73.649
+Fort Bend,56,"Administrative, support and waste services",Hispanic,4289.5,"1 adult, 2 children",living wage (own estimate),7572.02,56.649
+Fort Bend,56,"Administrative, support and waste services",Hispanic,4289.5,"2 adults (1 working), 2 children",1x poverty threshold,3507.417,122.298
+Fort Bend,56,"Administrative, support and waste services",Hispanic,4289.5,"2 adults (1 working), 2 children",2x poverty threshold,7014.833,61.149
+Fort Bend,56,"Administrative, support and waste services",Hispanic,4289.5,"2 adults (1 working), 2 children",living wage (own estimate),6165.224,69.576
+Fort Bend,56,"Administrative, support and waste services",Hispanic,4289.5,"2 adults (both working), 2 children",1x poverty threshold,1753.708,244.596
+Fort Bend,56,"Administrative, support and waste services",Hispanic,4289.5,"2 adults (both working), 2 children",2x poverty threshold,3507.417,122.298
+Fort Bend,56,"Administrative, support and waste services",Hispanic,4289.5,"2 adults (both working), 2 children",living wage (own estimate),4176.874,102.696
+Fort Bend,56,"Administrative, support and waste services",Not Hispanic,5923.0,1 adult,1x poverty threshold,1625.558,364.367
+Fort Bend,56,"Administrative, support and waste services",Not Hispanic,5923.0,1 adult,2x poverty threshold,3251.116,182.184
+Fort Bend,56,"Administrative, support and waste services",Not Hispanic,5923.0,1 adult,living wage (own estimate),3867.118,153.163
+Fort Bend,56,"Administrative, support and waste services",Not Hispanic,5923.0,"1 adult, 2 children",1x poverty threshold,2912.138,203.39
+Fort Bend,56,"Administrative, support and waste services",Not Hispanic,5923.0,"1 adult, 2 children",2x poverty threshold,5824.276,101.695
+Fort Bend,56,"Administrative, support and waste services",Not Hispanic,5923.0,"1 adult, 2 children",living wage (own estimate),7572.02,78.222
+Fort Bend,56,"Administrative, support and waste services",Not Hispanic,5923.0,"2 adults (1 working), 2 children",1x poverty threshold,3507.417,168.871
+Fort Bend,56,"Administrative, support and waste services",Not Hispanic,5923.0,"2 adults (1 working), 2 children",2x poverty threshold,7014.833,84.435
+Fort Bend,56,"Administrative, support and waste services",Not Hispanic,5923.0,"2 adults (1 working), 2 children",living wage (own estimate),6165.224,96.071
+Fort Bend,56,"Administrative, support and waste services",Not Hispanic,5923.0,"2 adults (both working), 2 children",1x poverty threshold,1753.708,337.741
+Fort Bend,56,"Administrative, support and waste services",Not Hispanic,5923.0,"2 adults (both working), 2 children",2x poverty threshold,3507.417,168.871
+Fort Bend,56,"Administrative, support and waste services",Not Hispanic,5923.0,"2 adults (both working), 2 children",living wage (own estimate),4176.874,141.805
+Hidalgo,56,"Administrative, support and waste services",Hispanic,3492.75,1 adult,1x poverty threshold,1383.669,252.427
+Hidalgo,56,"Administrative, support and waste services",Hispanic,3492.75,1 adult,2x poverty threshold,2767.338,126.213
+Hidalgo,56,"Administrative, support and waste services",Hispanic,3492.75,1 adult,living wage (own estimate),2879.347,121.304
+Hidalgo,56,"Administrative, support and waste services",Hispanic,3492.75,"1 adult, 2 children",1x poverty threshold,2478.801,140.905
+Hidalgo,56,"Administrative, support and waste services",Hispanic,3492.75,"1 adult, 2 children",2x poverty threshold,4957.602,70.452
+Hidalgo,56,"Administrative, support and waste services",Hispanic,3492.75,"1 adult, 2 children",living wage (own estimate),6057.237,57.662
+Hidalgo,56,"Administrative, support and waste services",Hispanic,3492.75,"2 adults (1 working), 2 children",1x poverty threshold,2985.5,116.99
+Hidalgo,56,"Administrative, support and waste services",Hispanic,3492.75,"2 adults (1 working), 2 children",2x poverty threshold,5971.0,58.495
+Hidalgo,56,"Administrative, support and waste services",Hispanic,3492.75,"2 adults (1 working), 2 children",living wage (own estimate),4507.094,77.495
+Hidalgo,56,"Administrative, support and waste services",Hispanic,3492.75,"2 adults (both working), 2 children",1x poverty threshold,1492.75,233.981
+Hidalgo,56,"Administrative, support and waste services",Hispanic,3492.75,"2 adults (both working), 2 children",2x poverty threshold,2985.5,116.99
+Hidalgo,56,"Administrative, support and waste services",Hispanic,3492.75,"2 adults (both working), 2 children",living wage (own estimate),3389.697,103.04
+Hidalgo,56,"Administrative, support and waste services",Not Hispanic,4084.75,1 adult,1x poverty threshold,1383.669,295.212
+Hidalgo,56,"Administrative, support and waste services",Not Hispanic,4084.75,1 adult,2x poverty threshold,2767.338,147.606
+Hidalgo,56,"Administrative, support and waste services",Not Hispanic,4084.75,1 adult,living wage (own estimate),2879.347,141.864
+Hidalgo,56,"Administrative, support and waste services",Not Hispanic,4084.75,"1 adult, 2 children",1x poverty threshold,2478.801,164.787
+Hidalgo,56,"Administrative, support and waste services",Not Hispanic,4084.75,"1 adult, 2 children",2x poverty threshold,4957.602,82.394
+Hidalgo,56,"Administrative, support and waste services",Not Hispanic,4084.75,"1 adult, 2 children",living wage (own estimate),6057.237,67.436
+Hidalgo,56,"Administrative, support and waste services",Not Hispanic,4084.75,"2 adults (1 working), 2 children",1x poverty threshold,2985.5,136.82
+Hidalgo,56,"Administrative, support and waste services",Not Hispanic,4084.75,"2 adults (1 working), 2 children",2x poverty threshold,5971.0,68.41
+Hidalgo,56,"Administrative, support and waste services",Not Hispanic,4084.75,"2 adults (1 working), 2 children",living wage (own estimate),4507.094,90.629
+Hidalgo,56,"Administrative, support and waste services",Not Hispanic,4084.75,"2 adults (both working), 2 children",1x poverty threshold,1492.75,273.639
+Hidalgo,56,"Administrative, support and waste services",Not Hispanic,4084.75,"2 adults (both working), 2 children",2x poverty threshold,2985.5,136.82
+Hidalgo,56,"Administrative, support and waste services",Not Hispanic,4084.75,"2 adults (both working), 2 children",living wage (own estimate),3389.697,120.505
+Montgomery,56,"Administrative, support and waste services",Hispanic,4700.5,1 adult,1x poverty threshold,1625.558,289.162
+Montgomery,56,"Administrative, support and waste services",Hispanic,4700.5,1 adult,2x poverty threshold,3251.116,144.581
+Montgomery,56,"Administrative, support and waste services",Hispanic,4700.5,1 adult,living wage (own estimate),3629.584,129.505
+Montgomery,56,"Administrative, support and waste services",Hispanic,4700.5,"1 adult, 2 children",1x poverty threshold,2912.138,161.411
+Montgomery,56,"Administrative, support and waste services",Hispanic,4700.5,"1 adult, 2 children",2x poverty threshold,5824.276,80.705
+Montgomery,56,"Administrative, support and waste services",Hispanic,4700.5,"1 adult, 2 children",living wage (own estimate),7280.112,64.566
+Montgomery,56,"Administrative, support and waste services",Hispanic,4700.5,"2 adults (1 working), 2 children",1x poverty threshold,3507.417,134.016
+Montgomery,56,"Administrative, support and waste services",Hispanic,4700.5,"2 adults (1 working), 2 children",2x poverty threshold,7014.833,67.008
+Montgomery,56,"Administrative, support and waste services",Hispanic,4700.5,"2 adults (1 working), 2 children",living wage (own estimate),5818.161,80.79
+Montgomery,56,"Administrative, support and waste services",Hispanic,4700.5,"2 adults (both working), 2 children",1x poverty threshold,1753.708,268.032
+Montgomery,56,"Administrative, support and waste services",Hispanic,4700.5,"2 adults (both working), 2 children",2x poverty threshold,3507.417,134.016
+Montgomery,56,"Administrative, support and waste services",Hispanic,4700.5,"2 adults (both working), 2 children",living wage (own estimate),4030.92,116.611
+Montgomery,56,"Administrative, support and waste services",Not Hispanic,7352.25,1 adult,1x poverty threshold,1625.558,452.291
+Montgomery,56,"Administrative, support and waste services",Not Hispanic,7352.25,1 adult,2x poverty threshold,3251.116,226.145
+Montgomery,56,"Administrative, support and waste services",Not Hispanic,7352.25,1 adult,living wage (own estimate),3629.584,202.565
+Montgomery,56,"Administrative, support and waste services",Not Hispanic,7352.25,"1 adult, 2 children",1x poverty threshold,2912.138,252.469
+Montgomery,56,"Administrative, support and waste services",Not Hispanic,7352.25,"1 adult, 2 children",2x poverty threshold,5824.276,126.235
+Montgomery,56,"Administrative, support and waste services",Not Hispanic,7352.25,"1 adult, 2 children",living wage (own estimate),7280.112,100.991
+Montgomery,56,"Administrative, support and waste services",Not Hispanic,7352.25,"2 adults (1 working), 2 children",1x poverty threshold,3507.417,209.62
+Montgomery,56,"Administrative, support and waste services",Not Hispanic,7352.25,"2 adults (1 working), 2 children",2x poverty threshold,7014.833,104.81
+Montgomery,56,"Administrative, support and waste services",Not Hispanic,7352.25,"2 adults (1 working), 2 children",living wage (own estimate),5818.161,126.367
+Montgomery,56,"Administrative, support and waste services",Not Hispanic,7352.25,"2 adults (both working), 2 children",1x poverty threshold,1753.708,419.24
+Montgomery,56,"Administrative, support and waste services",Not Hispanic,7352.25,"2 adults (both working), 2 children",2x poverty threshold,3507.417,209.62
+Montgomery,56,"Administrative, support and waste services",Not Hispanic,7352.25,"2 adults (both working), 2 children",living wage (own estimate),4030.92,182.396
+Williamson,56,"Administrative, support and waste services",Hispanic,4393.0,1 adult,1x poverty threshold,1813.917,242.183
+Williamson,56,"Administrative, support and waste services",Hispanic,4393.0,1 adult,2x poverty threshold,3627.834,121.092
+Williamson,56,"Administrative, support and waste services",Hispanic,4393.0,1 adult,living wage (own estimate),3643.561,120.569
+Williamson,56,"Administrative, support and waste services",Hispanic,4393.0,"1 adult, 2 children",1x poverty threshold,3249.578,135.187
+Williamson,56,"Administrative, support and waste services",Hispanic,4393.0,"1 adult, 2 children",2x poverty threshold,6499.156,67.593
+Williamson,56,"Administrative, support and waste services",Hispanic,4393.0,"1 adult, 2 children",living wage (own estimate),7421.403,59.194
+Williamson,56,"Administrative, support and waste services",Hispanic,4393.0,"2 adults (1 working), 2 children",1x poverty threshold,3913.833,112.243
+Williamson,56,"Administrative, support and waste services",Hispanic,4393.0,"2 adults (1 working), 2 children",2x poverty threshold,7827.667,56.121
+Williamson,56,"Administrative, support and waste services",Hispanic,4393.0,"2 adults (1 working), 2 children",living wage (own estimate),5779.052,76.016
+Williamson,56,"Administrative, support and waste services",Hispanic,4393.0,"2 adults (both working), 2 children",1x poverty threshold,1956.917,224.486
+Williamson,56,"Administrative, support and waste services",Hispanic,4393.0,"2 adults (both working), 2 children",2x poverty threshold,3913.833,112.243
+Williamson,56,"Administrative, support and waste services",Hispanic,4393.0,"2 adults (both working), 2 children",living wage (own estimate),4071.78,107.889
+Williamson,56,"Administrative, support and waste services",Not Hispanic,6184.25,1 adult,1x poverty threshold,1813.917,340.933
+Williamson,56,"Administrative, support and waste services",Not Hispanic,6184.25,1 adult,2x poverty threshold,3627.834,170.467
+Williamson,56,"Administrative, support and waste services",Not Hispanic,6184.25,1 adult,living wage (own estimate),3643.561,169.731
+Williamson,56,"Administrative, support and waste services",Not Hispanic,6184.25,"1 adult, 2 children",1x poverty threshold,3249.578,190.309
+Williamson,56,"Administrative, support and waste services",Not Hispanic,6184.25,"1 adult, 2 children",2x poverty threshold,6499.156,95.155
+Williamson,56,"Administrative, support and waste services",Not Hispanic,6184.25,"1 adult, 2 children",living wage (own estimate),7421.403,83.33
+Williamson,56,"Administrative, support and waste services",Not Hispanic,6184.25,"2 adults (1 working), 2 children",1x poverty threshold,3913.833,158.01
+Williamson,56,"Administrative, support and waste services",Not Hispanic,6184.25,"2 adults (1 working), 2 children",2x poverty threshold,7827.667,79.005
+Williamson,56,"Administrative, support and waste services",Not Hispanic,6184.25,"2 adults (1 working), 2 children",living wage (own estimate),5779.052,107.011
+Williamson,56,"Administrative, support and waste services",Not Hispanic,6184.25,"2 adults (both working), 2 children",1x poverty threshold,1956.917,316.02
+Williamson,56,"Administrative, support and waste services",Not Hispanic,6184.25,"2 adults (both working), 2 children",2x poverty threshold,3913.833,158.01
+Williamson,56,"Administrative, support and waste services",Not Hispanic,6184.25,"2 adults (both working), 2 children",living wage (own estimate),4071.78,151.881
+Webb,56,"Administrative, support and waste services",Hispanic,3979.0,1 adult,1x poverty threshold,1407.228,282.754
+Webb,56,"Administrative, support and waste services",Hispanic,3979.0,1 adult,2x poverty threshold,2814.457,141.377
+Webb,56,"Administrative, support and waste services",Hispanic,3979.0,1 adult,living wage (own estimate),3021.227,131.701
+Webb,56,"Administrative, support and waste services",Hispanic,3979.0,"1 adult, 2 children",1x poverty threshold,2521.007,157.834
+Webb,56,"Administrative, support and waste services",Hispanic,3979.0,"1 adult, 2 children",2x poverty threshold,5042.014,78.917
+Webb,56,"Administrative, support and waste services",Hispanic,3979.0,"1 adult, 2 children",living wage (own estimate),5996.669,66.354
+Webb,56,"Administrative, support and waste services",Hispanic,3979.0,"2 adults (1 working), 2 children",1x poverty threshold,3036.333,131.046
+Webb,56,"Administrative, support and waste services",Hispanic,3979.0,"2 adults (1 working), 2 children",2x poverty threshold,6072.667,65.523
+Webb,56,"Administrative, support and waste services",Hispanic,3979.0,"2 adults (1 working), 2 children",living wage (own estimate),4671.884,85.169
+Webb,56,"Administrative, support and waste services",Hispanic,3979.0,"2 adults (both working), 2 children",1x poverty threshold,1518.167,262.092
+Webb,56,"Administrative, support and waste services",Hispanic,3979.0,"2 adults (both working), 2 children",2x poverty threshold,3036.333,131.046
+Webb,56,"Administrative, support and waste services",Hispanic,3979.0,"2 adults (both working), 2 children",living wage (own estimate),3359.413,118.443
+Webb,56,"Administrative, support and waste services",Not Hispanic,4766.75,1 adult,1x poverty threshold,1407.228,338.733
+Webb,56,"Administrative, support and waste services",Not Hispanic,4766.75,1 adult,2x poverty threshold,2814.457,169.367
+Webb,56,"Administrative, support and waste services",Not Hispanic,4766.75,1 adult,living wage (own estimate),3021.227,157.775
+Webb,56,"Administrative, support and waste services",Not Hispanic,4766.75,"1 adult, 2 children",1x poverty threshold,2521.007,189.081
+Webb,56,"Administrative, support and waste services",Not Hispanic,4766.75,"1 adult, 2 children",2x poverty threshold,5042.014,94.541
+Webb,56,"Administrative, support and waste services",Not Hispanic,4766.75,"1 adult, 2 children",living wage (own estimate),5996.669,79.49
+Webb,56,"Administrative, support and waste services",Not Hispanic,4766.75,"2 adults (1 working), 2 children",1x poverty threshold,3036.333,156.99
+Webb,56,"Administrative, support and waste services",Not Hispanic,4766.75,"2 adults (1 working), 2 children",2x poverty threshold,6072.667,78.495
+Webb,56,"Administrative, support and waste services",Not Hispanic,4766.75,"2 adults (1 working), 2 children",living wage (own estimate),4671.884,102.031
+Webb,56,"Administrative, support and waste services",Not Hispanic,4766.75,"2 adults (both working), 2 children",1x poverty threshold,1518.167,313.981
+Webb,56,"Administrative, support and waste services",Not Hispanic,4766.75,"2 adults (both working), 2 children",2x poverty threshold,3036.333,156.99
+Webb,56,"Administrative, support and waste services",Not Hispanic,4766.75,"2 adults (both working), 2 children",living wage (own estimate),3359.413,141.892
+Cameron,56,"Administrative, support and waste services",Hispanic,3362.25,1 adult,1x poverty threshold,1349.45,249.157
+Cameron,56,"Administrative, support and waste services",Hispanic,3362.25,1 adult,2x poverty threshold,2698.9,124.579
+Cameron,56,"Administrative, support and waste services",Hispanic,3362.25,1 adult,living wage (own estimate),2793.473,120.361
+Cameron,56,"Administrative, support and waste services",Hispanic,3362.25,"1 adult, 2 children",1x poverty threshold,2417.499,139.08
+Cameron,56,"Administrative, support and waste services",Hispanic,3362.25,"1 adult, 2 children",2x poverty threshold,4834.998,69.54
+Cameron,56,"Administrative, support and waste services",Hispanic,3362.25,"1 adult, 2 children",living wage (own estimate),6332.284,53.097
+Cameron,56,"Administrative, support and waste services",Hispanic,3362.25,"2 adults (1 working), 2 children",1x poverty threshold,2911.667,115.475
+Cameron,56,"Administrative, support and waste services",Hispanic,3362.25,"2 adults (1 working), 2 children",2x poverty threshold,5823.333,57.738
+Cameron,56,"Administrative, support and waste services",Hispanic,3362.25,"2 adults (1 working), 2 children",living wage (own estimate),4485.883,74.952
+Cameron,56,"Administrative, support and waste services",Hispanic,3362.25,"2 adults (both working), 2 children",1x poverty threshold,1455.833,230.95
+Cameron,56,"Administrative, support and waste services",Hispanic,3362.25,"2 adults (both working), 2 children",2x poverty threshold,2911.667,115.475
+Cameron,56,"Administrative, support and waste services",Hispanic,3362.25,"2 adults (both working), 2 children",living wage (own estimate),3527.221,95.323
+Cameron,56,"Administrative, support and waste services",Not Hispanic,4238.0,1 adult,1x poverty threshold,1349.45,314.054
+Cameron,56,"Administrative, support and waste services",Not Hispanic,4238.0,1 adult,2x poverty threshold,2698.9,157.027
+Cameron,56,"Administrative, support and waste services",Not Hispanic,4238.0,1 adult,living wage (own estimate),2793.473,151.711
+Cameron,56,"Administrative, support and waste services",Not Hispanic,4238.0,"1 adult, 2 children",1x poverty threshold,2417.499,175.305
+Cameron,56,"Administrative, support and waste services",Not Hispanic,4238.0,"1 adult, 2 children",2x poverty threshold,4834.998,87.653
+Cameron,56,"Administrative, support and waste services",Not Hispanic,4238.0,"1 adult, 2 children",living wage (own estimate),6332.284,66.927
+Cameron,56,"Administrative, support and waste services",Not Hispanic,4238.0,"2 adults (1 working), 2 children",1x poverty threshold,2911.667,145.552
+Cameron,56,"Administrative, support and waste services",Not Hispanic,4238.0,"2 adults (1 working), 2 children",2x poverty threshold,5823.333,72.776
+Cameron,56,"Administrative, support and waste services",Not Hispanic,4238.0,"2 adults (1 working), 2 children",living wage (own estimate),4485.883,94.474
+Cameron,56,"Administrative, support and waste services",Not Hispanic,4238.0,"2 adults (both working), 2 children",1x poverty threshold,1455.833,291.105
+Cameron,56,"Administrative, support and waste services",Not Hispanic,4238.0,"2 adults (both working), 2 children",2x poverty threshold,2911.667,145.552
+Cameron,56,"Administrative, support and waste services",Not Hispanic,4238.0,"2 adults (both working), 2 children",living wage (own estimate),3527.221,120.151
 El Paso,61,Educational services,Hispanic,4169.0,1 adult,1x poverty threshold,1420.785,293.429
 El Paso,61,Educational services,Hispanic,4169.0,1 adult,2x poverty threshold,2841.569,146.715
 El Paso,61,Educational services,Hispanic,4169.0,1 adult,living wage (own estimate),2853.212,146.116
@@ -1679,3 +2687,339 @@ Cameron,62,Health care and social assistance,Not Hispanic,4799.0,"2 adults (1 wo
 Cameron,62,Health care and social assistance,Not Hispanic,4799.0,"2 adults (both working), 2 children",1x poverty threshold,1455.833,329.639
 Cameron,62,Health care and social assistance,Not Hispanic,4799.0,"2 adults (both working), 2 children",2x poverty threshold,2911.667,164.82
 Cameron,62,Health care and social assistance,Not Hispanic,4799.0,"2 adults (both working), 2 children",living wage (own estimate),3527.221,136.056
+El Paso,72,Accommodation and food services,Hispanic,2120.0,1 adult,1x poverty threshold,1420.785,149.213
+El Paso,72,Accommodation and food services,Hispanic,2120.0,1 adult,2x poverty threshold,2841.569,74.607
+El Paso,72,Accommodation and food services,Hispanic,2120.0,1 adult,living wage (own estimate),2853.212,74.302
+El Paso,72,Accommodation and food services,Hispanic,2120.0,"1 adult, 2 children",1x poverty threshold,2545.293,83.291
+El Paso,72,Accommodation and food services,Hispanic,2120.0,"1 adult, 2 children",2x poverty threshold,5090.585,41.646
+El Paso,72,Accommodation and food services,Hispanic,2120.0,"1 adult, 2 children",living wage (own estimate),6022.804,35.2
+El Paso,72,Accommodation and food services,Hispanic,2120.0,"2 adults (1 working), 2 children",1x poverty threshold,3065.583,69.155
+El Paso,72,Accommodation and food services,Hispanic,2120.0,"2 adults (1 working), 2 children",2x poverty threshold,6131.167,34.577
+El Paso,72,Accommodation and food services,Hispanic,2120.0,"2 adults (1 working), 2 children",living wage (own estimate),4720.832,44.907
+El Paso,72,Accommodation and food services,Hispanic,2120.0,"2 adults (both working), 2 children",1x poverty threshold,1532.792,138.31
+El Paso,72,Accommodation and food services,Hispanic,2120.0,"2 adults (both working), 2 children",2x poverty threshold,3065.583,69.155
+El Paso,72,Accommodation and food services,Hispanic,2120.0,"2 adults (both working), 2 children",living wage (own estimate),3372.481,62.862
+El Paso,72,Accommodation and food services,Not Hispanic,2123.25,1 adult,1x poverty threshold,1420.785,149.442
+El Paso,72,Accommodation and food services,Not Hispanic,2123.25,1 adult,2x poverty threshold,2841.569,74.721
+El Paso,72,Accommodation and food services,Not Hispanic,2123.25,1 adult,living wage (own estimate),2853.212,74.416
+El Paso,72,Accommodation and food services,Not Hispanic,2123.25,"1 adult, 2 children",1x poverty threshold,2545.293,83.419
+El Paso,72,Accommodation and food services,Not Hispanic,2123.25,"1 adult, 2 children",2x poverty threshold,5090.585,41.709
+El Paso,72,Accommodation and food services,Not Hispanic,2123.25,"1 adult, 2 children",living wage (own estimate),6022.804,35.254
+El Paso,72,Accommodation and food services,Not Hispanic,2123.25,"2 adults (1 working), 2 children",1x poverty threshold,3065.583,69.261
+El Paso,72,Accommodation and food services,Not Hispanic,2123.25,"2 adults (1 working), 2 children",2x poverty threshold,6131.167,34.63
+El Paso,72,Accommodation and food services,Not Hispanic,2123.25,"2 adults (1 working), 2 children",living wage (own estimate),4720.832,44.976
+El Paso,72,Accommodation and food services,Not Hispanic,2123.25,"2 adults (both working), 2 children",1x poverty threshold,1532.792,138.522
+El Paso,72,Accommodation and food services,Not Hispanic,2123.25,"2 adults (both working), 2 children",2x poverty threshold,3065.583,69.261
+El Paso,72,Accommodation and food services,Not Hispanic,2123.25,"2 adults (both working), 2 children",living wage (own estimate),3372.481,62.958
+Harris,72,Accommodation and food services,Hispanic,2588.75,1 adult,1x poverty threshold,1625.558,159.253
+Harris,72,Accommodation and food services,Hispanic,2588.75,1 adult,2x poverty threshold,3251.116,79.627
+Harris,72,Accommodation and food services,Hispanic,2588.75,1 adult,living wage (own estimate),3503.04,73.9
+Harris,72,Accommodation and food services,Hispanic,2588.75,"1 adult, 2 children",1x poverty threshold,2912.138,88.895
+Harris,72,Accommodation and food services,Hispanic,2588.75,"1 adult, 2 children",2x poverty threshold,5824.276,44.448
+Harris,72,Accommodation and food services,Hispanic,2588.75,"1 adult, 2 children",living wage (own estimate),7124.602,36.335
+Harris,72,Accommodation and food services,Hispanic,2588.75,"2 adults (1 working), 2 children",1x poverty threshold,3507.417,73.808
+Harris,72,Accommodation and food services,Hispanic,2588.75,"2 adults (1 working), 2 children",2x poverty threshold,7014.833,36.904
+Harris,72,Accommodation and food services,Hispanic,2588.75,"2 adults (1 working), 2 children",living wage (own estimate),5607.413,46.167
+Harris,72,Accommodation and food services,Hispanic,2588.75,"2 adults (both working), 2 children",1x poverty threshold,1753.708,147.616
+Harris,72,Accommodation and food services,Hispanic,2588.75,"2 adults (both working), 2 children",2x poverty threshold,3507.417,73.808
+Harris,72,Accommodation and food services,Hispanic,2588.75,"2 adults (both working), 2 children",living wage (own estimate),3953.165,65.486
+Harris,72,Accommodation and food services,Not Hispanic,2766.25,1 adult,1x poverty threshold,1625.558,170.172
+Harris,72,Accommodation and food services,Not Hispanic,2766.25,1 adult,2x poverty threshold,3251.116,85.086
+Harris,72,Accommodation and food services,Not Hispanic,2766.25,1 adult,living wage (own estimate),3503.04,78.967
+Harris,72,Accommodation and food services,Not Hispanic,2766.25,"1 adult, 2 children",1x poverty threshold,2912.138,94.99
+Harris,72,Accommodation and food services,Not Hispanic,2766.25,"1 adult, 2 children",2x poverty threshold,5824.276,47.495
+Harris,72,Accommodation and food services,Not Hispanic,2766.25,"1 adult, 2 children",living wage (own estimate),7124.602,38.827
+Harris,72,Accommodation and food services,Not Hispanic,2766.25,"2 adults (1 working), 2 children",1x poverty threshold,3507.417,78.869
+Harris,72,Accommodation and food services,Not Hispanic,2766.25,"2 adults (1 working), 2 children",2x poverty threshold,7014.833,39.434
+Harris,72,Accommodation and food services,Not Hispanic,2766.25,"2 adults (1 working), 2 children",living wage (own estimate),5607.413,49.332
+Harris,72,Accommodation and food services,Not Hispanic,2766.25,"2 adults (both working), 2 children",1x poverty threshold,1753.708,157.737
+Harris,72,Accommodation and food services,Not Hispanic,2766.25,"2 adults (both working), 2 children",2x poverty threshold,3507.417,78.869
+Harris,72,Accommodation and food services,Not Hispanic,2766.25,"2 adults (both working), 2 children",living wage (own estimate),3953.165,69.976
+Dallas,72,Accommodation and food services,Hispanic,2832.5,1 adult,1x poverty threshold,1733.275,163.419
+Dallas,72,Accommodation and food services,Hispanic,2832.5,1 adult,2x poverty threshold,3466.549,81.71
+Dallas,72,Accommodation and food services,Hispanic,2832.5,1 adult,living wage (own estimate),3824.488,74.062
+Dallas,72,Accommodation and food services,Hispanic,2832.5,"1 adult, 2 children",1x poverty threshold,3105.109,91.221
+Dallas,72,Accommodation and food services,Hispanic,2832.5,"1 adult, 2 children",2x poverty threshold,6210.218,45.61
+Dallas,72,Accommodation and food services,Hispanic,2832.5,"1 adult, 2 children",living wage (own estimate),7649.754,37.027
+Dallas,72,Accommodation and food services,Hispanic,2832.5,"2 adults (1 working), 2 children",1x poverty threshold,3739.833,75.739
+Dallas,72,Accommodation and food services,Hispanic,2832.5,"2 adults (1 working), 2 children",2x poverty threshold,7479.667,37.869
+Dallas,72,Accommodation and food services,Hispanic,2832.5,"2 adults (1 working), 2 children",living wage (own estimate),6113.813,46.33
+Dallas,72,Accommodation and food services,Hispanic,2832.5,"2 adults (both working), 2 children",1x poverty threshold,1869.917,151.477
+Dallas,72,Accommodation and food services,Hispanic,2832.5,"2 adults (both working), 2 children",2x poverty threshold,3739.833,75.739
+Dallas,72,Accommodation and food services,Hispanic,2832.5,"2 adults (both working), 2 children",living wage (own estimate),4220.053,67.12
+Dallas,72,Accommodation and food services,Not Hispanic,3208.75,1 adult,1x poverty threshold,1733.275,185.126
+Dallas,72,Accommodation and food services,Not Hispanic,3208.75,1 adult,2x poverty threshold,3466.549,92.563
+Dallas,72,Accommodation and food services,Not Hispanic,3208.75,1 adult,living wage (own estimate),3824.488,83.9
+Dallas,72,Accommodation and food services,Not Hispanic,3208.75,"1 adult, 2 children",1x poverty threshold,3105.109,103.338
+Dallas,72,Accommodation and food services,Not Hispanic,3208.75,"1 adult, 2 children",2x poverty threshold,6210.218,51.669
+Dallas,72,Accommodation and food services,Not Hispanic,3208.75,"1 adult, 2 children",living wage (own estimate),7649.754,41.946
+Dallas,72,Accommodation and food services,Not Hispanic,3208.75,"2 adults (1 working), 2 children",1x poverty threshold,3739.833,85.799
+Dallas,72,Accommodation and food services,Not Hispanic,3208.75,"2 adults (1 working), 2 children",2x poverty threshold,7479.667,42.9
+Dallas,72,Accommodation and food services,Not Hispanic,3208.75,"2 adults (1 working), 2 children",living wage (own estimate),6113.813,52.484
+Dallas,72,Accommodation and food services,Not Hispanic,3208.75,"2 adults (both working), 2 children",1x poverty threshold,1869.917,171.599
+Dallas,72,Accommodation and food services,Not Hispanic,3208.75,"2 adults (both working), 2 children",2x poverty threshold,3739.833,85.799
+Dallas,72,Accommodation and food services,Not Hispanic,3208.75,"2 adults (both working), 2 children",living wage (own estimate),4220.053,76.036
+Tarrant,72,Accommodation and food services,Hispanic,2504.0,1 adult,1x poverty threshold,1733.275,144.466
+Tarrant,72,Accommodation and food services,Hispanic,2504.0,1 adult,2x poverty threshold,3466.549,72.233
+Tarrant,72,Accommodation and food services,Hispanic,2504.0,1 adult,living wage (own estimate),3742.399,66.909
+Tarrant,72,Accommodation and food services,Hispanic,2504.0,"1 adult, 2 children",1x poverty threshold,3105.109,80.641
+Tarrant,72,Accommodation and food services,Hispanic,2504.0,"1 adult, 2 children",2x poverty threshold,6210.218,40.321
+Tarrant,72,Accommodation and food services,Hispanic,2504.0,"1 adult, 2 children",living wage (own estimate),7568.051,33.086
+Tarrant,72,Accommodation and food services,Hispanic,2504.0,"2 adults (1 working), 2 children",1x poverty threshold,3739.833,66.955
+Tarrant,72,Accommodation and food services,Hispanic,2504.0,"2 adults (1 working), 2 children",2x poverty threshold,7479.667,33.477
+Tarrant,72,Accommodation and food services,Hispanic,2504.0,"2 adults (1 working), 2 children",living wage (own estimate),5976.576,41.897
+Tarrant,72,Accommodation and food services,Hispanic,2504.0,"2 adults (both working), 2 children",1x poverty threshold,1869.917,133.91
+Tarrant,72,Accommodation and food services,Hispanic,2504.0,"2 adults (both working), 2 children",2x poverty threshold,3739.833,66.955
+Tarrant,72,Accommodation and food services,Hispanic,2504.0,"2 adults (both working), 2 children",living wage (own estimate),4179.201,59.916
+Tarrant,72,Accommodation and food services,Not Hispanic,2738.5,1 adult,1x poverty threshold,1733.275,157.996
+Tarrant,72,Accommodation and food services,Not Hispanic,2738.5,1 adult,2x poverty threshold,3466.549,78.998
+Tarrant,72,Accommodation and food services,Not Hispanic,2738.5,1 adult,living wage (own estimate),3742.399,73.175
+Tarrant,72,Accommodation and food services,Not Hispanic,2738.5,"1 adult, 2 children",1x poverty threshold,3105.109,88.193
+Tarrant,72,Accommodation and food services,Not Hispanic,2738.5,"1 adult, 2 children",2x poverty threshold,6210.218,44.097
+Tarrant,72,Accommodation and food services,Not Hispanic,2738.5,"1 adult, 2 children",living wage (own estimate),7568.051,36.185
+Tarrant,72,Accommodation and food services,Not Hispanic,2738.5,"2 adults (1 working), 2 children",1x poverty threshold,3739.833,73.225
+Tarrant,72,Accommodation and food services,Not Hispanic,2738.5,"2 adults (1 working), 2 children",2x poverty threshold,7479.667,36.613
+Tarrant,72,Accommodation and food services,Not Hispanic,2738.5,"2 adults (1 working), 2 children",living wage (own estimate),5976.576,45.821
+Tarrant,72,Accommodation and food services,Not Hispanic,2738.5,"2 adults (both working), 2 children",1x poverty threshold,1869.917,146.45
+Tarrant,72,Accommodation and food services,Not Hispanic,2738.5,"2 adults (both working), 2 children",2x poverty threshold,3739.833,73.225
+Tarrant,72,Accommodation and food services,Not Hispanic,2738.5,"2 adults (both working), 2 children",living wage (own estimate),4179.201,65.527
+Bexar,72,Accommodation and food services,Hispanic,2583.75,1 adult,1x poverty threshold,1602.732,161.209
+Bexar,72,Accommodation and food services,Hispanic,2583.75,1 adult,2x poverty threshold,3205.465,80.605
+Bexar,72,Accommodation and food services,Hispanic,2583.75,1 adult,living wage (own estimate),3171.818,81.46
+Bexar,72,Accommodation and food services,Hispanic,2583.75,"1 adult, 2 children",1x poverty threshold,2871.247,89.987
+Bexar,72,Accommodation and food services,Hispanic,2583.75,"1 adult, 2 children",2x poverty threshold,5742.494,44.994
+Bexar,72,Accommodation and food services,Hispanic,2583.75,"1 adult, 2 children",living wage (own estimate),6781.568,38.1
+Bexar,72,Accommodation and food services,Hispanic,2583.75,"2 adults (1 working), 2 children",1x poverty threshold,3458.167,74.714
+Bexar,72,Accommodation and food services,Hispanic,2583.75,"2 adults (1 working), 2 children",2x poverty threshold,6916.333,37.357
+Bexar,72,Accommodation and food services,Hispanic,2583.75,"2 adults (1 working), 2 children",living wage (own estimate),5104.255,50.62
+Bexar,72,Accommodation and food services,Hispanic,2583.75,"2 adults (both working), 2 children",1x poverty threshold,1729.083,149.429
+Bexar,72,Accommodation and food services,Hispanic,2583.75,"2 adults (both working), 2 children",2x poverty threshold,3458.167,74.714
+Bexar,72,Accommodation and food services,Hispanic,2583.75,"2 adults (both working), 2 children",living wage (own estimate),3751.863,68.866
+Bexar,72,Accommodation and food services,Not Hispanic,2885.5,1 adult,1x poverty threshold,1602.732,180.036
+Bexar,72,Accommodation and food services,Not Hispanic,2885.5,1 adult,2x poverty threshold,3205.465,90.018
+Bexar,72,Accommodation and food services,Not Hispanic,2885.5,1 adult,living wage (own estimate),3171.818,90.973
+Bexar,72,Accommodation and food services,Not Hispanic,2885.5,"1 adult, 2 children",1x poverty threshold,2871.247,100.496
+Bexar,72,Accommodation and food services,Not Hispanic,2885.5,"1 adult, 2 children",2x poverty threshold,5742.494,50.248
+Bexar,72,Accommodation and food services,Not Hispanic,2885.5,"1 adult, 2 children",living wage (own estimate),6781.568,42.549
+Bexar,72,Accommodation and food services,Not Hispanic,2885.5,"2 adults (1 working), 2 children",1x poverty threshold,3458.167,83.44
+Bexar,72,Accommodation and food services,Not Hispanic,2885.5,"2 adults (1 working), 2 children",2x poverty threshold,6916.333,41.72
+Bexar,72,Accommodation and food services,Not Hispanic,2885.5,"2 adults (1 working), 2 children",living wage (own estimate),5104.255,56.531
+Bexar,72,Accommodation and food services,Not Hispanic,2885.5,"2 adults (both working), 2 children",1x poverty threshold,1729.083,166.88
+Bexar,72,Accommodation and food services,Not Hispanic,2885.5,"2 adults (both working), 2 children",2x poverty threshold,3458.167,83.44
+Bexar,72,Accommodation and food services,Not Hispanic,2885.5,"2 adults (both working), 2 children",living wage (own estimate),3751.863,76.908
+Travis,72,Accommodation and food services,Hispanic,3019.75,1 adult,1x poverty threshold,1813.917,166.477
+Travis,72,Accommodation and food services,Hispanic,3019.75,1 adult,2x poverty threshold,3627.834,83.238
+Travis,72,Accommodation and food services,Hispanic,3019.75,1 adult,living wage (own estimate),3670.205,82.277
+Travis,72,Accommodation and food services,Hispanic,3019.75,"1 adult, 2 children",1x poverty threshold,3249.578,92.927
+Travis,72,Accommodation and food services,Hispanic,3019.75,"1 adult, 2 children",2x poverty threshold,6499.156,46.464
+Travis,72,Accommodation and food services,Hispanic,3019.75,"1 adult, 2 children",living wage (own estimate),7833.64,38.548
+Travis,72,Accommodation and food services,Hispanic,3019.75,"2 adults (1 working), 2 children",1x poverty threshold,3913.833,77.156
+Travis,72,Accommodation and food services,Hispanic,3019.75,"2 adults (1 working), 2 children",2x poverty threshold,7827.667,38.578
+Travis,72,Accommodation and food services,Hispanic,3019.75,"2 adults (1 working), 2 children",living wage (own estimate),5824.421,51.846
+Travis,72,Accommodation and food services,Hispanic,3019.75,"2 adults (both working), 2 children",1x poverty threshold,1956.917,154.312
+Travis,72,Accommodation and food services,Hispanic,3019.75,"2 adults (both working), 2 children",2x poverty threshold,3913.833,77.156
+Travis,72,Accommodation and food services,Hispanic,3019.75,"2 adults (both working), 2 children",living wage (own estimate),4277.899,70.59
+Travis,72,Accommodation and food services,Not Hispanic,3306.75,1 adult,1x poverty threshold,1813.917,182.299
+Travis,72,Accommodation and food services,Not Hispanic,3306.75,1 adult,2x poverty threshold,3627.834,91.149
+Travis,72,Accommodation and food services,Not Hispanic,3306.75,1 adult,living wage (own estimate),3670.205,90.097
+Travis,72,Accommodation and food services,Not Hispanic,3306.75,"1 adult, 2 children",1x poverty threshold,3249.578,101.759
+Travis,72,Accommodation and food services,Not Hispanic,3306.75,"1 adult, 2 children",2x poverty threshold,6499.156,50.88
+Travis,72,Accommodation and food services,Not Hispanic,3306.75,"1 adult, 2 children",living wage (own estimate),7833.64,42.212
+Travis,72,Accommodation and food services,Not Hispanic,3306.75,"2 adults (1 working), 2 children",1x poverty threshold,3913.833,84.489
+Travis,72,Accommodation and food services,Not Hispanic,3306.75,"2 adults (1 working), 2 children",2x poverty threshold,7827.667,42.244
+Travis,72,Accommodation and food services,Not Hispanic,3306.75,"2 adults (1 working), 2 children",living wage (own estimate),5824.421,56.774
+Travis,72,Accommodation and food services,Not Hispanic,3306.75,"2 adults (both working), 2 children",1x poverty threshold,1956.917,168.978
+Travis,72,Accommodation and food services,Not Hispanic,3306.75,"2 adults (both working), 2 children",2x poverty threshold,3913.833,84.489
+Travis,72,Accommodation and food services,Not Hispanic,3306.75,"2 adults (both working), 2 children",living wage (own estimate),4277.899,77.298
+Collin,72,Accommodation and food services,Hispanic,2669.25,1 adult,1x poverty threshold,1733.275,154.0
+Collin,72,Accommodation and food services,Hispanic,2669.25,1 adult,2x poverty threshold,3466.549,77.0
+Collin,72,Accommodation and food services,Hispanic,2669.25,1 adult,living wage (own estimate),4238.707,62.973
+Collin,72,Accommodation and food services,Hispanic,2669.25,"1 adult, 2 children",1x poverty threshold,3105.109,85.963
+Collin,72,Accommodation and food services,Hispanic,2669.25,"1 adult, 2 children",2x poverty threshold,6210.218,42.982
+Collin,72,Accommodation and food services,Hispanic,2669.25,"1 adult, 2 children",living wage (own estimate),8412.119,31.731
+Collin,72,Accommodation and food services,Hispanic,2669.25,"2 adults (1 working), 2 children",1x poverty threshold,3739.833,71.374
+Collin,72,Accommodation and food services,Hispanic,2669.25,"2 adults (1 working), 2 children",2x poverty threshold,7479.667,35.687
+Collin,72,Accommodation and food services,Hispanic,2669.25,"2 adults (1 working), 2 children",living wage (own estimate),6619.411,40.325
+Collin,72,Accommodation and food services,Hispanic,2669.25,"2 adults (both working), 2 children",1x poverty threshold,1869.917,142.747
+Collin,72,Accommodation and food services,Hispanic,2669.25,"2 adults (both working), 2 children",2x poverty threshold,3739.833,71.374
+Collin,72,Accommodation and food services,Hispanic,2669.25,"2 adults (both working), 2 children",living wage (own estimate),4577.602,58.311
+Collin,72,Accommodation and food services,Not Hispanic,2906.25,1 adult,1x poverty threshold,1733.275,167.674
+Collin,72,Accommodation and food services,Not Hispanic,2906.25,1 adult,2x poverty threshold,3466.549,83.837
+Collin,72,Accommodation and food services,Not Hispanic,2906.25,1 adult,living wage (own estimate),4238.707,68.565
+Collin,72,Accommodation and food services,Not Hispanic,2906.25,"1 adult, 2 children",1x poverty threshold,3105.109,93.596
+Collin,72,Accommodation and food services,Not Hispanic,2906.25,"1 adult, 2 children",2x poverty threshold,6210.218,46.798
+Collin,72,Accommodation and food services,Not Hispanic,2906.25,"1 adult, 2 children",living wage (own estimate),8412.119,34.548
+Collin,72,Accommodation and food services,Not Hispanic,2906.25,"2 adults (1 working), 2 children",1x poverty threshold,3739.833,77.711
+Collin,72,Accommodation and food services,Not Hispanic,2906.25,"2 adults (1 working), 2 children",2x poverty threshold,7479.667,38.855
+Collin,72,Accommodation and food services,Not Hispanic,2906.25,"2 adults (1 working), 2 children",living wage (own estimate),6619.411,43.905
+Collin,72,Accommodation and food services,Not Hispanic,2906.25,"2 adults (both working), 2 children",1x poverty threshold,1869.917,155.421
+Collin,72,Accommodation and food services,Not Hispanic,2906.25,"2 adults (both working), 2 children",2x poverty threshold,3739.833,77.711
+Collin,72,Accommodation and food services,Not Hispanic,2906.25,"2 adults (both working), 2 children",living wage (own estimate),4577.602,63.488
+Denton,72,Accommodation and food services,Hispanic,2384.5,1 adult,1x poverty threshold,1733.275,137.572
+Denton,72,Accommodation and food services,Hispanic,2384.5,1 adult,2x poverty threshold,3466.549,68.786
+Denton,72,Accommodation and food services,Hispanic,2384.5,1 adult,living wage (own estimate),4012.042,59.434
+Denton,72,Accommodation and food services,Hispanic,2384.5,"1 adult, 2 children",1x poverty threshold,3105.109,76.793
+Denton,72,Accommodation and food services,Hispanic,2384.5,"1 adult, 2 children",2x poverty threshold,6210.218,38.396
+Denton,72,Accommodation and food services,Hispanic,2384.5,"1 adult, 2 children",living wage (own estimate),8096.123,29.452
+Denton,72,Accommodation and food services,Hispanic,2384.5,"2 adults (1 working), 2 children",1x poverty threshold,3739.833,63.76
+Denton,72,Accommodation and food services,Hispanic,2384.5,"2 adults (1 working), 2 children",2x poverty threshold,7479.667,31.88
+Denton,72,Accommodation and food services,Hispanic,2384.5,"2 adults (1 working), 2 children",living wage (own estimate),6342.743,37.594
+Denton,72,Accommodation and food services,Hispanic,2384.5,"2 adults (both working), 2 children",1x poverty threshold,1869.917,127.519
+Denton,72,Accommodation and food services,Hispanic,2384.5,"2 adults (both working), 2 children",2x poverty threshold,3739.833,63.76
+Denton,72,Accommodation and food services,Hispanic,2384.5,"2 adults (both working), 2 children",living wage (own estimate),4439.268,53.714
+Denton,72,Accommodation and food services,Not Hispanic,2592.0,1 adult,1x poverty threshold,1733.275,149.544
+Denton,72,Accommodation and food services,Not Hispanic,2592.0,1 adult,2x poverty threshold,3466.549,74.772
+Denton,72,Accommodation and food services,Not Hispanic,2592.0,1 adult,living wage (own estimate),4012.042,64.605
+Denton,72,Accommodation and food services,Not Hispanic,2592.0,"1 adult, 2 children",1x poverty threshold,3105.109,83.475
+Denton,72,Accommodation and food services,Not Hispanic,2592.0,"1 adult, 2 children",2x poverty threshold,6210.218,41.738
+Denton,72,Accommodation and food services,Not Hispanic,2592.0,"1 adult, 2 children",living wage (own estimate),8096.123,32.015
+Denton,72,Accommodation and food services,Not Hispanic,2592.0,"2 adults (1 working), 2 children",1x poverty threshold,3739.833,69.308
+Denton,72,Accommodation and food services,Not Hispanic,2592.0,"2 adults (1 working), 2 children",2x poverty threshold,7479.667,34.654
+Denton,72,Accommodation and food services,Not Hispanic,2592.0,"2 adults (1 working), 2 children",living wage (own estimate),6342.743,40.866
+Denton,72,Accommodation and food services,Not Hispanic,2592.0,"2 adults (both working), 2 children",1x poverty threshold,1869.917,138.616
+Denton,72,Accommodation and food services,Not Hispanic,2592.0,"2 adults (both working), 2 children",2x poverty threshold,3739.833,69.308
+Denton,72,Accommodation and food services,Not Hispanic,2592.0,"2 adults (both working), 2 children",living wage (own estimate),4439.268,58.388
+Fort Bend,72,Accommodation and food services,Hispanic,2341.25,1 adult,1x poverty threshold,1625.558,144.027
+Fort Bend,72,Accommodation and food services,Hispanic,2341.25,1 adult,2x poverty threshold,3251.116,72.014
+Fort Bend,72,Accommodation and food services,Hispanic,2341.25,1 adult,living wage (own estimate),3867.118,60.542
+Fort Bend,72,Accommodation and food services,Hispanic,2341.25,"1 adult, 2 children",1x poverty threshold,2912.138,80.396
+Fort Bend,72,Accommodation and food services,Hispanic,2341.25,"1 adult, 2 children",2x poverty threshold,5824.276,40.198
+Fort Bend,72,Accommodation and food services,Hispanic,2341.25,"1 adult, 2 children",living wage (own estimate),7572.02,30.92
+Fort Bend,72,Accommodation and food services,Hispanic,2341.25,"2 adults (1 working), 2 children",1x poverty threshold,3507.417,66.751
+Fort Bend,72,Accommodation and food services,Hispanic,2341.25,"2 adults (1 working), 2 children",2x poverty threshold,7014.833,33.376
+Fort Bend,72,Accommodation and food services,Hispanic,2341.25,"2 adults (1 working), 2 children",living wage (own estimate),6165.224,37.975
+Fort Bend,72,Accommodation and food services,Hispanic,2341.25,"2 adults (both working), 2 children",1x poverty threshold,1753.708,133.503
+Fort Bend,72,Accommodation and food services,Hispanic,2341.25,"2 adults (both working), 2 children",2x poverty threshold,3507.417,66.751
+Fort Bend,72,Accommodation and food services,Hispanic,2341.25,"2 adults (both working), 2 children",living wage (own estimate),4176.874,56.053
+Fort Bend,72,Accommodation and food services,Not Hispanic,2396.5,1 adult,1x poverty threshold,1625.558,147.426
+Fort Bend,72,Accommodation and food services,Not Hispanic,2396.5,1 adult,2x poverty threshold,3251.116,73.713
+Fort Bend,72,Accommodation and food services,Not Hispanic,2396.5,1 adult,living wage (own estimate),3867.118,61.971
+Fort Bend,72,Accommodation and food services,Not Hispanic,2396.5,"1 adult, 2 children",1x poverty threshold,2912.138,82.293
+Fort Bend,72,Accommodation and food services,Not Hispanic,2396.5,"1 adult, 2 children",2x poverty threshold,5824.276,41.147
+Fort Bend,72,Accommodation and food services,Not Hispanic,2396.5,"1 adult, 2 children",living wage (own estimate),7572.02,31.649
+Fort Bend,72,Accommodation and food services,Not Hispanic,2396.5,"2 adults (1 working), 2 children",1x poverty threshold,3507.417,68.327
+Fort Bend,72,Accommodation and food services,Not Hispanic,2396.5,"2 adults (1 working), 2 children",2x poverty threshold,7014.833,34.163
+Fort Bend,72,Accommodation and food services,Not Hispanic,2396.5,"2 adults (1 working), 2 children",living wage (own estimate),6165.224,38.871
+Fort Bend,72,Accommodation and food services,Not Hispanic,2396.5,"2 adults (both working), 2 children",1x poverty threshold,1753.708,136.653
+Fort Bend,72,Accommodation and food services,Not Hispanic,2396.5,"2 adults (both working), 2 children",2x poverty threshold,3507.417,68.327
+Fort Bend,72,Accommodation and food services,Not Hispanic,2396.5,"2 adults (both working), 2 children",living wage (own estimate),4176.874,57.375
+Hidalgo,72,Accommodation and food services,Hispanic,2023.25,1 adult,1x poverty threshold,1383.669,146.224
+Hidalgo,72,Accommodation and food services,Hispanic,2023.25,1 adult,2x poverty threshold,2767.338,73.112
+Hidalgo,72,Accommodation and food services,Hispanic,2023.25,1 adult,living wage (own estimate),2879.347,70.268
+Hidalgo,72,Accommodation and food services,Hispanic,2023.25,"1 adult, 2 children",1x poverty threshold,2478.801,81.622
+Hidalgo,72,Accommodation and food services,Hispanic,2023.25,"1 adult, 2 children",2x poverty threshold,4957.602,40.811
+Hidalgo,72,Accommodation and food services,Hispanic,2023.25,"1 adult, 2 children",living wage (own estimate),6057.237,33.402
+Hidalgo,72,Accommodation and food services,Hispanic,2023.25,"2 adults (1 working), 2 children",1x poverty threshold,2985.5,67.769
+Hidalgo,72,Accommodation and food services,Hispanic,2023.25,"2 adults (1 working), 2 children",2x poverty threshold,5971.0,33.885
+Hidalgo,72,Accommodation and food services,Hispanic,2023.25,"2 adults (1 working), 2 children",living wage (own estimate),4507.094,44.89
+Hidalgo,72,Accommodation and food services,Hispanic,2023.25,"2 adults (both working), 2 children",1x poverty threshold,1492.75,135.538
+Hidalgo,72,Accommodation and food services,Hispanic,2023.25,"2 adults (both working), 2 children",2x poverty threshold,2985.5,67.769
+Hidalgo,72,Accommodation and food services,Hispanic,2023.25,"2 adults (both working), 2 children",living wage (own estimate),3389.697,59.688
+Hidalgo,72,Accommodation and food services,Not Hispanic,1915.75,1 adult,1x poverty threshold,1383.669,138.454
+Hidalgo,72,Accommodation and food services,Not Hispanic,1915.75,1 adult,2x poverty threshold,2767.338,69.227
+Hidalgo,72,Accommodation and food services,Not Hispanic,1915.75,1 adult,living wage (own estimate),2879.347,66.534
+Hidalgo,72,Accommodation and food services,Not Hispanic,1915.75,"1 adult, 2 children",1x poverty threshold,2478.801,77.285
+Hidalgo,72,Accommodation and food services,Not Hispanic,1915.75,"1 adult, 2 children",2x poverty threshold,4957.602,38.643
+Hidalgo,72,Accommodation and food services,Not Hispanic,1915.75,"1 adult, 2 children",living wage (own estimate),6057.237,31.627
+Hidalgo,72,Accommodation and food services,Not Hispanic,1915.75,"2 adults (1 working), 2 children",1x poverty threshold,2985.5,64.168
+Hidalgo,72,Accommodation and food services,Not Hispanic,1915.75,"2 adults (1 working), 2 children",2x poverty threshold,5971.0,32.084
+Hidalgo,72,Accommodation and food services,Not Hispanic,1915.75,"2 adults (1 working), 2 children",living wage (own estimate),4507.094,42.505
+Hidalgo,72,Accommodation and food services,Not Hispanic,1915.75,"2 adults (both working), 2 children",1x poverty threshold,1492.75,128.337
+Hidalgo,72,Accommodation and food services,Not Hispanic,1915.75,"2 adults (both working), 2 children",2x poverty threshold,2985.5,64.168
+Hidalgo,72,Accommodation and food services,Not Hispanic,1915.75,"2 adults (both working), 2 children",living wage (own estimate),3389.697,56.517
+Montgomery,72,Accommodation and food services,Hispanic,2430.25,1 adult,1x poverty threshold,1625.558,149.503
+Montgomery,72,Accommodation and food services,Hispanic,2430.25,1 adult,2x poverty threshold,3251.116,74.751
+Montgomery,72,Accommodation and food services,Hispanic,2430.25,1 adult,living wage (own estimate),3629.584,66.957
+Montgomery,72,Accommodation and food services,Hispanic,2430.25,"1 adult, 2 children",1x poverty threshold,2912.138,83.452
+Montgomery,72,Accommodation and food services,Hispanic,2430.25,"1 adult, 2 children",2x poverty threshold,5824.276,41.726
+Montgomery,72,Accommodation and food services,Hispanic,2430.25,"1 adult, 2 children",living wage (own estimate),7280.112,33.382
+Montgomery,72,Accommodation and food services,Hispanic,2430.25,"2 adults (1 working), 2 children",1x poverty threshold,3507.417,69.289
+Montgomery,72,Accommodation and food services,Hispanic,2430.25,"2 adults (1 working), 2 children",2x poverty threshold,7014.833,34.644
+Montgomery,72,Accommodation and food services,Hispanic,2430.25,"2 adults (1 working), 2 children",living wage (own estimate),5818.161,41.77
+Montgomery,72,Accommodation and food services,Hispanic,2430.25,"2 adults (both working), 2 children",1x poverty threshold,1753.708,138.578
+Montgomery,72,Accommodation and food services,Hispanic,2430.25,"2 adults (both working), 2 children",2x poverty threshold,3507.417,69.289
+Montgomery,72,Accommodation and food services,Hispanic,2430.25,"2 adults (both working), 2 children",living wage (own estimate),4030.92,60.29
+Montgomery,72,Accommodation and food services,Not Hispanic,2425.5,1 adult,1x poverty threshold,1625.558,149.21
+Montgomery,72,Accommodation and food services,Not Hispanic,2425.5,1 adult,2x poverty threshold,3251.116,74.605
+Montgomery,72,Accommodation and food services,Not Hispanic,2425.5,1 adult,living wage (own estimate),3629.584,66.826
+Montgomery,72,Accommodation and food services,Not Hispanic,2425.5,"1 adult, 2 children",1x poverty threshold,2912.138,83.289
+Montgomery,72,Accommodation and food services,Not Hispanic,2425.5,"1 adult, 2 children",2x poverty threshold,5824.276,41.645
+Montgomery,72,Accommodation and food services,Not Hispanic,2425.5,"1 adult, 2 children",living wage (own estimate),7280.112,33.317
+Montgomery,72,Accommodation and food services,Not Hispanic,2425.5,"2 adults (1 working), 2 children",1x poverty threshold,3507.417,69.153
+Montgomery,72,Accommodation and food services,Not Hispanic,2425.5,"2 adults (1 working), 2 children",2x poverty threshold,7014.833,34.577
+Montgomery,72,Accommodation and food services,Not Hispanic,2425.5,"2 adults (1 working), 2 children",living wage (own estimate),5818.161,41.688
+Montgomery,72,Accommodation and food services,Not Hispanic,2425.5,"2 adults (both working), 2 children",1x poverty threshold,1753.708,138.307
+Montgomery,72,Accommodation and food services,Not Hispanic,2425.5,"2 adults (both working), 2 children",2x poverty threshold,3507.417,69.153
+Montgomery,72,Accommodation and food services,Not Hispanic,2425.5,"2 adults (both working), 2 children",living wage (own estimate),4030.92,60.172
+Williamson,72,Accommodation and food services,Hispanic,2519.75,1 adult,1x poverty threshold,1813.917,138.912
+Williamson,72,Accommodation and food services,Hispanic,2519.75,1 adult,2x poverty threshold,3627.834,69.456
+Williamson,72,Accommodation and food services,Hispanic,2519.75,1 adult,living wage (own estimate),3643.561,69.156
+Williamson,72,Accommodation and food services,Hispanic,2519.75,"1 adult, 2 children",1x poverty threshold,3249.578,77.541
+Williamson,72,Accommodation and food services,Hispanic,2519.75,"1 adult, 2 children",2x poverty threshold,6499.156,38.77
+Williamson,72,Accommodation and food services,Hispanic,2519.75,"1 adult, 2 children",living wage (own estimate),7421.403,33.952
+Williamson,72,Accommodation and food services,Hispanic,2519.75,"2 adults (1 working), 2 children",1x poverty threshold,3913.833,64.381
+Williamson,72,Accommodation and food services,Hispanic,2519.75,"2 adults (1 working), 2 children",2x poverty threshold,7827.667,32.19
+Williamson,72,Accommodation and food services,Hispanic,2519.75,"2 adults (1 working), 2 children",living wage (own estimate),5779.052,43.601
+Williamson,72,Accommodation and food services,Hispanic,2519.75,"2 adults (both working), 2 children",1x poverty threshold,1956.917,128.761
+Williamson,72,Accommodation and food services,Hispanic,2519.75,"2 adults (both working), 2 children",2x poverty threshold,3913.833,64.381
+Williamson,72,Accommodation and food services,Hispanic,2519.75,"2 adults (both working), 2 children",living wage (own estimate),4071.78,61.883
+Williamson,72,Accommodation and food services,Not Hispanic,2603.0,1 adult,1x poverty threshold,1813.917,143.502
+Williamson,72,Accommodation and food services,Not Hispanic,2603.0,1 adult,2x poverty threshold,3627.834,71.751
+Williamson,72,Accommodation and food services,Not Hispanic,2603.0,1 adult,living wage (own estimate),3643.561,71.441
+Williamson,72,Accommodation and food services,Not Hispanic,2603.0,"1 adult, 2 children",1x poverty threshold,3249.578,80.103
+Williamson,72,Accommodation and food services,Not Hispanic,2603.0,"1 adult, 2 children",2x poverty threshold,6499.156,40.051
+Williamson,72,Accommodation and food services,Not Hispanic,2603.0,"1 adult, 2 children",living wage (own estimate),7421.403,35.074
+Williamson,72,Accommodation and food services,Not Hispanic,2603.0,"2 adults (1 working), 2 children",1x poverty threshold,3913.833,66.508
+Williamson,72,Accommodation and food services,Not Hispanic,2603.0,"2 adults (1 working), 2 children",2x poverty threshold,7827.667,33.254
+Williamson,72,Accommodation and food services,Not Hispanic,2603.0,"2 adults (1 working), 2 children",living wage (own estimate),5779.052,45.042
+Williamson,72,Accommodation and food services,Not Hispanic,2603.0,"2 adults (both working), 2 children",1x poverty threshold,1956.917,133.015
+Williamson,72,Accommodation and food services,Not Hispanic,2603.0,"2 adults (both working), 2 children",2x poverty threshold,3913.833,66.508
+Williamson,72,Accommodation and food services,Not Hispanic,2603.0,"2 adults (both working), 2 children",living wage (own estimate),4071.78,63.928
+Webb,72,Accommodation and food services,Hispanic,1980.75,1 adult,1x poverty threshold,1407.228,140.755
+Webb,72,Accommodation and food services,Hispanic,1980.75,1 adult,2x poverty threshold,2814.457,70.378
+Webb,72,Accommodation and food services,Hispanic,1980.75,1 adult,living wage (own estimate),3021.227,65.561
+Webb,72,Accommodation and food services,Hispanic,1980.75,"1 adult, 2 children",1x poverty threshold,2521.007,78.57
+Webb,72,Accommodation and food services,Hispanic,1980.75,"1 adult, 2 children",2x poverty threshold,5042.014,39.285
+Webb,72,Accommodation and food services,Hispanic,1980.75,"1 adult, 2 children",living wage (own estimate),5996.669,33.031
+Webb,72,Accommodation and food services,Hispanic,1980.75,"2 adults (1 working), 2 children",1x poverty threshold,3036.333,65.235
+Webb,72,Accommodation and food services,Hispanic,1980.75,"2 adults (1 working), 2 children",2x poverty threshold,6072.667,32.617
+Webb,72,Accommodation and food services,Hispanic,1980.75,"2 adults (1 working), 2 children",living wage (own estimate),4671.884,42.397
+Webb,72,Accommodation and food services,Hispanic,1980.75,"2 adults (both working), 2 children",1x poverty threshold,1518.167,130.47
+Webb,72,Accommodation and food services,Hispanic,1980.75,"2 adults (both working), 2 children",2x poverty threshold,3036.333,65.235
+Webb,72,Accommodation and food services,Hispanic,1980.75,"2 adults (both working), 2 children",living wage (own estimate),3359.413,58.961
+Webb,72,Accommodation and food services,Not Hispanic,1837.5,1 adult,1x poverty threshold,1407.228,130.576
+Webb,72,Accommodation and food services,Not Hispanic,1837.5,1 adult,2x poverty threshold,2814.457,65.288
+Webb,72,Accommodation and food services,Not Hispanic,1837.5,1 adult,living wage (own estimate),3021.227,60.82
+Webb,72,Accommodation and food services,Not Hispanic,1837.5,"1 adult, 2 children",1x poverty threshold,2521.007,72.888
+Webb,72,Accommodation and food services,Not Hispanic,1837.5,"1 adult, 2 children",2x poverty threshold,5042.014,36.444
+Webb,72,Accommodation and food services,Not Hispanic,1837.5,"1 adult, 2 children",living wage (own estimate),5996.669,30.642
+Webb,72,Accommodation and food services,Not Hispanic,1837.5,"2 adults (1 working), 2 children",1x poverty threshold,3036.333,60.517
+Webb,72,Accommodation and food services,Not Hispanic,1837.5,"2 adults (1 working), 2 children",2x poverty threshold,6072.667,30.259
+Webb,72,Accommodation and food services,Not Hispanic,1837.5,"2 adults (1 working), 2 children",living wage (own estimate),4671.884,39.331
+Webb,72,Accommodation and food services,Not Hispanic,1837.5,"2 adults (both working), 2 children",1x poverty threshold,1518.167,121.034
+Webb,72,Accommodation and food services,Not Hispanic,1837.5,"2 adults (both working), 2 children",2x poverty threshold,3036.333,60.517
+Webb,72,Accommodation and food services,Not Hispanic,1837.5,"2 adults (both working), 2 children",living wage (own estimate),3359.413,54.697
+Cameron,72,Accommodation and food services,Hispanic,1956.0,1 adult,1x poverty threshold,1349.45,144.948
+Cameron,72,Accommodation and food services,Hispanic,1956.0,1 adult,2x poverty threshold,2698.9,72.474
+Cameron,72,Accommodation and food services,Hispanic,1956.0,1 adult,living wage (own estimate),2793.473,70.02
+Cameron,72,Accommodation and food services,Hispanic,1956.0,"1 adult, 2 children",1x poverty threshold,2417.499,80.91
+Cameron,72,Accommodation and food services,Hispanic,1956.0,"1 adult, 2 children",2x poverty threshold,4834.998,40.455
+Cameron,72,Accommodation and food services,Hispanic,1956.0,"1 adult, 2 children",living wage (own estimate),6332.284,30.889
+Cameron,72,Accommodation and food services,Hispanic,1956.0,"2 adults (1 working), 2 children",1x poverty threshold,2911.667,67.178
+Cameron,72,Accommodation and food services,Hispanic,1956.0,"2 adults (1 working), 2 children",2x poverty threshold,5823.333,33.589
+Cameron,72,Accommodation and food services,Hispanic,1956.0,"2 adults (1 working), 2 children",living wage (own estimate),4485.883,43.603
+Cameron,72,Accommodation and food services,Hispanic,1956.0,"2 adults (both working), 2 children",1x poverty threshold,1455.833,134.356
+Cameron,72,Accommodation and food services,Hispanic,1956.0,"2 adults (both working), 2 children",2x poverty threshold,2911.667,67.178
+Cameron,72,Accommodation and food services,Hispanic,1956.0,"2 adults (both working), 2 children",living wage (own estimate),3527.221,55.454
+Cameron,72,Accommodation and food services,Not Hispanic,1934.5,1 adult,1x poverty threshold,1349.45,143.355
+Cameron,72,Accommodation and food services,Not Hispanic,1934.5,1 adult,2x poverty threshold,2698.9,71.677
+Cameron,72,Accommodation and food services,Not Hispanic,1934.5,1 adult,living wage (own estimate),2793.473,69.251
+Cameron,72,Accommodation and food services,Not Hispanic,1934.5,"1 adult, 2 children",1x poverty threshold,2417.499,80.021
+Cameron,72,Accommodation and food services,Not Hispanic,1934.5,"1 adult, 2 children",2x poverty threshold,4834.998,40.01
+Cameron,72,Accommodation and food services,Not Hispanic,1934.5,"1 adult, 2 children",living wage (own estimate),6332.284,30.55
+Cameron,72,Accommodation and food services,Not Hispanic,1934.5,"2 adults (1 working), 2 children",1x poverty threshold,2911.667,66.44
+Cameron,72,Accommodation and food services,Not Hispanic,1934.5,"2 adults (1 working), 2 children",2x poverty threshold,5823.333,33.22
+Cameron,72,Accommodation and food services,Not Hispanic,1934.5,"2 adults (1 working), 2 children",living wage (own estimate),4485.883,43.124
+Cameron,72,Accommodation and food services,Not Hispanic,1934.5,"2 adults (both working), 2 children",1x poverty threshold,1455.833,132.879
+Cameron,72,Accommodation and food services,Not Hispanic,1934.5,"2 adults (both working), 2 children",2x poverty threshold,2911.667,66.44
+Cameron,72,Accommodation and food services,Not Hispanic,1934.5,"2 adults (both working), 2 children",living wage (own estimate),3527.221,54.845

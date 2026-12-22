@@ -51,9 +51,9 @@ def gap_table(d: pd.DataFrame) -> pd.DataFrame:
     """Gap for all counties together, each county, and El Paso by industry."""
     d = d[d["AGEP"].between(18, 64)].reset_index(drop=True)
     ep = d["county"] == "El Paso"
-    samples = [("All 14 counties", "All five", d)]
+    samples = [("All 14 counties", "All industries", d)]
     samples += [("All 14 counties", n, d[d["industry"] == i]) for i, n in INDUSTRIES.items()]
-    samples += [(c, "All five", d[d["county"] == c]) for c in NAMES.values()]
+    samples += [(c, "All industries", d[d["county"] == c]) for c in NAMES.values()]
     samples += [("El Paso", n, d[ep & (d["industry"] == i)]) for i, n in INDUSTRIES.items()]
     rows = []
     for county, industry, g in samples:

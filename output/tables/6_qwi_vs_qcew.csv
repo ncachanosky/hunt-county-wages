@@ -27,6 +27,34 @@ Montgomery,31-33,Manufacturing,13905.75,13176.0,1.055,1.435
 Williamson,31-33,Manufacturing,15260.5,15723.0,0.971,1.435
 Webb,31-33,Manufacturing,1063.75,1095.0,0.971,1.435
 Cameron,31-33,Manufacturing,6400.25,6308.0,1.015,1.435
+El Paso,44-45,Retail trade,45828.0,38606.0,1.187,1.785
+Harris,44-45,Retail trade,232597.0,210476.0,1.105,1.785
+Dallas,44-45,Retail trade,165375.5,144905.0,1.141,1.785
+Tarrant,44-45,Retail trade,121042.5,107907.0,1.122,1.785
+Bexar,44-45,Retail trade,100930.75,95933.0,1.052,1.785
+Travis,44-45,Retail trade,69439.0,70272.0,0.988,1.785
+Collin,44-45,Retail trade,62561.25,58362.0,1.072,1.785
+Denton,44-45,Retail trade,38374.25,37364.0,1.027,1.785
+Fort Bend,44-45,Retail trade,34032.25,35575.0,0.957,1.785
+Hidalgo,44-45,Retail trade,39415.25,37337.0,1.056,1.785
+Montgomery,44-45,Retail trade,29208.75,29214.0,1.0,1.785
+Williamson,44-45,Retail trade,30542.0,29320.0,1.042,1.785
+Webb,44-45,Retail trade,11175.25,12373.0,0.903,1.785
+Cameron,44-45,Retail trade,16659.5,17802.0,0.936,1.785
+El Paso,48-49,Transportation and warehousing,23388.5,18901.0,1.237,2.361
+Harris,48-49,Transportation and warehousing,134409.5,133733.0,1.005,2.361
+Dallas,48-49,Transportation and warehousing,105650.5,114948.0,0.919,2.361
+Tarrant,48-49,Transportation and warehousing,103682.75,87218.0,1.189,2.361
+Bexar,48-49,Transportation and warehousing,33822.75,32651.0,1.036,2.361
+Travis,48-49,Transportation and warehousing,20272.25,19650.0,1.032,2.361
+Collin,48-49,Transportation and warehousing,7844.5,7940.0,0.988,2.361
+Denton,48-49,Transportation and warehousing,21409.75,19188.0,1.116,2.361
+Fort Bend,48-49,Transportation and warehousing,13319.5,10824.0,1.231,2.361
+Hidalgo,48-49,Transportation and warehousing,8620.0,8474.0,1.017,2.361
+Montgomery,48-49,Transportation and warehousing,7277.25,6871.0,1.059,2.361
+Williamson,48-49,Transportation and warehousing,4257.25,3841.0,1.108,2.361
+Webb,48-49,Transportation and warehousing,17842.0,17852.0,0.999,2.361
+Cameron,48-49,Transportation and warehousing,4123.5,4317.0,0.955,2.361
 El Paso,54,"Professional, scientific and technical services",15697.5,12895.0,1.217,10.577
 Harris,54,"Professional, scientific and technical services",244140.5,217731.0,1.121,10.577
 Dallas,54,"Professional, scientific and technical services",219119.0,193317.0,1.133,10.577
@@ -41,6 +69,20 @@ Montgomery,54,"Professional, scientific and technical services",18283.5,16009.0,
 Williamson,54,"Professional, scientific and technical services",23196.25,20364.0,1.139,10.577
 Webb,54,"Professional, scientific and technical services",3203.75,3068.0,1.044,10.577
 Cameron,54,"Professional, scientific and technical services",5634.75,6561.0,0.859,10.577
+El Paso,56,"Administrative, support and waste services",28026.0,24599.0,1.139,8.614
+Harris,56,"Administrative, support and waste services",194066.75,184214.0,1.053,8.614
+Dallas,56,"Administrative, support and waste services",182472.0,162231.0,1.125,8.614
+Tarrant,56,"Administrative, support and waste services",75491.25,67990.0,1.11,8.614
+Bexar,56,"Administrative, support and waste services",62126.0,56827.0,1.093,8.614
+Travis,56,"Administrative, support and waste services",71264.5,65817.0,1.083,8.614
+Collin,56,"Administrative, support and waste services",33038.0,29227.0,1.13,8.614
+Denton,56,"Administrative, support and waste services",19925.0,19719.0,1.01,8.614
+Fort Bend,56,"Administrative, support and waste services",14646.5,14043.0,1.043,8.614
+Hidalgo,56,"Administrative, support and waste services",14587.75,12942.0,1.127,8.614
+Montgomery,56,"Administrative, support and waste services",13915.0,10996.0,1.265,8.614
+Williamson,56,"Administrative, support and waste services",14586.0,12201.0,1.195,8.614
+Webb,56,"Administrative, support and waste services",6876.75,5813.0,1.183,8.614
+Cameron,56,"Administrative, support and waste services",8803.0,8775.0,1.003,8.614
 El Paso,61,Educational services,4120.0,3889.0,1.059,4.391
 Harris,61,Educational services,54502.5,51516.0,1.058,4.391
 Dallas,61,Educational services,31564.75,28199.0,1.119,4.391
@@ -69,3 +111,17 @@ Montgomery,62,Health care and social assistance,28610.0,28364.0,1.009,2.081
 Williamson,62,Health care and social assistance,26973.75,25518.0,1.057,2.081
 Webb,62,Health care and social assistance,18005.25,18140.0,0.993,2.081
 Cameron,62,Health care and social assistance,44165.25,44434.0,0.994,2.081
+El Paso,72,Accommodation and food services,43349.75,38782.0,1.118,1.206
+Harris,72,Accommodation and food services,229437.25,227023.0,1.011,1.206
+Dallas,72,Accommodation and food services,142473.75,143782.0,0.991,1.206
+Tarrant,72,Accommodation and food services,111115.0,103893.0,1.07,1.206
+Bexar,72,Accommodation and food services,109445.5,106720.0,1.026,1.206
+Travis,72,Accommodation and food services,83348.0,86049.0,0.969,1.206
+Collin,72,Accommodation and food services,54231.25,52211.0,1.039,1.206
+Denton,72,Accommodation and food services,35586.75,34870.0,1.021,1.206
+Fort Bend,72,Accommodation and food services,25075.25,26700.0,0.939,1.206
+Hidalgo,72,Accommodation and food services,27522.25,28500.0,0.966,1.206
+Montgomery,72,Accommodation and food services,27820.25,27962.0,0.995,1.206
+Williamson,72,Accommodation and food services,27714.0,26944.0,1.029,1.206
+Webb,72,Accommodation and food services,10939.25,11256.0,0.972,1.206
+Cameron,72,Accommodation and food services,16572.0,17772.0,0.932,1.206

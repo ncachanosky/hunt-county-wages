@@ -5,7 +5,8 @@ import numpy as np
 import pandas as pd
 
 from . import thresholds
-from .config import CLEAN, CPI_2024, CPI_2025, HOURLY_RANGE, NAMES, RAW
+from .config import (CLEAN, CPI_2024, CPI_2025, HOURLY_RANGE, INDUSTRIES, NAMES,
+                     RAW, SECTOR)
 
 REPLICATES = [f"PWGTP{i}" for i in range(1, 81)]
 CONTROLS = ["SEX", "SCHL", "NATIVITY", "CIT", "ENG", "SOCP"]
@@ -25,10 +26,9 @@ def puma_to_county() -> dict:
 def industry(naicsp: pd.Series) -> pd.Series:
     """Study industry from the ACS NAICS code; empty when outside the study."""
     s = naicsp.fillna("").str.strip()
-    two = s.str[:2]
-    return pd.Series(np.select(
-        [two == "23", s.str[:1] == "3", two == "54", two == "61", two == "62"],
-        ["23", "31-33", "54", "61", "62"], ""), index=s.index)
+    # 3MS and 4MS are manufacturing and retail workers without a detailed code.
+    two = s.str[:2].replace({"3M": "31", "4M": "44"}).replace(SECTOR)
+    return two.where(two.isin(INDUSTRIES), "")
 
 
 def household_type(adults, children) -> np.ndarray:

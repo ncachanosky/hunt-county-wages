@@ -1,7 +1,7 @@
 # Hunt-county-wages
 
 Hunt Institute wage report: Hispanic and non-Hispanic earnings compared with local
-costs, by industry, in 14 Texas counties. All inputs are
+costs, in nine industries and 14 Texas counties. All inputs are
 public data from federal agencies, plus the State of Texas child care price survey.
 
 ## Run it
@@ -88,6 +88,9 @@ pay in professional services is close in both sources in most counties (El Paso 
 Collin -1%), but not in Cameron (-19%). Use QCEW for the number of jobs in
 professional services, and QWI for ethnic shares and earnings.
 
+Retail (19%) and transportation (24%) in El Paso also run well above QCEW. Few jobs in
+those industries lack a county in QCEW (about 2%), so the reason is not known.
+
 Two gaps in Collin are larger than this explains and are concentrated in one
 subsector each: scientific research (NAICS 5417) and educational support services
 (6117). The education gap is about 3,000 private jobs out of 59,000 in total.
@@ -105,6 +108,8 @@ subsector each: scientific research (NAICS 5417) and educational support service
   the household as one unit, while Census uses families and some unrelated members.
 - **Margins of error** are 90%, from the 80 ACS replicate weights.
   `use_with_caution` marks shares with under 100 workers or a margin above 10 points.
+- **Pooled wage gap.** In table 12, "All 14 counties" has no county controls, so it also
+  reflects Hispanic workers living in lower-paying counties.
 - **Household types** count everyone in the household; adults are 18 or older.
 - **Price parities** are for metro areas, so counties in one metro share a value.
 - **The gap decomposition** is accounting. It covers all sectors and does not control

@@ -36,10 +36,17 @@ POOL = ["Hidalgo", "Webb", "Cameron"]
 INDUSTRIES = {
     "23": "Construction",
     "31-33": "Manufacturing",
+    "44-45": "Retail trade",
+    "48-49": "Transportation and warehousing",
     "54": "Professional, scientific and technical services",
+    "56": "Administrative, support and waste services",
     "61": "Educational services",
     "62": "Health care and social assistance",
+    "72": "Accommodation and food services",
 }
+# Sectors that span several two-digit NAICS codes.
+SECTOR = {"31": "31-33", "32": "31-33", "33": "31-33", "44": "44-45", "45": "44-45",
+          "48": "48-49", "49": "48-49"}
 
 BASE_YEAR, YEAR = 2019, 2025  # QWI comparison years (all four quarters)
 ACS_YEAR = 2024               # last year of the 5-year ACS microdata file

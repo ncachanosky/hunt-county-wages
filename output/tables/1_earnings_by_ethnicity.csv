@@ -55,6 +55,62 @@ Webb,31-33,Manufacturing,Hispanic,1.028,893.75,279.75,45.562,4831.25,86.406,5591
 Webb,31-33,Manufacturing,Not Hispanic,1.028,170.25,82.75,94.571,5202.0,86.406,6020.415
 Cameron,31-33,Manufacturing,Hispanic,4.474,4814.0,120.5,2.567,4230.0,85.3,4958.968
 Cameron,31-33,Manufacturing,Not Hispanic,4.474,1586.0,89.25,5.963,6951.5,85.3,8149.472
+El Paso,44-45,Retail trade,Hispanic,12.681,32444.75,-20.0,-0.062,3352.0,89.534,3743.829
+El Paso,44-45,Retail trade,Not Hispanic,12.681,13383.25,4111.75,44.348,4098.25,89.534,4577.311
+Harris,44-45,Retail trade,Hispanic,9.045,92055.0,7195.75,8.48,3676.25,98.942,3715.561
+Harris,44-45,Retail trade,Not Hispanic,9.045,140542.25,-2246.0,-1.573,4407.25,98.942,4454.377
+Dallas,44-45,Retail trade,Hispanic,8.597,54122.0,5253.0,10.749,3745.25,102.69,3647.142
+Dallas,44-45,Retail trade,Not Hispanic,8.597,111253.5,-682.0,-0.609,4924.75,102.69,4795.744
+Tarrant,44-45,Retail trade,Hispanic,11.04,37255.25,5422.25,17.033,3733.25,102.69,3635.456
+Tarrant,44-45,Retail trade,Not Hispanic,11.04,83787.0,2477.5,3.047,4443.75,102.69,4327.344
+Bexar,44-45,Retail trade,Hispanic,10.398,56344.5,2041.0,3.759,3903.0,94.018,4151.333
+Bexar,44-45,Retail trade,Not Hispanic,10.398,44586.25,2311.75,5.468,4727.25,94.018,5028.027
+Travis,44-45,Retail trade,Hispanic,7.211,25764.5,1643.0,6.811,4235.5,97.344,4351.064
+Travis,44-45,Retail trade,Not Hispanic,7.211,43674.5,-1495.5,-3.311,5331.5,97.344,5476.968
+Collin,44-45,Retail trade,Hispanic,10.001,15969.75,3599.75,29.101,3939.75,102.69,3836.547
+Collin,44-45,Retail trade,Not Hispanic,10.001,46591.5,4981.0,11.971,4987.5,102.69,4856.851
+Denton,44-45,Retail trade,Hispanic,11.327,9963.0,2378.75,31.364,3808.0,102.69,3708.248
+Denton,44-45,Retail trade,Not Hispanic,11.327,28411.5,2775.75,10.828,4609.75,102.69,4488.996
+Fort Bend,44-45,Retail trade,Hispanic,12.766,12653.5,2651.0,26.503,3454.75,98.942,3491.692
+Fort Bend,44-45,Retail trade,Not Hispanic,12.766,21379.25,2927.0,15.863,3994.0,98.942,4036.708
+Hidalgo,44-45,Retail trade,Hispanic,13.206,31689.75,-276.75,-0.866,3399.75,85.582,3972.506
+Hidalgo,44-45,Retail trade,Not Hispanic,13.206,7735.5,2337.75,43.31,3282.0,85.582,3834.919
+Montgomery,44-45,Retail trade,Hispanic,11.768,9956.0,2567.0,34.741,3476.0,98.942,3513.169
+Montgomery,44-45,Retail trade,Not Hispanic,11.768,19252.5,1761.5,10.071,4208.0,98.942,4252.997
+Williamson,44-45,Retail trade,Hispanic,12.134,10647.75,1842.0,20.918,4183.75,97.344,4297.902
+Williamson,44-45,Retail trade,Not Hispanic,12.134,19894.5,2517.25,14.486,6007.75,97.344,6171.67
+Webb,44-45,Retail trade,Hispanic,10.795,8872.0,-426.75,-4.589,3147.5,86.406,3642.687
+Webb,44-45,Retail trade,Not Hispanic,10.795,2303.5,642.0,38.64,2878.0,86.406,3330.787
+Cameron,44-45,Retail trade,Hispanic,11.647,13330.5,-668.75,-4.777,3328.25,85.3,3901.817
+Cameron,44-45,Retail trade,Not Hispanic,11.647,3329.5,1081.75,48.126,3083.75,85.3,3615.182
+El Paso,48-49,Transportation and warehousing,Hispanic,6.739,16700.75,4256.25,34.202,4864.0,89.534,5432.573
+El Paso,48-49,Transportation and warehousing,Not Hispanic,6.739,7655.0,2793.0,57.445,7215.5,89.534,8058.95
+Harris,48-49,Transportation and warehousing,Hispanic,5.544,44514.5,10464.25,30.732,6142.25,98.942,6207.93
+Harris,48-49,Transportation and warehousing,Not Hispanic,5.544,98071.5,8532.75,9.53,8757.75,98.942,8851.398
+Dallas,48-49,Transportation and warehousing,Hispanic,5.869,32132.75,9771.75,43.7,5021.75,102.69,4890.204
+Dallas,48-49,Transportation and warehousing,Not Hispanic,5.869,80771.5,13747.5,20.511,6891.5,102.69,6710.975
+Tarrant,48-49,Transportation and warehousing,Hispanic,9.461,25457.25,6757.75,36.139,5517.5,102.69,5372.967
+Tarrant,48-49,Transportation and warehousing,Not Hispanic,9.461,78269.5,7853.5,11.153,7751.0,102.69,7547.96
+Bexar,48-49,Transportation and warehousing,Hispanic,3.772,20761.75,6781.0,48.502,4906.5,94.018,5218.682
+Bexar,48-49,Transportation and warehousing,Not Hispanic,3.772,15849.75,4416.25,38.626,6513.75,94.018,6928.195
+Travis,48-49,Transportation and warehousing,Hispanic,2.175,7292.75,2777.75,61.523,5484.75,97.344,5634.4
+Travis,48-49,Transportation and warehousing,Not Hispanic,2.175,13651.75,4330.0,46.451,8165.0,97.344,8387.779
+Collin,48-49,Transportation and warehousing,Hispanic,1.255,1806.5,962.75,114.104,5051.0,102.69,4918.687
+Collin,48-49,Transportation and warehousing,Not Hispanic,1.255,6044.25,2484.5,69.794,7254.0,102.69,7063.979
+Denton,48-49,Transportation and warehousing,Hispanic,6.343,6026.0,2810.5,87.405,4592.5,102.69,4472.198
+Denton,48-49,Transportation and warehousing,Not Hispanic,6.343,15465.0,3768.75,32.222,5592.0,102.69,5445.516
+Fort Bend,48-49,Transportation and warehousing,Hispanic,5.014,4337.25,2606.0,150.527,4512.0,98.942,4560.247
+Fort Bend,48-49,Transportation and warehousing,Not Hispanic,5.014,9028.0,4225.0,87.966,5610.25,98.942,5670.241
+Hidalgo,48-49,Transportation and warehousing,Hispanic,2.977,7374.25,830.5,12.691,4209.5,85.582,4918.674
+Hidalgo,48-49,Transportation and warehousing,Not Hispanic,2.977,1514.5,364.0,31.638,4311.5,85.582,5037.858
+Montgomery,48-49,Transportation and warehousing,Hispanic,2.935,2252.0,1026.75,83.799,7245.5,98.942,7322.977
+Montgomery,48-49,Transportation and warehousing,Not Hispanic,2.935,5032.75,1639.75,48.327,10242.5,98.942,10352.024
+Williamson,48-49,Transportation and warehousing,Hispanic,1.703,1465.0,583.75,66.241,5247.0,97.344,5390.163
+Williamson,48-49,Transportation and warehousing,Not Hispanic,1.703,2821.0,926.25,48.885,6972.75,97.344,7162.999
+Webb,48-49,Transportation and warehousing,Hispanic,17.3,14392.0,1221.75,9.277,4560.75,86.406,5278.279
+Webb,48-49,Transportation and warehousing,Not Hispanic,17.3,3517.75,1176.0,50.219,5033.75,86.406,5825.695
+Cameron,48-49,Transportation and warehousing,Hispanic,3.037,3526.5,-225.25,-6.004,4721.75,85.3,5535.463
+Cameron,48-49,Transportation and warehousing,Not Hispanic,3.037,817.5,159.0,24.146,6312.5,85.3,7400.352
 El Paso,54,"Professional, scientific and technical services",Hispanic,4.38,10005.0,2570.5,34.575,5326.5,89.534,5949.137
 El Paso,54,"Professional, scientific and technical services",Not Hispanic,4.38,5824.5,1879.5,47.643,8207.25,89.534,9166.629
 Harris,54,"Professional, scientific and technical services",Hispanic,9.497,60040.0,16527.0,37.982,8152.25,98.942,8239.423
@@ -83,6 +139,34 @@ Webb,54,"Professional, scientific and technical services",Hispanic,3.103,2459.0,
 Webb,54,"Professional, scientific and technical services",Not Hispanic,3.103,754.0,349.0,86.173,7210.25,86.406,8344.617
 Cameron,54,"Professional, scientific and technical services",Hispanic,3.944,3604.25,1633.75,82.91,7138.75,85.3,8368.992
 Cameron,54,"Professional, scientific and technical services",Not Hispanic,3.944,2037.5,1153.0,130.356,12433.25,85.3,14575.909
+El Paso,56,"Administrative, support and waste services",Hispanic,7.912,18807.25,-3626.5,-16.165,3934.75,89.534,4394.699
+El Paso,56,"Administrative, support and waste services",Not Hispanic,7.912,9786.5,3067.25,45.649,5054.5,89.534,5645.341
+Harris,56,"Administrative, support and waste services",Hispanic,7.594,68500.5,6561.5,10.593,4792.5,98.942,4843.747
+Harris,56,"Administrative, support and waste services",Not Hispanic,7.594,126789.5,224.0,0.177,6803.0,98.942,6875.745
+Dallas,56,"Administrative, support and waste services",Hispanic,9.516,53785.25,6524.0,13.804,4541.5,102.69,4422.534
+Dallas,56,"Administrative, support and waste services",Not Hispanic,9.516,129264.0,3766.75,3.001,6827.25,102.69,6648.408
+Tarrant,56,"Administrative, support and waste services",Hispanic,6.899,24552.75,6456.0,35.675,4243.0,102.69,4131.853
+Tarrant,56,"Administrative, support and waste services",Not Hispanic,6.899,51089.75,2764.0,5.72,5887.5,102.69,5733.275
+Bexar,56,"Administrative, support and waste services",Hispanic,6.544,30393.25,-4275.75,-12.333,4403.25,94.018,4683.412
+Bexar,56,"Administrative, support and waste services",Not Hispanic,6.544,33132.75,91.75,0.278,5768.25,94.018,6135.261
+Travis,56,"Administrative, support and waste services",Hispanic,7.521,24184.5,5224.5,27.555,4976.0,97.344,5111.769
+Travis,56,"Administrative, support and waste services",Not Hispanic,7.521,48242.0,9295.0,23.866,7430.0,97.344,7632.725
+Collin,56,"Administrative, support and waste services",Hispanic,5.295,8762.75,1126.0,14.744,4681.5,102.69,4558.866
+Collin,56,"Administrative, support and waste services",Not Hispanic,5.295,24358.5,2487.0,11.371,7171.5,102.69,6983.64
+Denton,56,"Administrative, support and waste services",Hispanic,5.949,6305.75,1812.75,40.346,4406.5,102.69,4291.07
+Denton,56,"Administrative, support and waste services",Not Hispanic,5.949,13849.25,1747.25,14.438,5753.25,102.69,5602.542
+Fort Bend,56,"Administrative, support and waste services",Hispanic,5.57,5557.75,1093.25,24.488,4289.5,98.942,4335.368
+Fort Bend,56,"Administrative, support and waste services",Not Hispanic,5.57,9289.75,1150.0,14.128,5923.0,98.942,5986.335
+Hidalgo,56,"Administrative, support and waste services",Hispanic,5.079,11246.75,-259.25,-2.253,3492.75,85.582,4081.174
+Hidalgo,56,"Administrative, support and waste services",Not Hispanic,5.079,3916.75,1419.5,56.843,4084.75,85.582,4772.908
+Montgomery,56,"Administrative, support and waste services",Hispanic,5.778,4485.25,1330.0,42.152,4700.5,98.942,4750.763
+Montgomery,56,"Administrative, support and waste services",Not Hispanic,5.778,9857.0,1405.75,16.634,7352.25,98.942,7430.869
+Williamson,56,"Administrative, support and waste services",Hispanic,5.795,5752.0,1840.5,47.054,4393.0,97.344,4512.862
+Williamson,56,"Administrative, support and waste services",Not Hispanic,5.795,8833.5,2192.0,33.005,6184.25,97.344,6352.985
+Webb,56,"Administrative, support and waste services",Hispanic,6.859,5104.5,-1048.5,-17.04,3979.0,86.406,4605.004
+Webb,56,"Administrative, support and waste services",Not Hispanic,6.859,1996.5,847.0,73.684,4766.75,86.406,5516.689
+Cameron,56,"Administrative, support and waste services",Hispanic,6.207,6783.75,-472.5,-6.512,3362.25,85.3,3941.676
+Cameron,56,"Administrative, support and waste services",Not Hispanic,6.207,2094.5,253.5,13.77,4238.0,85.3,4968.347
 El Paso,61,Educational services,Hispanic,10.355,29838.0,-2301.25,-7.16,4169.0,89.534,4656.332
 El Paso,61,Educational services,Not Hispanic,10.355,7585.0,-745.25,-8.946,5174.25,89.534,5779.09
 Harris,61,Educational services,Hispanic,7.622,60352.0,7791.0,14.823,4616.25,98.942,4665.612
@@ -139,3 +223,31 @@ Webb,62,Health care and social assistance,Hispanic,18.209,16583.25,662.75,4.163,
 Webb,62,Health care and social assistance,Not Hispanic,18.209,2267.25,822.0,56.876,4472.25,86.406,5175.856
 Cameron,62,Health care and social assistance,Hispanic,31.432,38991.25,3103.75,8.649,2924.75,85.3,3428.781
 Cameron,62,Health care and social assistance,Not Hispanic,31.432,5970.25,1780.75,42.505,4799.0,85.3,5626.026
+El Paso,72,Accommodation and food services,Hispanic,11.995,28057.5,865.25,3.182,2120.0,89.534,2367.816
+El Paso,72,Accommodation and food services,Not Hispanic,11.995,15291.75,5713.0,59.642,2123.25,89.534,2371.445
+Harris,72,Accommodation and food services,Hispanic,8.922,87818.25,8692.0,10.985,2588.75,98.942,2616.432
+Harris,72,Accommodation and food services,Not Hispanic,8.922,141619.0,11528.0,8.861,2766.25,98.942,2795.83
+Dallas,72,Accommodation and food services,Hispanic,7.407,50468.5,1877.0,3.863,2832.5,102.69,2758.302
+Dallas,72,Accommodation and food services,Not Hispanic,7.407,92005.25,1648.25,1.824,3208.75,102.69,3124.696
+Tarrant,72,Accommodation and food services,Hispanic,10.135,35856.75,5312.75,17.394,2504.0,102.69,2438.407
+Tarrant,72,Accommodation and food services,Not Hispanic,10.135,75258.5,7465.0,11.011,2738.5,102.69,2666.764
+Bexar,72,Accommodation and food services,Hispanic,11.275,59804.0,285.75,0.48,2583.75,94.018,2748.144
+Bexar,72,Accommodation and food services,Not Hispanic,11.275,49642.0,5361.5,12.108,2885.5,94.018,3069.093
+Travis,72,Accommodation and food services,Hispanic,8.655,29309.5,2531.5,9.454,3019.75,97.344,3102.143
+Travis,72,Accommodation and food services,Not Hispanic,8.655,54038.5,2951.0,5.776,3306.75,97.344,3396.974
+Collin,72,Accommodation and food services,Hispanic,8.67,14890.5,2819.75,23.36,2669.25,102.69,2599.328
+Collin,72,Accommodation and food services,Not Hispanic,8.67,39340.75,5969.75,17.889,2906.25,102.69,2830.12
+Denton,72,Accommodation and food services,Hispanic,10.504,9620.5,1866.25,24.067,2384.5,102.69,2322.037
+Denton,72,Accommodation and food services,Not Hispanic,10.504,25966.25,4363.5,20.199,2592.0,102.69,2524.102
+Fort Bend,72,Accommodation and food services,Hispanic,9.406,8611.0,1075.25,14.269,2341.25,98.942,2366.285
+Fort Bend,72,Accommodation and food services,Not Hispanic,9.406,16464.25,2167.25,15.159,2396.5,98.942,2422.126
+Hidalgo,72,Accommodation and food services,Hispanic,9.219,18828.5,628.25,3.452,2023.25,85.582,2364.107
+Hidalgo,72,Accommodation and food services,Not Hispanic,9.219,8694.0,3038.75,53.733,1915.75,85.582,2238.496
+Montgomery,72,Accommodation and food services,Hispanic,11.209,9222.0,2172.75,30.822,2430.25,98.942,2456.237
+Montgomery,72,Accommodation and food services,Not Hispanic,11.209,18598.25,3175.5,20.59,2425.5,98.942,2451.436
+Williamson,72,Accommodation and food services,Hispanic,11.01,9330.25,2733.25,41.432,2519.75,97.344,2588.501
+Williamson,72,Accommodation and food services,Not Hispanic,11.01,18383.75,4706.5,34.411,2603.0,97.344,2674.022
+Webb,72,Accommodation and food services,Hispanic,10.567,7006.0,-135.5,-1.897,1980.75,86.406,2292.376
+Webb,72,Accommodation and food services,Not Hispanic,10.567,3933.0,1069.0,37.325,1837.5,86.406,2126.588
+Cameron,72,Accommodation and food services,Hispanic,11.585,11272.5,749.75,7.125,1956.0,85.3,2293.083
+Cameron,72,Accommodation and food services,Not Hispanic,11.585,5299.75,1954.25,58.414,1934.5,85.3,2267.878

@@ -8,7 +8,7 @@ from . import gap, living_wage, thresholds
 from .acs import REPLICATES
 from .config import (BASE_YEAR, CLEAN, COUNTIES, FAMILIES, INDUSTRIES,
                      LIVING_WAGE, MAX_MOE, MIN_WORKERS, MULTIPLES, NAMES, NO_COUNTY, POOL, POOL_NAME, RAW,
-                     STATE, TABLES, YEAR)
+                     SECTOR, STATE, TABLES, YEAR)
 
 ORDER = list(NAMES.values()) + [POOL_NAME]
 GROUPS = ["Not Hispanic", "Hispanic"]
@@ -73,7 +73,7 @@ def subsector_table(q: pd.DataFrame) -> pd.DataFrame:
     q = q[(q["year"] == YEAR) & q["ethnicity"].isin(GROUPS)].copy()
     two = q["industry"].astype(str).str[:2]
     q["subsector"] = q["industry"]
-    q["industry"] = two.replace({"31": "31-33", "32": "31-33", "33": "31-33"})
+    q["industry"] = two.replace(SECTOR)
     q = q[q["industry"].isin(INDUSTRIES)]
     return tidy(q[["county", "industry", "subsector", "ethnicity", "employment",
                    "monthly_earnings"]])
