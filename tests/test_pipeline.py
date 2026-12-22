@@ -3,7 +3,7 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from src import acs, gap, living_wage, qwi, tables, thresholds, yearly
+from src import acs, gap, living_wage, pay, qwi, tables, thresholds, yearly
 from src.config import YEAR
 
 
@@ -111,3 +111,18 @@ def test_change_in_gap_combines_independent_years():
     row = yearly.change(t).iloc[0]
     assert row["change"] == pytest.approx(10)
     assert row["moe90"] == pytest.approx(3 * np.sqrt(6) / 3)
+
+
+def test_survey_split_adds_up_and_has_no_error_when_weights_agree():
+    d = pd.DataFrame([("El Paso", i, e, w, p) for i, e, w, p in [
+        ("23", "Hispanic", 3, 3000), ("23", "Not Hispanic", 1, 4000),
+        ("54", "Hispanic", 1, 6000), ("54", "Not Hispanic", 3, 8000)]],
+        columns=["county", "industry", "ethnicity", "w", "monthly"])
+    d = d.assign(full_time=True, annual_wage=12 * d["monthly"])
+    d[pay.WEIGHTS] = np.repeat(d[["w"]].to_numpy(float), 81, axis=1)
+    counties = pd.concat([d.assign(county=c) for c in pay.NAMES.values()], ignore_index=True)
+    row = pay.split(counties).iloc[0]
+    assert row["gap"] == pytest.approx(7000 - 3750)
+    assert row["industry_mix"] + row["pay_within_industry"] == pytest.approx(row["gap"])
+    assert row["industry_mix"] == pytest.approx(.5 * (7000 - 3500))
+    assert row["gap_moe90"] == pytest.approx(0)

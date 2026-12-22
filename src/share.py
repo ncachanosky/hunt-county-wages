@@ -8,14 +8,14 @@ from .config import LIVING_WAGE, NAMES, SHARE
 
 HEAD = PatternFill("solid", fgColor="041E42")
 RULE = Border(bottom=Side(style="thin", color="B1B3B3"))
-QWI = "Census QWI, 2025 average. Average pay, not adjusted for education, age or hours."
 ACS = "Census ACS microdata, 2020–2024, in 2025 dollars."
+PAY = ACS + " Full-time, year-round workers, not adjusted for education or age."
 SMALL = "Small sample"
 
 
-def flag(d: pd.DataFrame) -> pd.Series:
-    """Names the groups whose share rests on a small or imprecise sample."""
-    h, n = d["use_with_caution h"].astype(bool), d["use_with_caution n"].astype(bool)
+def flag(d: pd.DataFrame, column: str = "use_with_caution") -> pd.Series:
+    """Names the groups whose result rests on a small or imprecise sample."""
+    h, n = (d[f"{column} {g}"].fillna(True).astype(bool) for g in "hn")
     text = pd.Series("", index=d.index)
     text[h & n], text[h & ~n], text[~h & n] = "Both groups", "Hispanic", "Non-Hispanic"
     return text
@@ -27,7 +27,7 @@ def sheets() -> list:
     counties = pd.DataFrame({
         "County": c.index, "Hispanic": c["earnings_hispanic"],
         "Non-Hispanic": c["earnings_not_hispanic"], "Difference": c["gap"],
-        "Gap (%)": c["gap_pct"], "Part due to pay within industries": c["pay_within_industry"],
+        "Gap (%)": c["gap_pct"], "± points (%)": c["gap_pct_moe90"], "Part due to pay within industries": c["pay_within_industry"],
         "Part due to industry mix": c["industry_mix"]})
 
     e = results.industry_earnings().reset_index()
@@ -36,7 +36,8 @@ def sheets() -> list:
         "Hispanic": e["monthly_earnings h"], "Non-Hispanic": e["monthly_earnings n"],
         "Gap (%)": e["gap_pct"],
         "Hispanic, price-adjusted": e["monthly_earnings_price_adjusted h"],
-        "Non-Hispanic, price-adjusted": e["monthly_earnings_price_adjusted n"]})
+        "Non-Hispanic, price-adjusted": e["monthly_earnings_price_adjusted n"],
+        SMALL: flag(e, "small_sample")})
 
     gap, moe = results.wage_gap(), results.wage_gap("moe90")
     controls = gap.rename_axis("County").reset_index()
@@ -83,10 +84,11 @@ def sheets() -> list:
          "Census ACS 1-year microdata. Workers aged 18 to 64. Controls: industry, age, sex, "
          "full-time status, education. Groups of counties compare workers inside the same "
          "county. Margins are 90%, in points. No comparable 2020 data.", by_year, "0.0"),
-        ("Earnings by county", "Average monthly earnings by county, all industries ($)",
-         QWI, counties, "#,##0"),
-        ("Earnings by industry", "Average monthly earnings by county and industry ($)",
-         f"{QWI} Prices: BEA regional price parities.", industries, "#,##0"),
+        ("Earnings by county", "Average monthly pay by county, all industries ($)",
+         PAY + " Margins are 90%.", counties, "#,##0"),
+        ("Earnings by industry", "Average monthly pay by county and industry ($)",
+         f"{PAY} Prices: BEA regional price parities. The last column names groups with "
+         "under 100 workers in the sample.", industries, "#,##0"),
         ("Pay needed", "Hourly pay each working adult needs ($)",
          "Poverty lines: Census Supplemental Poverty Measure, 2025, renters. The living wage is "
          "our own estimate from public data, not an official figure.", needs, "0.00"),

@@ -84,12 +84,13 @@ def main() -> None:
     d = d[d["COW"].between(1, 5) & (d["WAGP"] > 0)
           & (d["WKHP"] > 0) & (d["WKWN"] > 0) & (d["industry"] != "")].copy()
 
-    d["hourly_wage"] = d["WAGP"] * real[d.index] / (d["WKHP"] * d["WKWN"])
+    d["annual_wage"] = d["WAGP"] * real[d.index]
+    d["hourly_wage"] = d["annual_wage"] / (d["WKHP"] * d["WKWN"])
     kept = d["hourly_wage"].between(*HOURLY_RANGE)
     print(f"  {len(d):,} workers; {(~kept).mean():.1%} dropped for implausible hourly wages")
     d = d[kept]
     d["ethnicity"] = np.where(d["HISP"] > 1, "Hispanic", "Not Hispanic")
     d["full_time"] = (d["WKHP"] >= 35) & (d["WKWN"] >= 50)
     CLEAN.mkdir(parents=True, exist_ok=True)
-    d[["county", "industry", "ethnicity", "full_time", "hourly_wage", "household_size",
+    d[["county", "industry", "ethnicity", "full_time", "hourly_wage", "annual_wage", "COW", "household_size",
        "household_type", "income_to_threshold", "AGEP", "PWGTP"] + CONTROLS + REPLICATES].to_pickle(CLEAN / "acs_workers.pkl")

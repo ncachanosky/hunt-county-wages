@@ -15,7 +15,6 @@ plt.rcParams.update({
     "text.color": TEXT, "axes.labelcolor": QUIET, "xtick.color": QUIET, "ytick.color": TEXT,
     "axes.spines.top": False, "axes.spines.right": False, "axes.spines.left": False,
     "axes.edgecolor": SILVER, "axes.axisbelow": True, "grid.color": "#E6E6E6"})
-QWI = "Source: Census QWI, 2025 average. Private, state and local employers."
 ACS = "Source: Census ACS microdata, 2020–2024, in 2025 dollars."
 
 
@@ -83,11 +82,16 @@ def save(fig, name: str) -> None:
 def earnings_by_county() -> None:
     d = results.county_earnings().sort_values("earnings_hispanic")
     d = border_first(d)
-    fig, ax = canvas(6.9, "Hispanic workers earn less in every county",
-                     "Average monthly earnings, all industries, and the gap in percent", QWI, .14)
+    fig, ax = canvas(6.9, f"Hispanic full-time workers earn {d['gap_pct'].min():.0f}% to "
+                     f"{d['gap_pct'].max():.0f}% less, depending on the county",
+                     "Average monthly pay of full-time, year-round workers, all industries, and "
+                     "the gap in percent", ACS + " ±: 90% margin of error of the gap, in points.",
+                     .14)
+    fig.subplots_adjust(right=.89)
     dumbbell(ax, (d["earnings_hispanic"], "Hispanic", ORANGE),
              (d["earnings_not_hispanic"], "Not Hispanic", BLUE), d.index,
-             [f"{g:.0f}%" for g in d["gap_pct"]], county_rows(ax, d.index))
+             [f"{g:.0f}% ±{m:.0f}" for g, m in zip(d["gap_pct"], d["gap_pct_moe90"])],
+             county_rows(ax, d.index))
     ax.xaxis.set_major_formatter("${x:,.0f}")
     save(fig, "1_earnings_by_county")
 
@@ -188,15 +192,21 @@ def below_living_wage() -> None:
 
 
 def el_paso_against_dallas() -> None:
-    e = results.industry_earnings().droplevel("industry_name")
-    rel = 100 * (e.loc["El Paso"] / e.loc["Dallas"] - 1).loc[list(results.SHOWN)]
-    rel = rel.sort_values("monthly_earnings_price_adjusted h", ascending=False)
-    paid, real = rel["monthly_earnings h"], rel["monthly_earnings_price_adjusted h"]
-    fig, ax = canvas(6.2, "Lower prices close part of El Paso's pay difference with Dallas",
-                     "Average pay of Hispanic workers in El Paso, relative to Dallas",
-                     QWI + " Prices: BEA regional price parities, 2025.", .28)
+    d = results.read("19_survey_el_paso_vs_dallas")
+    d = d[d["ethnicity"] == "Hispanic"].set_index("industry").loc[list(results.SHOWN)]
+    d = d.sort_values("price_adjusted_pct", ascending=False)
+    paid, real = d["as_paid_pct"], d["price_adjusted_pct"]
+    fig, ax = canvas(6.4, "At local prices, Hispanic workers in El Paso earn about as much as in Dallas, "
+                     "or more",
+                     "Average pay of Hispanic full-time workers living in El Paso, relative to "
+                     "those living in Dallas",
+                     ACS + " Prices: BEA, 2025. Gray bars: 90% margins of error, prices taken as "
+                     "exact.", .28)
+    y = np.arange(len(d))[::-1]
+    ax.errorbar(real, y, xerr=d["price_adjusted_moe90"], fmt="none", ecolor=SILVER,
+                elinewidth=3, zorder=1)
     dumbbell(ax, (paid, "As paid", BLUE), (real, "Adjusted for local prices", ORANGE),
-             [results.SHOWN[i] for i in rel.index], [f"{v:+.0f}%" for v in real])
+             [results.SHOWN[i] for i in d.index], [f"{v:+.0f}%" for v in real])
     ax.axvline(0, color=QUIET, lw=1)
     ax.xaxis.set_major_formatter("{x:+.0f}%")
     save(fig, "6_el_paso_against_dallas")

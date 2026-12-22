@@ -22,11 +22,8 @@ def read(name: str) -> pd.DataFrame:
 
 
 def county_earnings() -> pd.DataFrame:
-    """Average monthly earnings in all industries, by county."""
-    d = read("3_gap_decomposition").set_index("county").loc[list(NAMES.values())]
-    d["gap_pct"] = 100 * d["gap"] / d["earnings_not_hispanic"]
-    d["within_pct"] = 100 * d["pay_within_industry"] / d["gap"]
-    return d
+    """Average monthly pay of full-time workers in all industries, by county (ACS)."""
+    return read("18_survey_gap_split").set_index("county").loc[list(NAMES.values())]
 
 
 def by_group(d: pd.DataFrame, index: list, values: list) -> pd.DataFrame:
@@ -37,9 +34,10 @@ def by_group(d: pd.DataFrame, index: list, values: list) -> pd.DataFrame:
 
 
 def industry_earnings() -> pd.DataFrame:
-    """Average monthly earnings by county and industry."""
-    w = by_group(read("1_earnings_by_ethnicity"), ["county", "industry", "industry_name"],
-                 ["monthly_earnings", "monthly_earnings_price_adjusted"])
+    """Average monthly pay of full-time workers by county and industry (ACS)."""
+    d = read("17_survey_earnings")
+    w = by_group(d[d["industry"] != "00"], ["county", "industry", "industry_name"],
+                 ["monthly_earnings", "monthly_earnings_price_adjusted", "small_sample"])
     w["gap_pct"] = 100 * (1 - w["monthly_earnings h"] / w["monthly_earnings n"])
     return w
 

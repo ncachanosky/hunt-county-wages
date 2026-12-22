@@ -49,7 +49,7 @@ industries and years are set in `src/config.py`.
 
 | File | Shows |
 |---|---|
-| `1_earnings_by_county` | Average monthly earnings and the gap, by county |
+| `1_earnings_by_county` | Average monthly pay of full-time workers and the gap, by county |
 | `2_gap_with_and_without_controls` | Hourly wage gap in each county, before and after controls |
 | `3_gap_step_by_step` | How each set of controls changes the gap, El Paso and Dallas |
 | `4_living_wage_by_county` | Poverty line, twice the poverty line and living wage |
@@ -119,6 +119,24 @@ All are in `output/tables`, as CSV files and together in `all_tables.xlsx`.
 | `14_yearly_wage_gap` | Hourly wage gap by year, without and with controls | ACS 1-year |
 | `15_change_in_wage_gap` | Change in that gap, 2012-2014 to 2022-2024 | ACS 1-year |
 | `16_yearly_source_check` | Gap in average pay and Hispanic share of workers in both sources | QWI, ACS 1-year |
+| `17_survey_earnings` | Average monthly pay of full-time, year-round workers | ACS, BEA |
+| `18_survey_gap_split` | That gap split into industry mix and pay within industry | ACS |
+| `19_survey_el_paso_vs_dallas` | Pay in El Paso relative to Dallas, as paid and at local prices | ACS, BEA |
+
+**For comparisons by ethnicity, use tables 17 to 19, not 1, 3 and 8.** The plots and the
+short workbook use the ACS, where people report their own ethnicity. QWI imputes part of
+it, and the two sources differ (next section).
+
+| Result | QWI, 2025 | ACS, 2020-2024 |
+|---|---|---|
+| El Paso, monthly gap | $1,412 (25%) | $2,211 (32%, ±3) |
+| Part due to industry mix | None | None (±$85) |
+| Hispanic pay in El Paso relative to Dallas | 24% lower | 3% higher (±3) |
+
+Coverage also differs: the ACS figures are for full-time, year-round workers, include federal
+jobs and count people where they live. Counting ACS workers where they work, Hispanic pay
+in El Paso is 5% below Dallas as paid and about 9% above at local prices. Hispanic workers in
+the two counties also differ: 39% are not U.S. citizens in Dallas, 12% in El Paso.
 
 ## The gap over time
 
@@ -136,8 +154,8 @@ disagree near the border, and there is a reason to doubt the QWI trend there:
   recorded as non-Hispanic, the measured gap shrinks. This is our reading; Census
   describes the effect on race and ethnicity as relatively mild.
 
-The same problem may affect the level of the QWI gap in border counties (figure 1). Part
-of the difference between sources is that QWI counts jobs where people work and the ACS
+The same problem may affect the level of the QWI gap, which is why figures 1 and 6 use the
+ACS. Part of the difference between sources is that QWI counts jobs where people work and the ACS
 counts workers where they live.
 
 The yearly ACS estimates use one-year samples, so single years in El Paso move by

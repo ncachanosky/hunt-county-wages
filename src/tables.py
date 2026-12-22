@@ -4,7 +4,7 @@ import zipfile
 import numpy as np
 import pandas as pd
 
-from . import gap, living_wage, thresholds
+from . import gap, living_wage, pay, thresholds
 from .acs import REPLICATES
 from .config import (BASE_YEAR, CLEAN, COUNTIES, FAMILIES, INDUSTRIES,
                      LIVING_WAGE, MAX_MOE, MIN_WORKERS, MULTIPLES, NAMES, NO_COUNTY, POOL, POOL_NAME, RAW,
@@ -255,6 +255,7 @@ def main() -> None:
     for name in ("13_yearly_earnings_gap", "14_yearly_wage_gap", "15_change_in_wage_gap",
                  "16_yearly_source_check"):  # from the yearly step
         tables[name] = pd.read_csv(TABLES / f"{name}.csv")
+    tables |= pay.build(acs, prices())
     TABLES.mkdir(parents=True, exist_ok=True)
     for name, t in tables.items():
         t.round(3).to_csv(TABLES / f"{name}.csv", index=False)

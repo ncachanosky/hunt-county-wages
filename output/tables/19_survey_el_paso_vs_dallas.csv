@@ -1,0 +1,43 @@
+industry,industry_name,ethnicity,as_paid_pct,as_paid_moe90,price_adjusted_pct,price_adjusted_moe90,smaller_sample,small_sample
+00,All industries,Hispanic,2.893,2.65,18.011,3.039,8436,False
+00,All industries,Not Hispanic,-15.34,4.244,-2.9,4.867,1636,False
+11,"Agriculture, forestry, fishing and hunting",Hispanic,18.832,51.626,36.293,59.211,22,True
+11,"Agriculture, forestry, fishing and hunting",Not Hispanic,40.335,35.34,60.955,40.533,4,True
+21,"Mining, oil and gas",Hispanic,-7.871,23.124,5.666,26.522,33,True
+21,"Mining, oil and gas",Not Hispanic,-26.063,39.066,-15.199,44.807,12,True
+22,Utilities,Hispanic,26.866,23.632,45.508,27.105,97,True
+22,Utilities,Not Hispanic,-25.616,14.01,-14.686,16.069,16,True
+23,Construction,Hispanic,0.228,8.17,14.955,9.371,540,False
+23,Construction,Not Hispanic,38.226,30.398,58.537,34.865,54,True
+31-33,Manufacturing,Hispanic,8.111,9.488,23.997,10.882,687,False
+31-33,Manufacturing,Not Hispanic,0.968,13.432,15.804,15.406,135,False
+42,Wholesale trade,Hispanic,-7.96,8.977,5.565,10.297,202,False
+42,Wholesale trade,Not Hispanic,-23.202,25.642,-11.917,29.41,38,True
+44-45,Retail trade,Hispanic,-12.565,5.533,0.283,6.346,798,False
+44-45,Retail trade,Not Hispanic,-30.528,10.406,-20.32,11.935,135,False
+48-49,Transportation and warehousing,Hispanic,-0.233,7.537,14.426,8.645,620,False
+48-49,Transportation and warehousing,Not Hispanic,-5.115,14.09,8.827,16.161,105,False
+51,Information,Hispanic,-21.195,13.474,-9.616,15.454,157,False
+51,Information,Not Hispanic,-43.064,20.795,-34.698,23.851,23,True
+52,Finance and insurance,Hispanic,-16.853,7.099,-4.636,8.143,358,False
+52,Finance and insurance,Not Hispanic,-1.414,27.547,13.072,31.594,73,True
+53,Real estate and rental,Hispanic,-0.199,15.896,14.465,18.232,130,False
+53,Real estate and rental,Not Hispanic,-51.529,10.499,-44.407,12.041,18,True
+54,"Professional, scientific and technical services",Hispanic,-9.041,13.036,4.324,14.951,415,False
+54,"Professional, scientific and technical services",Not Hispanic,-38.907,6.986,-29.93,8.012,128,False
+55,Management of companies,Hispanic,-7.632,58.856,5.94,67.504,7,True
+55,Management of companies,Not Hispanic,-41.88,23.526,-33.34,26.983,4,True
+56,"Administrative, support and waste services",Hispanic,-5.124,7.3,8.817,8.373,471,False
+56,"Administrative, support and waste services",Not Hispanic,-27.877,13.662,-17.279,15.67,69,True
+61,Educational services,Hispanic,1.805,5.059,16.764,5.803,908,False
+61,Educational services,Not Hispanic,-0.362,8.935,14.279,10.248,241,False
+62,Health care and social assistance,Hispanic,-4.623,8.411,9.391,9.647,1045,False
+62,Health care and social assistance,Not Hispanic,12.266,13.941,28.762,15.99,250,False
+71,"Arts, entertainment and recreation",Hispanic,2.943,25.026,18.069,28.704,85,True
+71,"Arts, entertainment and recreation",Not Hispanic,-13.553,32.607,-0.851,37.398,24,True
+72,Accommodation and food services,Hispanic,-10.087,6.721,3.125,7.709,408,False
+72,Accommodation and food services,Not Hispanic,-11.902,27.173,1.043,31.165,55,True
+81,Other services,Hispanic,-6.663,11.174,7.052,12.816,262,False
+81,Other services,Not Hispanic,11.221,36.992,27.564,42.427,55,True
+92,Public administration,Hispanic,14.724,8.659,31.581,9.932,308,False
+92,Public administration,Not Hispanic,-8.496,7.463,4.95,8.56,197,False
