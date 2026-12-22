@@ -28,6 +28,7 @@ def industry(naicsp: pd.Series) -> pd.Series:
     s = naicsp.fillna("").str.strip()
     # 3MS and 4MS are manufacturing and retail workers without a detailed code.
     two = s.str[:2].replace({"3M": "31", "4M": "44"}).replace(SECTOR)
+    two = two.mask(s.str.startswith("92811"), "")  # active-duty military
     return two.where(two.isin(INDUSTRIES), "")
 
 

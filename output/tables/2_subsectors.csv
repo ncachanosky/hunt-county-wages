@@ -1,4 +1,197 @@
 county,industry,industry_name,subsector,ethnicity,employment,monthly_earnings
+El Paso,11,"Agriculture, forestry, fishing and hunting",111,Hispanic,305.75,3137.5
+El Paso,11,"Agriculture, forestry, fishing and hunting",112,Hispanic,220.75,4079.5
+El Paso,11,"Agriculture, forestry, fishing and hunting",115,Hispanic,215.75,3717.0
+El Paso,11,"Agriculture, forestry, fishing and hunting",111,Not Hispanic,120.25,4118.25
+El Paso,11,"Agriculture, forestry, fishing and hunting",112,Not Hispanic,47.75,3686.25
+El Paso,11,"Agriculture, forestry, fishing and hunting",115,Not Hispanic,51.5,4272.0
+Harris,11,"Agriculture, forestry, fishing and hunting",111,Hispanic,238.0,4056.75
+Harris,11,"Agriculture, forestry, fishing and hunting",112,Hispanic,184.0,4678.75
+Harris,11,"Agriculture, forestry, fishing and hunting",113,Hispanic,16.0,4838.75
+Harris,11,"Agriculture, forestry, fishing and hunting",114,Hispanic,22.5,5171.25
+Harris,11,"Agriculture, forestry, fishing and hunting",115,Hispanic,399.5,4439.75
+Harris,11,"Agriculture, forestry, fishing and hunting",111,Not Hispanic,324.25,5755.5
+Harris,11,"Agriculture, forestry, fishing and hunting",112,Not Hispanic,394.75,6844.75
+Harris,11,"Agriculture, forestry, fishing and hunting",113,Not Hispanic,35.5,5444.5
+Harris,11,"Agriculture, forestry, fishing and hunting",114,Not Hispanic,43.25,6888.0
+Harris,11,"Agriculture, forestry, fishing and hunting",115,Not Hispanic,472.5,7120.5
+Dallas,11,"Agriculture, forestry, fishing and hunting",111,Hispanic,269.75,3433.5
+Dallas,11,"Agriculture, forestry, fishing and hunting",112,Hispanic,69.0,5436.0
+Dallas,11,"Agriculture, forestry, fishing and hunting",113,Hispanic,29.5,5504.75
+Dallas,11,"Agriculture, forestry, fishing and hunting",115,Hispanic,136.75,4776.5
+Dallas,11,"Agriculture, forestry, fishing and hunting",111,Not Hispanic,304.75,4295.25
+Dallas,11,"Agriculture, forestry, fishing and hunting",112,Not Hispanic,197.0,11110.75
+Dallas,11,"Agriculture, forestry, fishing and hunting",113,Not Hispanic,57.0,6571.25
+Dallas,11,"Agriculture, forestry, fishing and hunting",115,Not Hispanic,160.5,12435.75
+Tarrant,11,"Agriculture, forestry, fishing and hunting",111,Hispanic,50.5,3713.75
+Tarrant,11,"Agriculture, forestry, fishing and hunting",112,Hispanic,44.25,3535.25
+Tarrant,11,"Agriculture, forestry, fishing and hunting",115,Hispanic,46.75,5579.25
+Tarrant,11,"Agriculture, forestry, fishing and hunting",111,Not Hispanic,122.0,5779.5
+Tarrant,11,"Agriculture, forestry, fishing and hunting",112,Not Hispanic,125.75,5703.5
+Tarrant,11,"Agriculture, forestry, fishing and hunting",115,Not Hispanic,127.5,8734.0
+Bexar,11,"Agriculture, forestry, fishing and hunting",111,Hispanic,430.0,4328.75
+Bexar,11,"Agriculture, forestry, fishing and hunting",112,Hispanic,90.75,4383.0
+Bexar,11,"Agriculture, forestry, fishing and hunting",115,Hispanic,149.5,3977.0
+Bexar,11,"Agriculture, forestry, fishing and hunting",111,Not Hispanic,251.0,4452.25
+Bexar,11,"Agriculture, forestry, fishing and hunting",112,Not Hispanic,120.25,7022.75
+Bexar,11,"Agriculture, forestry, fishing and hunting",114,Not Hispanic,6.5,2781.25
+Bexar,11,"Agriculture, forestry, fishing and hunting",115,Not Hispanic,89.0,4325.25
+Travis,11,"Agriculture, forestry, fishing and hunting",111,Hispanic,64.5,4264.0
+Travis,11,"Agriculture, forestry, fishing and hunting",112,Hispanic,58.0,20882.75
+Travis,11,"Agriculture, forestry, fishing and hunting",115,Hispanic,14.5,4186.25
+Travis,11,"Agriculture, forestry, fishing and hunting",111,Not Hispanic,155.75,5405.25
+Travis,11,"Agriculture, forestry, fishing and hunting",112,Not Hispanic,164.75,12727.75
+Travis,11,"Agriculture, forestry, fishing and hunting",115,Not Hispanic,33.75,5499.25
+Collin,11,"Agriculture, forestry, fishing and hunting",111,Hispanic,92.0,4152.75
+Collin,11,"Agriculture, forestry, fishing and hunting",112,Hispanic,13.0,4416.25
+Collin,11,"Agriculture, forestry, fishing and hunting",115,Hispanic,4.0,2901.75
+Collin,11,"Agriculture, forestry, fishing and hunting",111,Not Hispanic,130.25,6139.75
+Collin,11,"Agriculture, forestry, fishing and hunting",112,Not Hispanic,65.5,5922.75
+Collin,11,"Agriculture, forestry, fishing and hunting",115,Not Hispanic,9.75,2849.0
+Denton,11,"Agriculture, forestry, fishing and hunting",111,Hispanic,35.5,4084.0
+Denton,11,"Agriculture, forestry, fishing and hunting",112,Hispanic,32.25,4697.5
+Denton,11,"Agriculture, forestry, fishing and hunting",115,Hispanic,14.25,4061.75
+Denton,11,"Agriculture, forestry, fishing and hunting",111,Not Hispanic,86.5,4705.25
+Denton,11,"Agriculture, forestry, fishing and hunting",112,Not Hispanic,63.25,3743.0
+Denton,11,"Agriculture, forestry, fishing and hunting",115,Not Hispanic,75.75,3929.75
+Fort Bend,11,"Agriculture, forestry, fishing and hunting",111,Hispanic,70.5,3925.25
+Fort Bend,11,"Agriculture, forestry, fishing and hunting",112,Hispanic,39.5,3923.5
+Fort Bend,11,"Agriculture, forestry, fishing and hunting",115,Hispanic,17.25,3736.75
+Fort Bend,11,"Agriculture, forestry, fishing and hunting",111,Not Hispanic,98.5,6897.0
+Fort Bend,11,"Agriculture, forestry, fishing and hunting",112,Not Hispanic,95.0,4924.25
+Fort Bend,11,"Agriculture, forestry, fishing and hunting",114,Not Hispanic,4.0,5353.25
+Fort Bend,11,"Agriculture, forestry, fishing and hunting",115,Not Hispanic,44.75,4801.25
+Hidalgo,11,"Agriculture, forestry, fishing and hunting",111,Hispanic,582.0,3205.25
+Hidalgo,11,"Agriculture, forestry, fishing and hunting",112,Hispanic,105.25,2674.0
+Hidalgo,11,"Agriculture, forestry, fishing and hunting",115,Hispanic,735.0,3526.75
+Hidalgo,11,"Agriculture, forestry, fishing and hunting",111,Not Hispanic,264.25,4902.75
+Hidalgo,11,"Agriculture, forestry, fishing and hunting",112,Not Hispanic,48.25,3392.75
+Hidalgo,11,"Agriculture, forestry, fishing and hunting",115,Not Hispanic,181.75,5652.75
+Montgomery,11,"Agriculture, forestry, fishing and hunting",111,Hispanic,30.0,2741.0
+Montgomery,11,"Agriculture, forestry, fishing and hunting",112,Hispanic,15.25,3494.75
+Montgomery,11,"Agriculture, forestry, fishing and hunting",115,Hispanic,8.5,2931.25
+Montgomery,11,"Agriculture, forestry, fishing and hunting",111,Not Hispanic,42.0,3673.0
+Montgomery,11,"Agriculture, forestry, fishing and hunting",112,Not Hispanic,50.0,5366.0
+Montgomery,11,"Agriculture, forestry, fishing and hunting",115,Not Hispanic,33.25,5661.5
+Williamson,11,"Agriculture, forestry, fishing and hunting",111,Hispanic,80.25,2933.25
+Williamson,11,"Agriculture, forestry, fishing and hunting",112,Hispanic,37.25,3713.25
+Williamson,11,"Agriculture, forestry, fishing and hunting",115,Hispanic,7.25,3549.75
+Williamson,11,"Agriculture, forestry, fishing and hunting",111,Not Hispanic,145.5,2747.75
+Williamson,11,"Agriculture, forestry, fishing and hunting",112,Not Hispanic,67.0,6206.0
+Williamson,11,"Agriculture, forestry, fishing and hunting",115,Not Hispanic,30.0,2931.5
+Webb,11,"Agriculture, forestry, fishing and hunting",111,Hispanic,10.0,1880.75
+Webb,11,"Agriculture, forestry, fishing and hunting",112,Hispanic,93.5,2870.75
+Webb,11,"Agriculture, forestry, fishing and hunting",112,Not Hispanic,30.0,4609.5
+Cameron,11,"Agriculture, forestry, fishing and hunting",111,Hispanic,148.25,2927.0
+Cameron,11,"Agriculture, forestry, fishing and hunting",112,Hispanic,25.75,2494.0
+Cameron,11,"Agriculture, forestry, fishing and hunting",114,Hispanic,20.5,2785.75
+Cameron,11,"Agriculture, forestry, fishing and hunting",115,Hispanic,105.5,3979.5
+Cameron,11,"Agriculture, forestry, fishing and hunting",111,Not Hispanic,43.5,2864.0
+Cameron,11,"Agriculture, forestry, fishing and hunting",112,Not Hispanic,13.5,2260.0
+Cameron,11,"Agriculture, forestry, fishing and hunting",115,Not Hispanic,44.25,4986.25
+El Paso,21,"Mining, oil and gas",212,Hispanic,60.75,6203.5
+El Paso,21,"Mining, oil and gas",213,Hispanic,4.5,2209.0
+El Paso,21,"Mining, oil and gas",212,Not Hispanic,32.0,9108.0
+El Paso,21,"Mining, oil and gas",213,Not Hispanic,6.5,10084.75
+Harris,21,"Mining, oil and gas",211,Hispanic,5810.75,18338.75
+Harris,21,"Mining, oil and gas",212,Hispanic,376.25,6921.25
+Harris,21,"Mining, oil and gas",213,Hispanic,8982.25,10238.25
+Harris,21,"Mining, oil and gas",211,Not Hispanic,29166.25,24724.0
+Harris,21,"Mining, oil and gas",212,Not Hispanic,422.25,9893.0
+Harris,21,"Mining, oil and gas",213,Not Hispanic,22377.0,15113.0
+Dallas,21,"Mining, oil and gas",211,Hispanic,454.0,14225.5
+Dallas,21,"Mining, oil and gas",212,Hispanic,266.5,6715.75
+Dallas,21,"Mining, oil and gas",213,Hispanic,621.0,8351.5
+Dallas,21,"Mining, oil and gas",211,Not Hispanic,2574.25,22051.5
+Dallas,21,"Mining, oil and gas",212,Not Hispanic,372.75,10572.5
+Dallas,21,"Mining, oil and gas",213,Not Hispanic,2408.25,10527.25
+Tarrant,21,"Mining, oil and gas",211,Hispanic,210.25,9109.25
+Tarrant,21,"Mining, oil and gas",212,Hispanic,116.75,6413.5
+Tarrant,21,"Mining, oil and gas",213,Hispanic,474.0,8392.5
+Tarrant,21,"Mining, oil and gas",211,Not Hispanic,1100.5,17297.75
+Tarrant,21,"Mining, oil and gas",212,Not Hispanic,203.0,7986.5
+Tarrant,21,"Mining, oil and gas",213,Not Hispanic,1432.5,11841.0
+Bexar,21,"Mining, oil and gas",211,Hispanic,410.0,14594.5
+Bexar,21,"Mining, oil and gas",212,Hispanic,282.5,7498.25
+Bexar,21,"Mining, oil and gas",213,Hispanic,395.75,8720.0
+Bexar,21,"Mining, oil and gas",211,Not Hispanic,922.0,19633.0
+Bexar,21,"Mining, oil and gas",212,Not Hispanic,184.0,10057.5
+Bexar,21,"Mining, oil and gas",213,Not Hispanic,326.75,16128.5
+Travis,21,"Mining, oil and gas",211,Hispanic,52.5,13903.25
+Travis,21,"Mining, oil and gas",212,Hispanic,191.25,7998.0
+Travis,21,"Mining, oil and gas",213,Hispanic,243.75,8956.25
+Travis,21,"Mining, oil and gas",211,Not Hispanic,275.0,18234.75
+Travis,21,"Mining, oil and gas",212,Not Hispanic,203.0,14137.5
+Travis,21,"Mining, oil and gas",213,Not Hispanic,816.0,12450.25
+Collin,21,"Mining, oil and gas",211,Hispanic,108.0,11014.5
+Collin,21,"Mining, oil and gas",212,Hispanic,10.25,7128.25
+Collin,21,"Mining, oil and gas",213,Hispanic,75.75,8842.5
+Collin,21,"Mining, oil and gas",211,Not Hispanic,615.75,19737.75
+Collin,21,"Mining, oil and gas",212,Not Hispanic,66.5,14746.5
+Collin,21,"Mining, oil and gas",213,Not Hispanic,304.25,11490.5
+Denton,21,"Mining, oil and gas",211,Hispanic,55.5,14119.75
+Denton,21,"Mining, oil and gas",212,Hispanic,4.5,3835.25
+Denton,21,"Mining, oil and gas",213,Hispanic,44.75,7214.0
+Denton,21,"Mining, oil and gas",211,Not Hispanic,385.25,27219.75
+Denton,21,"Mining, oil and gas",212,Not Hispanic,15.5,5437.75
+Denton,21,"Mining, oil and gas",213,Not Hispanic,134.25,8031.75
+Fort Bend,21,"Mining, oil and gas",211,Hispanic,27.25,6651.5
+Fort Bend,21,"Mining, oil and gas",212,Hispanic,48.0,7827.25
+Fort Bend,21,"Mining, oil and gas",213,Hispanic,779.5,10673.25
+Fort Bend,21,"Mining, oil and gas",211,Not Hispanic,97.75,9181.75
+Fort Bend,21,"Mining, oil and gas",212,Not Hispanic,55.5,8622.75
+Fort Bend,21,"Mining, oil and gas",213,Not Hispanic,2442.25,14954.75
+Hidalgo,21,"Mining, oil and gas",211,Hispanic,43.75,7973.0
+Hidalgo,21,"Mining, oil and gas",212,Hispanic,76.75,5594.75
+Hidalgo,21,"Mining, oil and gas",213,Hispanic,419.0,7929.5
+Hidalgo,21,"Mining, oil and gas",211,Not Hispanic,17.75,9343.0
+Hidalgo,21,"Mining, oil and gas",212,Not Hispanic,17.5,14322.0
+Hidalgo,21,"Mining, oil and gas",213,Not Hispanic,102.75,8588.75
+Montgomery,21,"Mining, oil and gas",211,Hispanic,224.75,20363.0
+Montgomery,21,"Mining, oil and gas",212,Hispanic,57.75,6605.25
+Montgomery,21,"Mining, oil and gas",213,Hispanic,1397.5,10393.0
+Montgomery,21,"Mining, oil and gas",211,Not Hispanic,865.0,22240.0
+Montgomery,21,"Mining, oil and gas",212,Not Hispanic,68.25,10139.5
+Montgomery,21,"Mining, oil and gas",213,Not Hispanic,3371.0,13100.75
+Williamson,21,"Mining, oil and gas",212,Hispanic,597.25,6343.0
+Williamson,21,"Mining, oil and gas",213,Hispanic,48.75,7263.25
+Williamson,21,"Mining, oil and gas",211,Not Hispanic,4.75,3383.75
+Williamson,21,"Mining, oil and gas",212,Not Hispanic,458.5,6179.5
+Williamson,21,"Mining, oil and gas",213,Not Hispanic,110.75,8354.0
+Webb,21,"Mining, oil and gas",211,Hispanic,74.0,8452.0
+Webb,21,"Mining, oil and gas",213,Hispanic,737.0,7570.75
+Webb,21,"Mining, oil and gas",211,Not Hispanic,42.5,13156.5
+Webb,21,"Mining, oil and gas",213,Not Hispanic,148.0,9464.0
+Cameron,21,"Mining, oil and gas",213,Hispanic,23.5,3988.5
+Cameron,21,"Mining, oil and gas",213,Not Hispanic,16.0,4423.25
+El Paso,22,Utilities,221,Hispanic,2415.75,7019.75
+El Paso,22,Utilities,221,Not Hispanic,442.25,9250.5
+Harris,22,Utilities,221,Hispanic,6507.75,9720.0
+Harris,22,Utilities,221,Not Hispanic,16145.25,14659.0
+Dallas,22,Utilities,221,Hispanic,2013.75,9576.25
+Dallas,22,Utilities,221,Not Hispanic,5927.0,15575.0
+Tarrant,22,Utilities,221,Hispanic,995.5,10042.0
+Tarrant,22,Utilities,221,Not Hispanic,3191.5,12323.25
+Bexar,22,Utilities,221,Hispanic,4891.0,7611.5
+Bexar,22,Utilities,221,Not Hispanic,3628.75,9156.25
+Travis,22,Utilities,221,Hispanic,1967.0,8380.25
+Travis,22,Utilities,221,Not Hispanic,4865.75,10345.5
+Collin,22,Utilities,221,Hispanic,398.0,7986.0
+Collin,22,Utilities,221,Not Hispanic,1760.25,9535.0
+Denton,22,Utilities,221,Hispanic,375.25,6836.5
+Denton,22,Utilities,221,Not Hispanic,1579.75,8173.0
+Fort Bend,22,Utilities,221,Hispanic,421.75,8188.75
+Fort Bend,22,Utilities,221,Not Hispanic,858.5,11560.25
+Hidalgo,22,Utilities,221,Hispanic,1652.25,5259.5
+Hidalgo,22,Utilities,221,Not Hispanic,299.5,7781.5
+Montgomery,22,Utilities,221,Hispanic,430.5,7771.75
+Montgomery,22,Utilities,221,Not Hispanic,1614.5,10012.5
+Williamson,22,Utilities,221,Hispanic,424.75,9308.5
+Williamson,22,Utilities,221,Not Hispanic,1666.5,11445.75
+Webb,22,Utilities,221,Hispanic,525.25,7431.5
+Webb,22,Utilities,221,Not Hispanic,78.0,8859.0
+Cameron,22,Utilities,221,Hispanic,723.0,6100.25
+Cameron,22,Utilities,221,Not Hispanic,115.5,7023.5
 El Paso,23,Construction,236,Hispanic,4058.0,5176.5
 El Paso,23,Construction,237,Hispanic,2583.75,5378.0
 El Paso,23,Construction,238,Hispanic,7011.75,4311.0
@@ -612,6 +805,90 @@ Cameron,31-33,Manufacturing,335,Not Hispanic,69.0,6817.75
 Cameron,31-33,Manufacturing,336,Not Hispanic,269.5,4241.25
 Cameron,31-33,Manufacturing,337,Not Hispanic,9.75,8417.5
 Cameron,31-33,Manufacturing,339,Not Hispanic,7.0,4032.0
+El Paso,42,Wholesale trade,423,Hispanic,7298.0,5597.0
+El Paso,42,Wholesale trade,424,Hispanic,2626.0,5310.25
+El Paso,42,Wholesale trade,425,Hispanic,471.5,5480.75
+El Paso,42,Wholesale trade,423,Not Hispanic,3317.25,9013.75
+El Paso,42,Wholesale trade,424,Not Hispanic,980.25,7001.5
+El Paso,42,Wholesale trade,425,Not Hispanic,324.0,10371.75
+Harris,42,Wholesale trade,423,Hispanic,33853.75,6867.0
+Harris,42,Wholesale trade,424,Hispanic,15505.75,6881.25
+Harris,42,Wholesale trade,425,Hispanic,2625.5,7570.75
+Harris,42,Wholesale trade,423,Not Hispanic,62665.5,10789.5
+Harris,42,Wholesale trade,424,Not Hispanic,29935.75,11524.75
+Harris,42,Wholesale trade,425,Not Hispanic,7141.5,12328.25
+Dallas,42,Wholesale trade,423,Hispanic,19725.0,6891.0
+Dallas,42,Wholesale trade,424,Hispanic,11507.5,6416.25
+Dallas,42,Wholesale trade,425,Hispanic,1621.25,8174.25
+Dallas,42,Wholesale trade,423,Not Hispanic,53207.25,11657.5
+Dallas,42,Wholesale trade,424,Not Hispanic,27213.25,10426.5
+Dallas,42,Wholesale trade,425,Not Hispanic,6423.25,14172.5
+Tarrant,42,Wholesale trade,423,Hispanic,11040.5,6319.5
+Tarrant,42,Wholesale trade,424,Hispanic,5270.5,6202.25
+Tarrant,42,Wholesale trade,425,Hispanic,995.75,6672.25
+Tarrant,42,Wholesale trade,423,Not Hispanic,27454.75,9263.25
+Tarrant,42,Wholesale trade,424,Not Hispanic,11408.75,9673.0
+Tarrant,42,Wholesale trade,425,Not Hispanic,3133.75,11862.75
+Bexar,42,Wholesale trade,423,Hispanic,7648.0,6679.75
+Bexar,42,Wholesale trade,424,Hispanic,5738.5,5500.75
+Bexar,42,Wholesale trade,425,Hispanic,507.25,7218.0
+Bexar,42,Wholesale trade,423,Not Hispanic,9222.75,10822.5
+Bexar,42,Wholesale trade,424,Not Hispanic,4983.75,7736.75
+Bexar,42,Wholesale trade,425,Not Hispanic,1067.25,13567.25
+Travis,42,Wholesale trade,423,Hispanic,5359.5,8698.25
+Travis,42,Wholesale trade,424,Hispanic,2812.25,7286.5
+Travis,42,Wholesale trade,425,Hispanic,917.25,10898.0
+Travis,42,Wholesale trade,423,Not Hispanic,16591.25,15002.75
+Travis,42,Wholesale trade,424,Not Hispanic,6071.0,11206.5
+Travis,42,Wholesale trade,425,Not Hispanic,3903.5,17201.75
+Collin,42,Wholesale trade,423,Hispanic,2776.25,8810.0
+Collin,42,Wholesale trade,424,Hispanic,1426.0,7859.25
+Collin,42,Wholesale trade,425,Hispanic,507.0,8744.0
+Collin,42,Wholesale trade,423,Not Hispanic,13068.75,14358.0
+Collin,42,Wholesale trade,424,Not Hispanic,4662.0,11055.5
+Collin,42,Wholesale trade,425,Not Hispanic,2581.75,11897.25
+Denton,42,Wholesale trade,423,Hispanic,2815.0,6565.0
+Denton,42,Wholesale trade,424,Hispanic,1600.5,6691.75
+Denton,42,Wholesale trade,425,Hispanic,440.75,6134.5
+Denton,42,Wholesale trade,423,Not Hispanic,9004.0,10121.5
+Denton,42,Wholesale trade,424,Not Hispanic,3688.75,9221.25
+Denton,42,Wholesale trade,425,Not Hispanic,1397.25,10729.0
+Fort Bend,42,Wholesale trade,423,Hispanic,1947.0,6144.75
+Fort Bend,42,Wholesale trade,424,Hispanic,1484.25,6123.0
+Fort Bend,42,Wholesale trade,425,Hispanic,275.5,9627.75
+Fort Bend,42,Wholesale trade,423,Not Hispanic,4147.0,8797.0
+Fort Bend,42,Wholesale trade,424,Not Hispanic,2768.0,10429.5
+Fort Bend,42,Wholesale trade,425,Not Hispanic,863.25,17216.75
+Hidalgo,42,Wholesale trade,423,Hispanic,2979.5,5121.75
+Hidalgo,42,Wholesale trade,424,Hispanic,3654.5,4764.75
+Hidalgo,42,Wholesale trade,425,Hispanic,268.5,4762.75
+Hidalgo,42,Wholesale trade,423,Not Hispanic,1265.25,8031.75
+Hidalgo,42,Wholesale trade,424,Not Hispanic,1039.25,4992.25
+Hidalgo,42,Wholesale trade,425,Not Hispanic,195.0,8663.0
+Montgomery,42,Wholesale trade,423,Hispanic,1443.0,5997.5
+Montgomery,42,Wholesale trade,424,Hispanic,1053.0,7440.75
+Montgomery,42,Wholesale trade,425,Hispanic,153.25,8860.5
+Montgomery,42,Wholesale trade,423,Not Hispanic,3293.5,8917.75
+Montgomery,42,Wholesale trade,424,Not Hispanic,2832.25,11296.25
+Montgomery,42,Wholesale trade,425,Not Hispanic,656.0,12805.0
+Williamson,42,Wholesale trade,423,Hispanic,2162.75,11760.0
+Williamson,42,Wholesale trade,424,Hispanic,256.0,7135.5
+Williamson,42,Wholesale trade,425,Hispanic,140.5,7591.0
+Williamson,42,Wholesale trade,423,Not Hispanic,8629.5,16712.5
+Williamson,42,Wholesale trade,424,Not Hispanic,663.5,9580.75
+Williamson,42,Wholesale trade,425,Not Hispanic,516.25,10892.5
+Webb,42,Wholesale trade,423,Hispanic,1570.75,4666.25
+Webb,42,Wholesale trade,424,Hispanic,1017.25,5516.75
+Webb,42,Wholesale trade,425,Hispanic,159.0,4388.25
+Webb,42,Wholesale trade,423,Not Hispanic,513.75,7576.75
+Webb,42,Wholesale trade,424,Not Hispanic,238.25,6202.25
+Webb,42,Wholesale trade,425,Not Hispanic,68.75,7315.0
+Cameron,42,Wholesale trade,423,Hispanic,1331.5,4605.0
+Cameron,42,Wholesale trade,424,Hispanic,890.75,4968.5
+Cameron,42,Wholesale trade,425,Hispanic,121.5,4068.75
+Cameron,42,Wholesale trade,423,Not Hispanic,545.5,6610.25
+Cameron,42,Wholesale trade,424,Not Hispanic,244.25,5455.5
+Cameron,42,Wholesale trade,425,Not Hispanic,97.75,8653.75
 El Paso,44-45,Retail trade,441,Hispanic,5288.25,5063.75
 El Paso,44-45,Retail trade,444,Hispanic,2088.0,3340.0
 El Paso,44-45,Retail trade,445,Hispanic,4997.0,2726.25
@@ -1084,6 +1361,360 @@ Cameron,48-49,Transportation and warehousing,487,Not Hispanic,28.25,2915.0
 Cameron,48-49,Transportation and warehousing,488,Not Hispanic,220.25,5345.0
 Cameron,48-49,Transportation and warehousing,492,Not Hispanic,146.75,4348.5
 Cameron,48-49,Transportation and warehousing,493,Not Hispanic,119.5,10996.25
+El Paso,51,Information,512,Hispanic,627.25,1656.25
+El Paso,51,Information,513,Hispanic,164.5,7611.25
+El Paso,51,Information,516,Hispanic,276.0,4823.75
+El Paso,51,Information,517,Hispanic,3220.0,5800.75
+El Paso,51,Information,518,Hispanic,648.0,3911.0
+El Paso,51,Information,519,Hispanic,310.0,4929.0
+El Paso,51,Information,512,Not Hispanic,271.25,2118.75
+El Paso,51,Information,513,Not Hispanic,329.25,11699.5
+El Paso,51,Information,516,Not Hispanic,115.75,6567.0
+El Paso,51,Information,517,Not Hispanic,991.25,8211.25
+El Paso,51,Information,518,Not Hispanic,397.5,8686.25
+El Paso,51,Information,519,Not Hispanic,94.0,5819.5
+Harris,51,Information,512,Hispanic,918.25,2400.5
+Harris,51,Information,513,Hispanic,1029.75,8445.5
+Harris,51,Information,516,Hispanic,761.25,7459.5
+Harris,51,Information,517,Hispanic,2949.75,7444.75
+Harris,51,Information,518,Hispanic,666.0,9444.25
+Harris,51,Information,519,Hispanic,403.0,7141.5
+Harris,51,Information,512,Not Hispanic,1735.25,2941.25
+Harris,51,Information,513,Not Hispanic,4702.5,11985.75
+Harris,51,Information,516,Not Hispanic,1693.75,9937.5
+Harris,51,Information,517,Not Hispanic,6573.25,9470.75
+Harris,51,Information,518,Not Hispanic,2857.75,11770.75
+Harris,51,Information,519,Not Hispanic,940.75,8423.5
+Dallas,51,Information,512,Hispanic,677.75,3465.5
+Dallas,51,Information,513,Hispanic,1549.0,8784.0
+Dallas,51,Information,516,Hispanic,634.75,7631.0
+Dallas,51,Information,517,Hispanic,3507.75,10963.25
+Dallas,51,Information,518,Hispanic,1331.0,9641.0
+Dallas,51,Information,519,Hispanic,394.5,6752.0
+Dallas,51,Information,512,Not Hispanic,2670.25,4375.5
+Dallas,51,Information,513,Not Hispanic,8589.0,11900.5
+Dallas,51,Information,516,Not Hispanic,2591.0,12945.75
+Dallas,51,Information,517,Not Hispanic,17935.0,15383.25
+Dallas,51,Information,518,Not Hispanic,7174.0,14575.75
+Dallas,51,Information,519,Not Hispanic,1224.25,9789.25
+Tarrant,51,Information,512,Hispanic,637.25,2095.75
+Tarrant,51,Information,513,Hispanic,232.5,7231.5
+Tarrant,51,Information,516,Hispanic,321.5,8352.75
+Tarrant,51,Information,517,Hispanic,697.0,9275.25
+Tarrant,51,Information,518,Hispanic,230.0,9243.5
+Tarrant,51,Information,519,Hispanic,211.5,12344.75
+Tarrant,51,Information,512,Not Hispanic,1875.0,3679.5
+Tarrant,51,Information,513,Not Hispanic,1455.75,9486.0
+Tarrant,51,Information,516,Not Hispanic,990.75,10201.25
+Tarrant,51,Information,517,Not Hispanic,3167.25,12515.75
+Tarrant,51,Information,518,Not Hispanic,1177.0,14986.75
+Tarrant,51,Information,519,Not Hispanic,689.75,15624.25
+Bexar,51,Information,512,Hispanic,742.0,2478.25
+Bexar,51,Information,513,Hispanic,887.0,8757.75
+Bexar,51,Information,516,Hispanic,512.75,6599.25
+Bexar,51,Information,517,Hispanic,3782.0,7157.75
+Bexar,51,Information,518,Hispanic,1504.5,6171.5
+Bexar,51,Information,519,Hispanic,430.75,6406.5
+Bexar,51,Information,512,Not Hispanic,657.25,3047.25
+Bexar,51,Information,513,Not Hispanic,2147.0,14712.75
+Bexar,51,Information,516,Not Hispanic,720.5,9179.25
+Bexar,51,Information,517,Not Hispanic,2998.0,8663.5
+Bexar,51,Information,518,Not Hispanic,2262.25,10056.75
+Bexar,51,Information,519,Not Hispanic,291.0,7765.75
+Travis,51,Information,512,Hispanic,922.75,3363.0
+Travis,51,Information,513,Hispanic,3132.5,12539.75
+Travis,51,Information,516,Hispanic,543.5,6928.75
+Travis,51,Information,517,Hispanic,1394.25,9146.5
+Travis,51,Information,518,Hispanic,2071.5,13853.75
+Travis,51,Information,519,Hispanic,361.5,8617.75
+Travis,51,Information,512,Not Hispanic,3908.5,3901.0
+Travis,51,Information,513,Not Hispanic,14920.75,17434.25
+Travis,51,Information,516,Not Hispanic,1686.0,13104.75
+Travis,51,Information,517,Not Hispanic,4457.25,13481.75
+Travis,51,Information,518,Not Hispanic,10347.25,20198.0
+Travis,51,Information,519,Not Hispanic,1286.75,12017.75
+Collin,51,Information,512,Hispanic,319.75,4053.0
+Collin,51,Information,513,Hispanic,926.0,12587.75
+Collin,51,Information,516,Hispanic,53.5,16902.0
+Collin,51,Information,517,Hispanic,1643.25,9470.0
+Collin,51,Information,518,Hispanic,1165.5,8440.75
+Collin,51,Information,519,Hispanic,110.25,7006.5
+Collin,51,Information,512,Not Hispanic,1142.75,6308.25
+Collin,51,Information,513,Not Hispanic,6184.0,19340.25
+Collin,51,Information,516,Not Hispanic,291.0,21136.75
+Collin,51,Information,517,Not Hispanic,7094.5,14264.75
+Collin,51,Information,518,Not Hispanic,6182.25,12012.25
+Collin,51,Information,519,Not Hispanic,463.25,9288.75
+Denton,51,Information,512,Hispanic,234.75,2727.25
+Denton,51,Information,513,Hispanic,107.75,8927.0
+Denton,51,Information,516,Hispanic,4.25,8570.0
+Denton,51,Information,517,Hispanic,141.0,7729.25
+Denton,51,Information,518,Hispanic,592.0,18294.75
+Denton,51,Information,519,Hispanic,25.0,5677.25
+Denton,51,Information,512,Not Hispanic,704.25,4783.25
+Denton,51,Information,513,Not Hispanic,759.5,10978.75
+Denton,51,Information,516,Not Hispanic,33.25,5848.5
+Denton,51,Information,517,Not Hispanic,765.0,10387.25
+Denton,51,Information,518,Not Hispanic,4633.0,20870.5
+Denton,51,Information,519,Not Hispanic,117.25,6661.5
+Fort Bend,51,Information,512,Hispanic,151.25,2010.0
+Fort Bend,51,Information,513,Hispanic,43.5,7786.75
+Fort Bend,51,Information,516,Hispanic,25.5,1538.5
+Fort Bend,51,Information,517,Hispanic,214.5,7084.75
+Fort Bend,51,Information,518,Hispanic,68.0,5848.75
+Fort Bend,51,Information,519,Hispanic,86.5,4749.0
+Fort Bend,51,Information,512,Not Hispanic,422.0,2618.5
+Fort Bend,51,Information,513,Not Hispanic,259.25,10168.5
+Fort Bend,51,Information,516,Not Hispanic,210.25,937.5
+Fort Bend,51,Information,517,Not Hispanic,565.25,9119.25
+Fort Bend,51,Information,518,Not Hispanic,275.0,8540.5
+Fort Bend,51,Information,519,Not Hispanic,225.25,5231.75
+Hidalgo,51,Information,512,Hispanic,301.75,1760.5
+Hidalgo,51,Information,513,Hispanic,99.0,3285.0
+Hidalgo,51,Information,516,Hispanic,160.0,6052.75
+Hidalgo,51,Information,517,Hispanic,2782.0,5387.75
+Hidalgo,51,Information,518,Hispanic,160.25,5045.75
+Hidalgo,51,Information,519,Hispanic,238.25,4471.25
+Hidalgo,51,Information,512,Not Hispanic,77.5,1196.5
+Hidalgo,51,Information,513,Not Hispanic,55.25,7533.25
+Hidalgo,51,Information,516,Not Hispanic,41.25,8674.25
+Hidalgo,51,Information,517,Not Hispanic,400.75,5279.0
+Hidalgo,51,Information,518,Not Hispanic,174.25,8715.5
+Hidalgo,51,Information,519,Not Hispanic,26.0,4524.75
+Montgomery,51,Information,512,Hispanic,103.5,2020.25
+Montgomery,51,Information,513,Hispanic,85.5,7796.0
+Montgomery,51,Information,516,Hispanic,10.0,5043.75
+Montgomery,51,Information,517,Hispanic,183.75,6586.0
+Montgomery,51,Information,518,Hispanic,73.25,8749.75
+Montgomery,51,Information,519,Hispanic,38.75,4909.75
+Montgomery,51,Information,512,Not Hispanic,271.5,4317.0
+Montgomery,51,Information,513,Not Hispanic,394.0,9988.75
+Montgomery,51,Information,516,Not Hispanic,37.75,8377.0
+Montgomery,51,Information,517,Not Hispanic,619.0,9898.0
+Montgomery,51,Information,518,Not Hispanic,290.75,9771.0
+Montgomery,51,Information,519,Not Hispanic,155.5,6304.0
+Williamson,51,Information,512,Hispanic,296.0,6766.0
+Williamson,51,Information,513,Hispanic,168.75,11262.75
+Williamson,51,Information,516,Hispanic,16.75,8735.25
+Williamson,51,Information,517,Hispanic,189.25,7170.75
+Williamson,51,Information,518,Hispanic,83.25,13167.5
+Williamson,51,Information,519,Hispanic,32.25,5000.75
+Williamson,51,Information,512,Not Hispanic,1057.5,13565.75
+Williamson,51,Information,513,Not Hispanic,904.5,13298.75
+Williamson,51,Information,516,Not Hispanic,132.5,12258.75
+Williamson,51,Information,517,Not Hispanic,397.5,8287.5
+Williamson,51,Information,518,Not Hispanic,456.75,14585.25
+Williamson,51,Information,519,Not Hispanic,123.75,8521.0
+Webb,51,Information,512,Hispanic,125.75,1462.25
+Webb,51,Information,513,Hispanic,14.5,5623.0
+Webb,51,Information,516,Hispanic,91.25,3356.5
+Webb,51,Information,517,Hispanic,156.0,5383.25
+Webb,51,Information,518,Hispanic,25.5,4633.25
+Webb,51,Information,519,Hispanic,51.0,6175.75
+Webb,51,Information,512,Not Hispanic,37.0,1332.75
+Webb,51,Information,513,Not Hispanic,10.75,27663.0
+Webb,51,Information,516,Not Hispanic,25.25,4909.75
+Webb,51,Information,517,Not Hispanic,32.5,4113.75
+Webb,51,Information,518,Not Hispanic,15.5,15804.75
+Webb,51,Information,519,Not Hispanic,4.75,5004.25
+Cameron,51,Information,512,Hispanic,118.25,1892.75
+Cameron,51,Information,513,Hispanic,36.5,4423.0
+Cameron,51,Information,516,Hispanic,68.0,4364.5
+Cameron,51,Information,517,Hispanic,753.25,6026.0
+Cameron,51,Information,518,Hispanic,8.25,35483.5
+Cameron,51,Information,519,Hispanic,75.5,5890.75
+Cameron,51,Information,512,Not Hispanic,37.25,1801.75
+Cameron,51,Information,513,Not Hispanic,47.5,25786.75
+Cameron,51,Information,516,Not Hispanic,34.25,5025.75
+Cameron,51,Information,517,Not Hispanic,133.75,6234.75
+Cameron,51,Information,518,Not Hispanic,9.25,13588.75
+Cameron,51,Information,519,Not Hispanic,9.75,5897.25
+El Paso,52,Finance and insurance,522,Hispanic,2941.5,5741.0
+El Paso,52,Finance and insurance,523,Hispanic,728.25,6316.0
+El Paso,52,Finance and insurance,524,Hispanic,2833.25,6290.25
+El Paso,52,Finance and insurance,525,Hispanic,13.0,8885.75
+El Paso,52,Finance and insurance,522,Not Hispanic,1265.5,9351.5
+El Paso,52,Finance and insurance,523,Not Hispanic,322.75,11270.5
+El Paso,52,Finance and insurance,524,Not Hispanic,1122.0,8207.75
+El Paso,52,Finance and insurance,525,Not Hispanic,4.75,4954.5
+Harris,52,Finance and insurance,522,Hispanic,12498.5,6713.75
+Harris,52,Finance and insurance,523,Hispanic,3733.5,14790.75
+Harris,52,Finance and insurance,524,Hispanic,9213.25,6251.75
+Harris,52,Finance and insurance,525,Hispanic,289.5,18314.75
+Harris,52,Finance and insurance,522,Not Hispanic,24410.5,11808.0
+Harris,52,Finance and insurance,523,Not Hispanic,15011.0,25224.25
+Harris,52,Finance and insurance,524,Not Hispanic,24466.25,10875.0
+Harris,52,Finance and insurance,525,Not Hispanic,666.5,24241.75
+Dallas,52,Finance and insurance,521,Hispanic,245.0,9288.5
+Dallas,52,Finance and insurance,522,Hispanic,12990.5,7433.25
+Dallas,52,Finance and insurance,523,Hispanic,2429.75,11570.0
+Dallas,52,Finance and insurance,524,Hispanic,12803.0,6660.5
+Dallas,52,Finance and insurance,525,Hispanic,70.5,10617.5
+Dallas,52,Finance and insurance,521,Not Hispanic,1193.0,11825.25
+Dallas,52,Finance and insurance,522,Not Hispanic,49202.0,11808.5
+Dallas,52,Finance and insurance,523,Not Hispanic,16194.5,21906.5
+Dallas,52,Finance and insurance,524,Not Hispanic,47473.5,10043.0
+Dallas,52,Finance and insurance,525,Not Hispanic,381.75,17713.0
+Tarrant,52,Finance and insurance,522,Hispanic,5902.0,6728.25
+Tarrant,52,Finance and insurance,523,Hispanic,2082.25,9454.25
+Tarrant,52,Finance and insurance,524,Hispanic,3280.25,5773.0
+Tarrant,52,Finance and insurance,525,Hispanic,22.0,3015.0
+Tarrant,52,Finance and insurance,522,Not Hispanic,16950.75,10781.5
+Tarrant,52,Finance and insurance,523,Not Hispanic,10809.0,14401.25
+Tarrant,52,Finance and insurance,524,Not Hispanic,12110.5,8717.5
+Tarrant,52,Finance and insurance,525,Not Hispanic,141.25,7059.0
+Bexar,52,Finance and insurance,521,Hispanic,18.25,9467.5
+Bexar,52,Finance and insurance,522,Hispanic,19771.75,6188.0
+Bexar,52,Finance and insurance,523,Hispanic,2177.75,9534.5
+Bexar,52,Finance and insurance,524,Hispanic,19763.75,6561.0
+Bexar,52,Finance and insurance,525,Hispanic,38.5,2448.25
+Bexar,52,Finance and insurance,521,Not Hispanic,38.75,11065.0
+Bexar,52,Finance and insurance,522,Not Hispanic,14524.25,9705.25
+Bexar,52,Finance and insurance,523,Not Hispanic,3486.75,19264.0
+Bexar,52,Finance and insurance,524,Not Hispanic,25936.5,9451.0
+Bexar,52,Finance and insurance,525,Not Hispanic,51.25,8308.25
+Travis,52,Finance and insurance,522,Hispanic,4752.75,6921.5
+Travis,52,Finance and insurance,523,Hispanic,2030.5,10997.25
+Travis,52,Finance and insurance,524,Hispanic,3107.25,7043.0
+Travis,52,Finance and insurance,525,Hispanic,137.25,11265.75
+Travis,52,Finance and insurance,522,Not Hispanic,10545.5,12568.5
+Travis,52,Finance and insurance,523,Not Hispanic,9971.75,20844.75
+Travis,52,Finance and insurance,524,Not Hispanic,9275.0,11138.5
+Travis,52,Finance and insurance,525,Not Hispanic,619.25,25626.75
+Collin,52,Finance and insurance,522,Hispanic,6314.75,8216.75
+Collin,52,Finance and insurance,523,Hispanic,644.5,11008.75
+Collin,52,Finance and insurance,524,Hispanic,6261.5,6663.25
+Collin,52,Finance and insurance,525,Hispanic,6.75,6276.0
+Collin,52,Finance and insurance,522,Not Hispanic,30639.0,12158.25
+Collin,52,Finance and insurance,523,Not Hispanic,4610.0,16504.0
+Collin,52,Finance and insurance,524,Not Hispanic,32584.0,8443.25
+Collin,52,Finance and insurance,525,Not Hispanic,34.5,10791.25
+Denton,52,Finance and insurance,522,Hispanic,1093.0,7036.75
+Denton,52,Finance and insurance,523,Hispanic,861.75,8514.75
+Denton,52,Finance and insurance,524,Hispanic,738.5,6463.0
+Denton,52,Finance and insurance,525,Hispanic,16.5,4934.0
+Denton,52,Finance and insurance,522,Not Hispanic,4320.25,10789.5
+Denton,52,Finance and insurance,523,Not Hispanic,4677.0,12010.0
+Denton,52,Finance and insurance,524,Not Hispanic,2836.25,9482.0
+Denton,52,Finance and insurance,525,Not Hispanic,60.0,8103.0
+Fort Bend,52,Finance and insurance,522,Hispanic,935.5,6058.25
+Fort Bend,52,Finance and insurance,523,Hispanic,149.75,13129.25
+Fort Bend,52,Finance and insurance,524,Hispanic,758.5,5720.0
+Fort Bend,52,Finance and insurance,525,Hispanic,4.0,3022.0
+Fort Bend,52,Finance and insurance,522,Not Hispanic,1968.25,9623.0
+Fort Bend,52,Finance and insurance,523,Not Hispanic,851.25,18420.75
+Fort Bend,52,Finance and insurance,524,Not Hispanic,2022.25,8462.75
+Fort Bend,52,Finance and insurance,525,Not Hispanic,10.75,2789.5
+Hidalgo,52,Finance and insurance,522,Hispanic,3245.75,5439.25
+Hidalgo,52,Finance and insurance,523,Hispanic,291.25,7792.25
+Hidalgo,52,Finance and insurance,524,Hispanic,2009.25,4483.25
+Hidalgo,52,Finance and insurance,525,Hispanic,9.25,5364.25
+Hidalgo,52,Finance and insurance,522,Not Hispanic,754.25,8461.0
+Hidalgo,52,Finance and insurance,523,Not Hispanic,127.0,10295.0
+Hidalgo,52,Finance and insurance,524,Not Hispanic,411.75,5028.25
+Montgomery,52,Finance and insurance,522,Hispanic,1226.5,6323.5
+Montgomery,52,Finance and insurance,523,Hispanic,212.0,12003.5
+Montgomery,52,Finance and insurance,524,Hispanic,1020.25,5692.0
+Montgomery,52,Finance and insurance,525,Hispanic,9.75,5699.75
+Montgomery,52,Finance and insurance,522,Not Hispanic,2700.0,9657.5
+Montgomery,52,Finance and insurance,523,Not Hispanic,1021.0,17283.0
+Montgomery,52,Finance and insurance,524,Not Hispanic,2355.25,8019.25
+Montgomery,52,Finance and insurance,525,Not Hispanic,45.5,7431.25
+Williamson,52,Finance and insurance,522,Hispanic,1296.0,8293.25
+Williamson,52,Finance and insurance,523,Hispanic,59.5,9318.5
+Williamson,52,Finance and insurance,524,Hispanic,2477.5,6597.0
+Williamson,52,Finance and insurance,522,Not Hispanic,3551.0,12627.0
+Williamson,52,Finance and insurance,523,Not Hispanic,452.5,15790.75
+Williamson,52,Finance and insurance,524,Not Hispanic,6202.0,8020.25
+Williamson,52,Finance and insurance,525,Not Hispanic,8.25,3554.5
+Webb,52,Finance and insurance,522,Hispanic,1678.25,4935.75
+Webb,52,Finance and insurance,523,Hispanic,123.0,6340.25
+Webb,52,Finance and insurance,524,Hispanic,337.0,3778.75
+Webb,52,Finance and insurance,525,Hispanic,5.5,5003.5
+Webb,52,Finance and insurance,522,Not Hispanic,353.25,5713.25
+Webb,52,Finance and insurance,523,Not Hispanic,59.25,7944.25
+Webb,52,Finance and insurance,524,Not Hispanic,68.0,4644.5
+Webb,52,Finance and insurance,525,Not Hispanic,3.5,5599.25
+Cameron,52,Finance and insurance,522,Hispanic,1567.5,4840.5
+Cameron,52,Finance and insurance,523,Hispanic,80.5,6831.25
+Cameron,52,Finance and insurance,524,Hispanic,932.0,3816.75
+Cameron,52,Finance and insurance,522,Not Hispanic,374.75,7509.75
+Cameron,52,Finance and insurance,523,Not Hispanic,61.25,13103.75
+Cameron,52,Finance and insurance,524,Not Hispanic,263.5,6404.5
+El Paso,53,Real estate and rental,531,Hispanic,2508.25,4222.0
+El Paso,53,Real estate and rental,532,Hispanic,1680.0,4952.5
+El Paso,53,Real estate and rental,531,Not Hispanic,1088.75,6480.25
+El Paso,53,Real estate and rental,532,Not Hispanic,601.75,5513.0
+El Paso,53,Real estate and rental,533,Not Hispanic,5.75,17134.5
+Harris,53,Real estate and rental,531,Hispanic,14734.5,5496.75
+Harris,53,Real estate and rental,532,Hispanic,5822.0,6068.25
+Harris,53,Real estate and rental,533,Hispanic,182.75,7993.75
+Harris,53,Real estate and rental,531,Not Hispanic,24405.5,8917.75
+Harris,53,Real estate and rental,532,Not Hispanic,10511.0,8135.5
+Harris,53,Real estate and rental,533,Not Hispanic,692.25,11211.0
+Dallas,53,Real estate and rental,531,Hispanic,12327.75,6391.0
+Dallas,53,Real estate and rental,532,Hispanic,3696.0,6137.0
+Dallas,53,Real estate and rental,533,Hispanic,93.0,14453.25
+Dallas,53,Real estate and rental,531,Not Hispanic,29319.25,11493.75
+Dallas,53,Real estate and rental,532,Not Hispanic,9087.5,7608.5
+Dallas,53,Real estate and rental,533,Not Hispanic,500.0,17634.0
+Tarrant,53,Real estate and rental,531,Hispanic,3777.75,5139.5
+Tarrant,53,Real estate and rental,532,Hispanic,1634.25,5994.25
+Tarrant,53,Real estate and rental,533,Hispanic,6.5,6290.0
+Tarrant,53,Real estate and rental,531,Not Hispanic,8625.25,6802.0
+Tarrant,53,Real estate and rental,532,Not Hispanic,4072.0,7569.75
+Tarrant,53,Real estate and rental,533,Not Hispanic,83.0,10356.0
+Bexar,53,Real estate and rental,531,Hispanic,6736.25,5127.25
+Bexar,53,Real estate and rental,532,Hispanic,2355.0,4919.25
+Bexar,53,Real estate and rental,533,Hispanic,41.0,6345.0
+Bexar,53,Real estate and rental,531,Not Hispanic,6309.5,7631.75
+Bexar,53,Real estate and rental,532,Not Hispanic,2846.75,6371.0
+Bexar,53,Real estate and rental,533,Not Hispanic,51.5,10143.5
+Travis,53,Real estate and rental,531,Hispanic,6380.0,5474.75
+Travis,53,Real estate and rental,532,Hispanic,1187.25,5845.0
+Travis,53,Real estate and rental,533,Hispanic,50.75,7905.25
+Travis,53,Real estate and rental,531,Not Hispanic,11636.75,8344.25
+Travis,53,Real estate and rental,532,Not Hispanic,2549.25,7278.5
+Travis,53,Real estate and rental,533,Not Hispanic,253.5,11143.5
+Collin,53,Real estate and rental,531,Hispanic,2233.5,5728.25
+Collin,53,Real estate and rental,532,Hispanic,395.75,6240.5
+Collin,53,Real estate and rental,533,Hispanic,21.0,7150.0
+Collin,53,Real estate and rental,531,Not Hispanic,6524.0,8082.5
+Collin,53,Real estate and rental,532,Not Hispanic,1448.5,9827.25
+Collin,53,Real estate and rental,533,Not Hispanic,73.25,11540.5
+Denton,53,Real estate and rental,531,Hispanic,1371.0,5062.0
+Denton,53,Real estate and rental,532,Hispanic,245.25,5882.25
+Denton,53,Real estate and rental,531,Not Hispanic,3566.75,6213.75
+Denton,53,Real estate and rental,532,Not Hispanic,757.75,7378.25
+Denton,53,Real estate and rental,533,Not Hispanic,20.5,7851.5
+Fort Bend,53,Real estate and rental,531,Hispanic,1024.25,4486.0
+Fort Bend,53,Real estate and rental,532,Hispanic,275.5,5728.0
+Fort Bend,53,Real estate and rental,531,Not Hispanic,1956.75,5779.0
+Fort Bend,53,Real estate and rental,532,Not Hispanic,498.25,7348.0
+Fort Bend,53,Real estate and rental,533,Not Hispanic,5.0,4506.0
+Hidalgo,53,Real estate and rental,531,Hispanic,1485.0,3370.0
+Hidalgo,53,Real estate and rental,532,Hispanic,518.5,4136.5
+Hidalgo,53,Real estate and rental,531,Not Hispanic,428.75,5095.75
+Hidalgo,53,Real estate and rental,532,Not Hispanic,173.75,5970.75
+Montgomery,53,Real estate and rental,531,Hispanic,902.0,5623.75
+Montgomery,53,Real estate and rental,532,Hispanic,270.0,7391.75
+Montgomery,53,Real estate and rental,531,Not Hispanic,2287.5,7607.75
+Montgomery,53,Real estate and rental,532,Not Hispanic,580.5,9214.0
+Montgomery,53,Real estate and rental,533,Not Hispanic,6.0,7519.75
+Williamson,53,Real estate and rental,531,Hispanic,914.25,5474.25
+Williamson,53,Real estate and rental,532,Hispanic,271.25,6321.5
+Williamson,53,Real estate and rental,533,Hispanic,4.5,8703.0
+Williamson,53,Real estate and rental,531,Not Hispanic,1883.5,6492.25
+Williamson,53,Real estate and rental,532,Not Hispanic,523.0,7933.5
+Williamson,53,Real estate and rental,533,Not Hispanic,32.75,11855.5
+Webb,53,Real estate and rental,531,Hispanic,660.25,4091.0
+Webb,53,Real estate and rental,532,Hispanic,432.0,4887.75
+Webb,53,Real estate and rental,531,Not Hispanic,139.5,5662.75
+Webb,53,Real estate and rental,532,Not Hispanic,431.25,4558.5
+Cameron,53,Real estate and rental,531,Hispanic,878.0,3305.5
+Cameron,53,Real estate and rental,532,Hispanic,503.5,4416.25
+Cameron,53,Real estate and rental,531,Not Hispanic,427.5,4481.0
+Cameron,53,Real estate and rental,532,Not Hispanic,143.75,4211.5
 El Paso,54,"Professional, scientific and technical services",541,Hispanic,10005.0,5326.5
 El Paso,54,"Professional, scientific and technical services",541,Not Hispanic,5824.5,8207.25
 Harris,54,"Professional, scientific and technical services",541,Hispanic,60040.0,8152.25
@@ -1112,6 +1743,34 @@ Webb,54,"Professional, scientific and technical services",541,Hispanic,2459.0,47
 Webb,54,"Professional, scientific and technical services",541,Not Hispanic,754.0,7210.25
 Cameron,54,"Professional, scientific and technical services",541,Hispanic,3604.25,7138.75
 Cameron,54,"Professional, scientific and technical services",541,Not Hispanic,2037.5,12433.25
+El Paso,55,Management of companies,551,Hispanic,1630.0,5787.25
+El Paso,55,Management of companies,551,Not Hispanic,536.0,9799.25
+Harris,55,Management of companies,551,Hispanic,11944.5,9031.0
+Harris,55,Management of companies,551,Not Hispanic,31055.0,17158.75
+Dallas,55,Management of companies,551,Hispanic,9587.0,6847.25
+Dallas,55,Management of companies,551,Not Hispanic,33584.75,12200.25
+Tarrant,55,Management of companies,551,Hispanic,2138.0,5717.0
+Tarrant,55,Management of companies,551,Not Hispanic,6250.25,10057.25
+Bexar,55,Management of companies,551,Hispanic,7264.25,6270.25
+Bexar,55,Management of companies,551,Not Hispanic,6009.0,11940.25
+Travis,55,Management of companies,551,Hispanic,4788.5,8144.25
+Travis,55,Management of companies,551,Not Hispanic,13467.0,15145.75
+Collin,55,Management of companies,551,Hispanic,2869.0,8032.25
+Collin,55,Management of companies,551,Not Hispanic,13175.25,13361.75
+Denton,55,Management of companies,551,Hispanic,694.75,7339.0
+Denton,55,Management of companies,551,Not Hispanic,2548.25,9621.25
+Fort Bend,55,Management of companies,551,Hispanic,408.75,5904.5
+Fort Bend,55,Management of companies,551,Not Hispanic,843.25,8978.5
+Hidalgo,55,Management of companies,551,Hispanic,1129.0,4865.0
+Hidalgo,55,Management of companies,551,Not Hispanic,531.0,3925.75
+Montgomery,55,Management of companies,551,Hispanic,997.75,9689.5
+Montgomery,55,Management of companies,551,Not Hispanic,3665.75,14511.25
+Williamson,55,Management of companies,551,Hispanic,376.75,5276.25
+Williamson,55,Management of companies,551,Not Hispanic,674.25,10435.0
+Webb,55,Management of companies,551,Hispanic,101.25,4495.5
+Webb,55,Management of companies,551,Not Hispanic,21.75,4611.0
+Cameron,55,Management of companies,551,Hispanic,298.0,3965.25
+Cameron,55,Management of companies,551,Not Hispanic,44.75,7167.25
 El Paso,56,"Administrative, support and waste services",561,Hispanic,17796.75,3809.5
 El Paso,56,"Administrative, support and waste services",562,Hispanic,1010.0,5905.0
 El Paso,56,"Administrative, support and waste services",561,Not Hispanic,9488.0,4964.5
@@ -1308,6 +1967,90 @@ Cameron,62,Health care and social assistance,621,Not Hispanic,3094.75,5449.75
 Cameron,62,Health care and social assistance,622,Not Hispanic,938.25,6813.25
 Cameron,62,Health care and social assistance,623,Not Hispanic,725.0,3863.5
 Cameron,62,Health care and social assistance,624,Not Hispanic,1212.0,1950.25
+El Paso,71,"Arts, entertainment and recreation",711,Hispanic,490.25,1823.75
+El Paso,71,"Arts, entertainment and recreation",712,Hispanic,810.0,5578.25
+El Paso,71,"Arts, entertainment and recreation",713,Hispanic,2374.75,2575.25
+El Paso,71,"Arts, entertainment and recreation",711,Not Hispanic,288.5,2993.75
+El Paso,71,"Arts, entertainment and recreation",712,Not Hispanic,195.75,5374.25
+El Paso,71,"Arts, entertainment and recreation",713,Not Hispanic,926.75,3182.5
+Harris,71,"Arts, entertainment and recreation",711,Hispanic,1987.0,5907.75
+Harris,71,"Arts, entertainment and recreation",712,Hispanic,1570.25,4526.25
+Harris,71,"Arts, entertainment and recreation",713,Hispanic,5808.0,2620.5
+Harris,71,"Arts, entertainment and recreation",711,Not Hispanic,5941.25,13952.5
+Harris,71,"Arts, entertainment and recreation",712,Not Hispanic,3189.25,5677.25
+Harris,71,"Arts, entertainment and recreation",713,Not Hispanic,12673.25,2751.75
+Dallas,71,"Arts, entertainment and recreation",711,Hispanic,985.25,6384.25
+Dallas,71,"Arts, entertainment and recreation",712,Hispanic,1458.75,5765.75
+Dallas,71,"Arts, entertainment and recreation",713,Hispanic,4060.25,3170.5
+Dallas,71,"Arts, entertainment and recreation",711,Not Hispanic,4286.75,10425.5
+Dallas,71,"Arts, entertainment and recreation",712,Not Hispanic,3400.0,7250.25
+Dallas,71,"Arts, entertainment and recreation",713,Not Hispanic,10755.0,4001.0
+Tarrant,71,"Arts, entertainment and recreation",711,Hispanic,1151.25,5421.0
+Tarrant,71,"Arts, entertainment and recreation",712,Hispanic,757.75,3981.75
+Tarrant,71,"Arts, entertainment and recreation",713,Hispanic,3165.25,2870.0
+Tarrant,71,"Arts, entertainment and recreation",711,Not Hispanic,4530.5,9206.25
+Tarrant,71,"Arts, entertainment and recreation",712,Not Hispanic,2516.25,5118.75
+Tarrant,71,"Arts, entertainment and recreation",713,Not Hispanic,9386.0,3341.5
+Bexar,71,"Arts, entertainment and recreation",711,Hispanic,1474.75,2349.75
+Bexar,71,"Arts, entertainment and recreation",712,Hispanic,1554.5,4910.25
+Bexar,71,"Arts, entertainment and recreation",713,Hispanic,5624.25,2140.0
+Bexar,71,"Arts, entertainment and recreation",711,Not Hispanic,1793.5,7017.5
+Bexar,71,"Arts, entertainment and recreation",712,Not Hispanic,1208.75,5542.5
+Bexar,71,"Arts, entertainment and recreation",713,Not Hispanic,6241.25,2462.75
+Travis,71,"Arts, entertainment and recreation",711,Hispanic,915.5,4261.5
+Travis,71,"Arts, entertainment and recreation",712,Hispanic,735.5,7153.75
+Travis,71,"Arts, entertainment and recreation",713,Hispanic,2751.25,2622.5
+Travis,71,"Arts, entertainment and recreation",711,Not Hispanic,3068.25,5910.75
+Travis,71,"Arts, entertainment and recreation",712,Not Hispanic,1520.0,8490.25
+Travis,71,"Arts, entertainment and recreation",713,Not Hispanic,7537.0,3404.75
+Collin,71,"Arts, entertainment and recreation",711,Hispanic,377.25,27680.75
+Collin,71,"Arts, entertainment and recreation",712,Hispanic,209.5,5159.25
+Collin,71,"Arts, entertainment and recreation",713,Hispanic,1486.75,2466.5
+Collin,71,"Arts, entertainment and recreation",711,Not Hispanic,1819.25,28519.5
+Collin,71,"Arts, entertainment and recreation",712,Not Hispanic,1077.75,5902.5
+Collin,71,"Arts, entertainment and recreation",713,Not Hispanic,6372.75,2719.5
+Denton,71,"Arts, entertainment and recreation",711,Hispanic,127.25,4245.75
+Denton,71,"Arts, entertainment and recreation",712,Hispanic,5.25,1653.25
+Denton,71,"Arts, entertainment and recreation",713,Hispanic,1159.5,2742.75
+Denton,71,"Arts, entertainment and recreation",711,Not Hispanic,550.75,6324.25
+Denton,71,"Arts, entertainment and recreation",712,Not Hispanic,23.25,2759.75
+Denton,71,"Arts, entertainment and recreation",713,Not Hispanic,4236.25,3209.75
+Fort Bend,71,"Arts, entertainment and recreation",711,Hispanic,143.75,1948.5
+Fort Bend,71,"Arts, entertainment and recreation",712,Hispanic,63.0,5025.25
+Fort Bend,71,"Arts, entertainment and recreation",713,Hispanic,1044.0,2337.5
+Fort Bend,71,"Arts, entertainment and recreation",711,Not Hispanic,529.0,2395.25
+Fort Bend,71,"Arts, entertainment and recreation",712,Not Hispanic,209.0,5212.75
+Fort Bend,71,"Arts, entertainment and recreation",713,Not Hispanic,2693.25,2115.25
+Hidalgo,71,"Arts, entertainment and recreation",711,Hispanic,361.0,3082.5
+Hidalgo,71,"Arts, entertainment and recreation",712,Hispanic,1220.0,4282.25
+Hidalgo,71,"Arts, entertainment and recreation",713,Hispanic,1406.0,2012.25
+Hidalgo,71,"Arts, entertainment and recreation",711,Not Hispanic,332.0,3092.25
+Hidalgo,71,"Arts, entertainment and recreation",712,Not Hispanic,158.0,3790.5
+Hidalgo,71,"Arts, entertainment and recreation",713,Not Hispanic,425.0,2170.25
+Montgomery,71,"Arts, entertainment and recreation",711,Hispanic,124.75,2570.5
+Montgomery,71,"Arts, entertainment and recreation",712,Hispanic,44.0,4854.0
+Montgomery,71,"Arts, entertainment and recreation",713,Hispanic,1044.25,2810.5
+Montgomery,71,"Arts, entertainment and recreation",711,Not Hispanic,519.75,5369.75
+Montgomery,71,"Arts, entertainment and recreation",712,Not Hispanic,175.75,5882.25
+Montgomery,71,"Arts, entertainment and recreation",713,Not Hispanic,3231.0,3215.0
+Williamson,71,"Arts, entertainment and recreation",711,Hispanic,144.75,3274.75
+Williamson,71,"Arts, entertainment and recreation",712,Hispanic,137.0,4449.75
+Williamson,71,"Arts, entertainment and recreation",713,Hispanic,780.25,2174.25
+Williamson,71,"Arts, entertainment and recreation",711,Not Hispanic,466.0,3694.5
+Williamson,71,"Arts, entertainment and recreation",712,Not Hispanic,438.75,5436.75
+Williamson,71,"Arts, entertainment and recreation",713,Not Hispanic,2280.25,2394.25
+Webb,71,"Arts, entertainment and recreation",711,Hispanic,261.5,836.25
+Webb,71,"Arts, entertainment and recreation",712,Hispanic,249.0,6051.75
+Webb,71,"Arts, entertainment and recreation",713,Hispanic,604.75,2233.5
+Webb,71,"Arts, entertainment and recreation",711,Not Hispanic,33.75,2092.75
+Webb,71,"Arts, entertainment and recreation",712,Not Hispanic,21.75,5427.25
+Webb,71,"Arts, entertainment and recreation",713,Not Hispanic,175.25,3334.75
+Cameron,71,"Arts, entertainment and recreation",711,Hispanic,10.0,2802.5
+Cameron,71,"Arts, entertainment and recreation",712,Hispanic,358.5,4138.25
+Cameron,71,"Arts, entertainment and recreation",713,Hispanic,789.75,1863.25
+Cameron,71,"Arts, entertainment and recreation",711,Not Hispanic,5.75,4572.75
+Cameron,71,"Arts, entertainment and recreation",712,Not Hispanic,81.25,3899.25
+Cameron,71,"Arts, entertainment and recreation",713,Not Hispanic,284.0,2439.25
 El Paso,72,Accommodation and food services,721,Hispanic,1911.5,2680.25
 El Paso,72,Accommodation and food services,722,Hispanic,26146.0,2078.75
 El Paso,72,Accommodation and food services,721,Not Hispanic,1254.5,3081.75
@@ -1364,3 +2107,266 @@ Cameron,72,Accommodation and food services,721,Hispanic,1011.75,2318.0
 Cameron,72,Accommodation and food services,722,Hispanic,10260.75,1919.75
 Cameron,72,Accommodation and food services,721,Not Hispanic,560.75,2397.25
 Cameron,72,Accommodation and food services,722,Not Hispanic,4739.0,1881.0
+El Paso,81,Other services,811,Hispanic,2759.0,3934.25
+El Paso,81,Other services,812,Hispanic,2141.5,2574.5
+El Paso,81,Other services,813,Hispanic,852.0,3812.0
+El Paso,81,Other services,814,Hispanic,240.75,1773.0
+El Paso,81,Other services,811,Not Hispanic,966.75,4599.5
+El Paso,81,Other services,812,Not Hispanic,671.5,2945.0
+El Paso,81,Other services,813,Not Hispanic,257.5,4554.75
+El Paso,81,Other services,814,Not Hispanic,42.25,2952.5
+Harris,81,Other services,811,Hispanic,13582.5,6021.75
+Harris,81,Other services,812,Hispanic,8846.25,3569.0
+Harris,81,Other services,813,Hispanic,3394.75,4781.25
+Harris,81,Other services,814,Hispanic,3243.0,2600.0
+Harris,81,Other services,811,Not Hispanic,19592.75,7184.5
+Harris,81,Other services,812,Not Hispanic,17475.75,4126.75
+Harris,81,Other services,813,Not Hispanic,8105.5,6778.0
+Harris,81,Other services,814,Not Hispanic,1868.25,3409.75
+Dallas,81,Other services,811,Hispanic,5450.25,5260.5
+Dallas,81,Other services,812,Hispanic,5715.5,3529.75
+Dallas,81,Other services,813,Hispanic,2254.75,5951.75
+Dallas,81,Other services,814,Hispanic,1744.5,2859.75
+Dallas,81,Other services,811,Not Hispanic,10894.0,6760.5
+Dallas,81,Other services,812,Not Hispanic,13393.25,4411.75
+Dallas,81,Other services,813,Not Hispanic,9728.75,9275.75
+Dallas,81,Other services,814,Not Hispanic,1180.0,4008.5
+Tarrant,81,Other services,811,Hispanic,3607.0,5326.5
+Tarrant,81,Other services,812,Hispanic,3141.75,3321.75
+Tarrant,81,Other services,813,Hispanic,1081.0,3887.5
+Tarrant,81,Other services,814,Hispanic,417.25,2911.5
+Tarrant,81,Other services,811,Not Hispanic,7383.25,5847.25
+Tarrant,81,Other services,812,Not Hispanic,8681.0,3703.75
+Tarrant,81,Other services,813,Not Hispanic,4484.75,5673.0
+Tarrant,81,Other services,814,Not Hispanic,542.0,3628.0
+Bexar,81,Other services,811,Hispanic,6417.75,4772.25
+Bexar,81,Other services,812,Hispanic,5639.5,3279.5
+Bexar,81,Other services,813,Hispanic,2219.5,4128.25
+Bexar,81,Other services,814,Hispanic,786.75,2530.75
+Bexar,81,Other services,811,Not Hispanic,5328.25,5593.0
+Bexar,81,Other services,812,Not Hispanic,4652.25,3593.25
+Bexar,81,Other services,813,Not Hispanic,2593.25,5637.75
+Bexar,81,Other services,814,Not Hispanic,415.75,2994.75
+Travis,81,Other services,811,Hispanic,2471.25,5583.75
+Travis,81,Other services,812,Hispanic,3357.5,3426.25
+Travis,81,Other services,813,Hispanic,2486.0,6332.5
+Travis,81,Other services,814,Hispanic,988.75,3639.5
+Travis,81,Other services,811,Not Hispanic,4148.5,6671.5
+Travis,81,Other services,812,Not Hispanic,7903.0,4185.5
+Travis,81,Other services,813,Not Hispanic,7882.75,8319.75
+Travis,81,Other services,814,Not Hispanic,1287.75,4352.25
+Collin,81,Other services,811,Hispanic,1637.0,5745.25
+Collin,81,Other services,812,Hispanic,1338.25,3326.0
+Collin,81,Other services,813,Hispanic,305.0,5545.5
+Collin,81,Other services,814,Hispanic,168.5,2834.0
+Collin,81,Other services,811,Not Hispanic,4334.75,6112.0
+Collin,81,Other services,812,Not Hispanic,4895.0,3542.25
+Collin,81,Other services,813,Not Hispanic,1638.75,7586.75
+Collin,81,Other services,814,Not Hispanic,291.0,2833.75
+Denton,81,Other services,811,Hispanic,1149.25,5092.5
+Denton,81,Other services,812,Hispanic,822.25,3094.5
+Denton,81,Other services,813,Hispanic,191.75,3695.25
+Denton,81,Other services,814,Hispanic,68.5,3152.5
+Denton,81,Other services,811,Not Hispanic,3381.25,5796.75
+Denton,81,Other services,812,Not Hispanic,3084.5,3466.25
+Denton,81,Other services,813,Not Hispanic,934.0,4090.25
+Denton,81,Other services,814,Not Hispanic,184.25,3176.0
+Fort Bend,81,Other services,811,Hispanic,1030.25,5004.75
+Fort Bend,81,Other services,812,Hispanic,1053.0,2991.0
+Fort Bend,81,Other services,813,Hispanic,253.75,4004.75
+Fort Bend,81,Other services,814,Hispanic,149.25,2306.25
+Fort Bend,81,Other services,811,Not Hispanic,1742.25,5315.75
+Fort Bend,81,Other services,812,Not Hispanic,2308.75,3045.25
+Fort Bend,81,Other services,813,Not Hispanic,851.0,5617.75
+Fort Bend,81,Other services,814,Not Hispanic,165.5,2649.5
+Hidalgo,81,Other services,811,Hispanic,1942.75,4094.25
+Hidalgo,81,Other services,812,Hispanic,1759.5,2751.25
+Hidalgo,81,Other services,813,Hispanic,651.75,3082.75
+Hidalgo,81,Other services,814,Hispanic,84.0,2091.25
+Hidalgo,81,Other services,811,Not Hispanic,538.0,5176.75
+Hidalgo,81,Other services,812,Not Hispanic,358.5,2656.0
+Hidalgo,81,Other services,813,Not Hispanic,174.5,3652.25
+Hidalgo,81,Other services,814,Not Hispanic,24.5,2358.25
+Montgomery,81,Other services,811,Hispanic,971.5,4708.5
+Montgomery,81,Other services,812,Hispanic,916.75,3357.0
+Montgomery,81,Other services,813,Hispanic,191.25,3727.0
+Montgomery,81,Other services,814,Hispanic,98.25,2967.0
+Montgomery,81,Other services,811,Not Hispanic,2377.5,5379.5
+Montgomery,81,Other services,812,Not Hispanic,2365.0,3619.0
+Montgomery,81,Other services,813,Not Hispanic,703.0,4704.75
+Montgomery,81,Other services,814,Not Hispanic,137.75,3181.0
+Williamson,81,Other services,811,Hispanic,939.75,5587.75
+Williamson,81,Other services,812,Hispanic,1056.5,3605.75
+Williamson,81,Other services,813,Hispanic,389.5,3241.5
+Williamson,81,Other services,814,Hispanic,68.5,3059.75
+Williamson,81,Other services,811,Not Hispanic,2154.75,6338.0
+Williamson,81,Other services,812,Not Hispanic,2705.5,4196.0
+Williamson,81,Other services,813,Not Hispanic,1328.75,3859.0
+Williamson,81,Other services,814,Not Hispanic,162.25,3288.5
+Webb,81,Other services,811,Hispanic,1016.5,3640.0
+Webb,81,Other services,812,Hispanic,327.5,2706.75
+Webb,81,Other services,813,Hispanic,120.25,2790.0
+Webb,81,Other services,814,Hispanic,22.5,1862.5
+Webb,81,Other services,811,Not Hispanic,295.25,4249.0
+Webb,81,Other services,812,Not Hispanic,71.0,2744.0
+Webb,81,Other services,813,Not Hispanic,27.75,4602.0
+Webb,81,Other services,814,Not Hispanic,6.25,1448.5
+Cameron,81,Other services,811,Hispanic,868.5,4719.25
+Cameron,81,Other services,812,Hispanic,736.25,2876.25
+Cameron,81,Other services,813,Hispanic,614.0,3507.5
+Cameron,81,Other services,814,Hispanic,87.25,1744.75
+Cameron,81,Other services,811,Not Hispanic,218.75,5013.5
+Cameron,81,Other services,812,Not Hispanic,153.75,2690.0
+Cameron,81,Other services,813,Not Hispanic,271.0,3952.0
+Cameron,81,Other services,814,Not Hispanic,10.5,2705.5
+El Paso,92,Public administration,921,Hispanic,1624.0,5352.5
+El Paso,92,Public administration,922,Hispanic,5219.75,5881.5
+El Paso,92,Public administration,923,Hispanic,2771.0,4642.25
+El Paso,92,Public administration,924,Hispanic,60.25,5455.0
+El Paso,92,Public administration,925,Hispanic,194.5,5723.25
+El Paso,92,Public administration,926,Hispanic,96.25,4715.0
+El Paso,92,Public administration,921,Not Hispanic,360.5,5558.0
+El Paso,92,Public administration,922,Not Hispanic,1160.75,6165.75
+El Paso,92,Public administration,923,Not Hispanic,400.25,5205.75
+El Paso,92,Public administration,924,Not Hispanic,34.75,6408.0
+El Paso,92,Public administration,925,Not Hispanic,32.25,6355.25
+El Paso,92,Public administration,926,Not Hispanic,35.25,4100.0
+Harris,92,Public administration,921,Hispanic,4394.0,6440.25
+Harris,92,Public administration,922,Hispanic,9592.5,6584.75
+Harris,92,Public administration,923,Hispanic,594.5,5749.5
+Harris,92,Public administration,924,Hispanic,131.75,6425.0
+Harris,92,Public administration,925,Hispanic,89.0,7730.25
+Harris,92,Public administration,926,Hispanic,235.0,6440.5
+Harris,92,Public administration,921,Not Hispanic,9750.0,6888.25
+Harris,92,Public administration,922,Not Hispanic,21917.5,6974.75
+Harris,92,Public administration,923,Not Hispanic,2456.0,6037.5
+Harris,92,Public administration,924,Not Hispanic,476.25,7178.0
+Harris,92,Public administration,925,Not Hispanic,283.25,8500.75
+Harris,92,Public administration,926,Not Hispanic,615.0,6692.5
+Dallas,92,Public administration,921,Hispanic,2343.75,6450.0
+Dallas,92,Public administration,922,Hispanic,4589.25,6899.25
+Dallas,92,Public administration,923,Hispanic,386.75,5568.75
+Dallas,92,Public administration,924,Hispanic,13.5,5451.75
+Dallas,92,Public administration,925,Hispanic,21.25,5446.5
+Dallas,92,Public administration,926,Hispanic,244.75,6287.75
+Dallas,92,Public administration,921,Not Hispanic,6531.5,7722.25
+Dallas,92,Public administration,922,Not Hispanic,12399.0,7990.75
+Dallas,92,Public administration,923,Not Hispanic,1911.25,6227.25
+Dallas,92,Public administration,924,Not Hispanic,68.0,6922.25
+Dallas,92,Public administration,925,Not Hispanic,48.0,6889.25
+Dallas,92,Public administration,926,Not Hispanic,668.25,7785.5
+Tarrant,92,Public administration,921,Hispanic,1494.25,5797.25
+Tarrant,92,Public administration,922,Hispanic,2798.5,6250.5
+Tarrant,92,Public administration,923,Hispanic,401.25,5512.25
+Tarrant,92,Public administration,924,Hispanic,76.75,5786.75
+Tarrant,92,Public administration,925,Hispanic,149.5,5962.25
+Tarrant,92,Public administration,926,Hispanic,91.5,5960.25
+Tarrant,92,Public administration,921,Not Hispanic,4889.75,6791.5
+Tarrant,92,Public administration,922,Not Hispanic,8282.5,7215.0
+Tarrant,92,Public administration,923,Not Hispanic,1815.0,6106.5
+Tarrant,92,Public administration,924,Not Hispanic,304.5,6533.75
+Tarrant,92,Public administration,925,Not Hispanic,569.25,6808.75
+Tarrant,92,Public administration,926,Not Hispanic,325.5,6600.0
+Bexar,92,Public administration,921,Hispanic,5278.75,6487.0
+Bexar,92,Public administration,922,Hispanic,7100.75,5763.0
+Bexar,92,Public administration,923,Hispanic,1458.75,5947.25
+Bexar,92,Public administration,924,Hispanic,47.5,6303.75
+Bexar,92,Public administration,926,Hispanic,104.5,6366.75
+Bexar,92,Public administration,921,Not Hispanic,3240.0,7651.25
+Bexar,92,Public administration,922,Not Hispanic,4826.5,6447.0
+Bexar,92,Public administration,923,Not Hispanic,1183.25,6933.75
+Bexar,92,Public administration,924,Not Hispanic,103.0,6920.25
+Bexar,92,Public administration,926,Not Hispanic,118.0,6398.75
+Travis,92,Public administration,921,Hispanic,3623.25,6687.75
+Travis,92,Public administration,922,Hispanic,4842.5,6734.0
+Travis,92,Public administration,923,Hispanic,4201.0,6090.25
+Travis,92,Public administration,924,Hispanic,1499.75,6932.5
+Travis,92,Public administration,925,Hispanic,220.25,6242.0
+Travis,92,Public administration,926,Hispanic,1276.5,6975.0
+Travis,92,Public administration,921,Not Hispanic,7947.5,8741.0
+Travis,92,Public administration,922,Not Hispanic,9729.75,7778.75
+Travis,92,Public administration,923,Not Hispanic,10871.5,7110.5
+Travis,92,Public administration,924,Not Hispanic,4663.25,7604.25
+Travis,92,Public administration,925,Not Hispanic,416.0,7155.0
+Travis,92,Public administration,926,Not Hispanic,2843.5,8060.75
+Collin,92,Public administration,921,Hispanic,1109.25,6091.5
+Collin,92,Public administration,922,Hispanic,607.5,5892.75
+Collin,92,Public administration,923,Hispanic,17.0,4926.25
+Collin,92,Public administration,926,Hispanic,30.5,5535.25
+Collin,92,Public administration,921,Not Hispanic,5097.25,7210.25
+Collin,92,Public administration,922,Not Hispanic,2855.0,7021.25
+Collin,92,Public administration,923,Not Hispanic,100.5,5424.75
+Collin,92,Public administration,926,Not Hispanic,162.75,6509.0
+Denton,92,Public administration,921,Hispanic,639.25,5815.25
+Denton,92,Public administration,922,Hispanic,468.0,5102.5
+Denton,92,Public administration,923,Hispanic,56.5,4768.0
+Denton,92,Public administration,926,Hispanic,32.25,5641.0
+Denton,92,Public administration,921,Not Hispanic,3372.0,6741.5
+Denton,92,Public administration,922,Not Hispanic,2232.25,5877.0
+Denton,92,Public administration,923,Not Hispanic,291.25,5424.25
+Denton,92,Public administration,926,Not Hispanic,156.25,6122.75
+Fort Bend,92,Public administration,921,Hispanic,622.0,5734.0
+Fort Bend,92,Public administration,922,Hispanic,938.25,5388.25
+Fort Bend,92,Public administration,923,Hispanic,64.0,4844.75
+Fort Bend,92,Public administration,924,Hispanic,45.0,4984.75
+Fort Bend,92,Public administration,926,Hispanic,16.5,6576.75
+Fort Bend,92,Public administration,921,Not Hispanic,1330.25,6316.75
+Fort Bend,92,Public administration,922,Not Hispanic,3081.25,5657.0
+Fort Bend,92,Public administration,923,Not Hispanic,225.0,5421.5
+Fort Bend,92,Public administration,924,Not Hispanic,148.25,5316.5
+Fort Bend,92,Public administration,926,Not Hispanic,53.0,6417.5
+Hidalgo,92,Public administration,921,Hispanic,2246.5,4167.75
+Hidalgo,92,Public administration,922,Hispanic,5518.0,5113.0
+Hidalgo,92,Public administration,923,Hispanic,2897.25,4199.75
+Hidalgo,92,Public administration,924,Hispanic,238.25,4174.5
+Hidalgo,92,Public administration,925,Hispanic,164.75,4063.75
+Hidalgo,92,Public administration,926,Hispanic,218.5,4728.75
+Hidalgo,92,Public administration,921,Not Hispanic,299.5,3959.5
+Hidalgo,92,Public administration,922,Not Hispanic,718.5,5293.5
+Hidalgo,92,Public administration,923,Not Hispanic,286.75,4547.5
+Hidalgo,92,Public administration,924,Not Hispanic,33.25,4993.0
+Hidalgo,92,Public administration,925,Not Hispanic,14.25,4004.0
+Hidalgo,92,Public administration,926,Not Hispanic,31.25,4588.0
+Montgomery,92,Public administration,921,Hispanic,207.0,4902.75
+Montgomery,92,Public administration,922,Hispanic,636.5,5196.75
+Montgomery,92,Public administration,923,Hispanic,26.0,5139.0
+Montgomery,92,Public administration,924,Hispanic,3.5,6418.0
+Montgomery,92,Public administration,926,Hispanic,17.25,4573.5
+Montgomery,92,Public administration,921,Not Hispanic,776.5,5758.0
+Montgomery,92,Public administration,922,Not Hispanic,2468.75,6028.0
+Montgomery,92,Public administration,923,Not Hispanic,111.5,5796.75
+Montgomery,92,Public administration,924,Not Hispanic,20.5,7010.75
+Montgomery,92,Public administration,926,Not Hispanic,73.25,6363.5
+Williamson,92,Public administration,921,Hispanic,723.75,5975.25
+Williamson,92,Public administration,922,Hispanic,650.75,6115.0
+Williamson,92,Public administration,923,Hispanic,79.75,5309.25
+Williamson,92,Public administration,925,Hispanic,7.5,4362.0
+Williamson,92,Public administration,926,Hispanic,27.25,7803.25
+Williamson,92,Public administration,921,Not Hispanic,2269.75,7017.75
+Williamson,92,Public administration,922,Not Hispanic,2090.0,6970.0
+Williamson,92,Public administration,923,Not Hispanic,166.5,6918.5
+Williamson,92,Public administration,924,Not Hispanic,12.25,580.5
+Williamson,92,Public administration,925,Not Hispanic,9.75,4850.0
+Williamson,92,Public administration,926,Not Hispanic,92.25,7764.75
+Webb,92,Public administration,921,Hispanic,689.25,5338.0
+Webb,92,Public administration,922,Hispanic,2100.25,5742.0
+Webb,92,Public administration,923,Hispanic,465.5,5815.0
+Webb,92,Public administration,924,Hispanic,26.0,5481.0
+Webb,92,Public administration,926,Hispanic,102.25,5223.75
+Webb,92,Public administration,921,Not Hispanic,71.0,4876.5
+Webb,92,Public administration,922,Not Hispanic,236.0,5547.75
+Webb,92,Public administration,923,Not Hispanic,46.5,6092.0
+Webb,92,Public administration,924,Not Hispanic,9.25,6414.0
+Webb,92,Public administration,926,Not Hispanic,40.75,5401.25
+Cameron,92,Public administration,921,Hispanic,1135.0,4207.0
+Cameron,92,Public administration,922,Hispanic,1667.75,5001.75
+Cameron,92,Public administration,923,Hispanic,821.25,5148.25
+Cameron,92,Public administration,924,Hispanic,166.5,4949.75
+Cameron,92,Public administration,925,Hispanic,93.75,4672.0
+Cameron,92,Public administration,926,Hispanic,400.25,5293.0
+Cameron,92,Public administration,921,Not Hispanic,163.5,4809.75
+Cameron,92,Public administration,922,Not Hispanic,215.0,5490.75
+Cameron,92,Public administration,923,Not Hispanic,112.0,6150.25
+Cameron,92,Public administration,924,Not Hispanic,32.5,5629.0
+Cameron,92,Public administration,925,Not Hispanic,10.0,4015.25
+Cameron,92,Public administration,926,Not Hispanic,44.0,6214.5

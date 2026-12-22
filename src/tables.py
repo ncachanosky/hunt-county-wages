@@ -16,8 +16,12 @@ GROUPS = ["Not Hispanic", "Hispanic"]
 
 def weighted_mean(x: pd.Series, d: pd.DataFrame) -> tuple:
     """Weighted mean and 90% margin of error, successive difference replication."""
+    if d.empty:
+        return np.nan, np.nan
     w = d[["PWGTP"] + REPLICATES].to_numpy(float)
-    est = x.to_numpy(float) @ w / w.sum(axis=0)
+    # A replicate weight can sum to zero in a tiny cell; its margin is then missing.
+    with np.errstate(invalid="ignore"):
+        est = x.to_numpy(float) @ w / w.sum(axis=0)
     return est[0], 1.645 * np.sqrt(4 / 80 * ((est[1:] - est[0]) ** 2).sum())
 
 
@@ -126,6 +130,8 @@ def qcew_check(q: pd.DataFrame) -> pd.DataFrame:
     for fips, c in NAMES.items():
         jobs = qcew_private_jobs(fips)
         for i in INDUSTRIES:
+            if (c, i) not in q.index:  # no private public administration
+                continue
             rows.append({"county": c, "industry": i,
                          "qwi_private_jobs": q.loc[(c, i), "employment"],
                          "qcew_private_jobs": jobs[i],

@@ -34,15 +34,26 @@ POOL_NAME = "Hidalgo, Webb and Cameron (pooled)"
 POOL = ["Hidalgo", "Webb", "Cameron"]
 
 INDUSTRIES = {
+    "11": "Agriculture, forestry, fishing and hunting",
+    "21": "Mining, oil and gas",
+    "22": "Utilities",
     "23": "Construction",
     "31-33": "Manufacturing",
+    "42": "Wholesale trade",
     "44-45": "Retail trade",
     "48-49": "Transportation and warehousing",
+    "51": "Information",
+    "52": "Finance and insurance",
+    "53": "Real estate and rental",
     "54": "Professional, scientific and technical services",
+    "55": "Management of companies",
     "56": "Administrative, support and waste services",
     "61": "Educational services",
     "62": "Health care and social assistance",
+    "71": "Arts, entertainment and recreation",
     "72": "Accommodation and food services",
+    "81": "Other services",
+    "92": "Public administration",
 }
 # Sectors that span several two-digit NAICS codes.
 SECTOR = {"31": "31-33", "32": "31-33", "33": "31-33", "44": "44-45", "45": "44-45",

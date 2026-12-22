@@ -1,7 +1,7 @@
 # Hunt-county-wages
 
 Hunt Institute wage report: Hispanic and non-Hispanic earnings compared with local
-costs, in nine industries and 14 Texas counties. All inputs are
+costs, in all 20 industry sectors and 14 Texas counties. All inputs are
 public data from federal agencies, plus the State of Texas child care price survey.
 
 ## Run it
@@ -88,8 +88,8 @@ pay in professional services is close in both sources in most counties (El Paso 
 Collin -1%), but not in Cameron (-19%). Use QCEW for the number of jobs in
 professional services, and QWI for ethnic shares and earnings.
 
-Retail (19%) and transportation (24%) in El Paso also run well above QCEW. Few jobs in
-those industries lack a county in QCEW (about 2%), so the reason is not known.
+Several other sectors in El Paso also run well above QCEW, such as transportation (24%)
+and retail (19%). Few jobs in those two lack a county in QCEW (about 2%), so the reason is not known.
 
 Two gaps in Collin are larger than this explains and are concentrated in one
 subsector each: scientific research (NAICS 5417) and educational support services
@@ -101,6 +101,10 @@ subsector each: scientific research (NAICS 5417) and educational support service
   averaged over four quarters. Private, state and local employers; federal jobs
   and the self-employed are not covered. Jobs are counted where people work.
 - **Hourly pay needed** is the annual amount / 2,080 hours / working adults.
+- **Small sectors.** Many ACS cells in small sectors have few workers. Use only those
+  not marked `use_with_caution`.
+- **Active-duty military** are left out of the ACS sample. Federal civilians are in it,
+  while QWI does not cover federal jobs.
 - **ACS hourly wage** is annual wages / (weeks x usual hours), 2020–2024 pooled, in
   2025 dollars. Employees only, counted where they live.
 - **Household income below threshold** compares total household income with the

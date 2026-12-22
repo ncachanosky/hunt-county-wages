@@ -1,4 +1,184 @@
 county,industry,industry_name,ethnicity,sample,workers_in_sample,median_hourly_wage,household_size,household_size_moe90,small_sample
+El Paso,11,"Agriculture, forestry, fishing and hunting",Hispanic,all workers,28,13.118,3.599,0.595,True
+El Paso,11,"Agriculture, forestry, fishing and hunting",Hispanic,"full-time, year-round",22,13.025,3.444,0.701,True
+El Paso,11,"Agriculture, forestry, fishing and hunting",Not Hispanic,all workers,12,23.378,2.259,0.369,True
+El Paso,11,"Agriculture, forestry, fishing and hunting",Not Hispanic,"full-time, year-round",4,41.214,2.0,0.0,True
+Harris,11,"Agriculture, forestry, fishing and hunting",Hispanic,all workers,88,15.876,3.997,0.449,True
+Harris,11,"Agriculture, forestry, fishing and hunting",Hispanic,"full-time, year-round",63,16.537,4.017,0.543,True
+Harris,11,"Agriculture, forestry, fishing and hunting",Not Hispanic,all workers,80,20.713,2.736,0.289,True
+Harris,11,"Agriculture, forestry, fishing and hunting",Not Hispanic,"full-time, year-round",47,21.774,2.474,0.347,True
+Dallas,11,"Agriculture, forestry, fishing and hunting",Hispanic,all workers,45,15.074,3.708,0.386,True
+Dallas,11,"Agriculture, forestry, fishing and hunting",Hispanic,"full-time, year-round",31,15.074,3.792,0.41,True
+Dallas,11,"Agriculture, forestry, fishing and hunting",Not Hispanic,all workers,60,19.135,2.735,0.471,True
+Dallas,11,"Agriculture, forestry, fishing and hunting",Not Hispanic,"full-time, year-round",28,20.934,2.695,0.626,True
+Tarrant,11,"Agriculture, forestry, fishing and hunting",Hispanic,all workers,40,16.531,3.558,0.627,True
+Tarrant,11,"Agriculture, forestry, fishing and hunting",Hispanic,"full-time, year-round",21,13.23,3.331,0.722,True
+Tarrant,11,"Agriculture, forestry, fishing and hunting",Not Hispanic,all workers,64,21.708,3.122,0.69,True
+Tarrant,11,"Agriculture, forestry, fishing and hunting",Not Hispanic,"full-time, year-round",36,50.094,2.961,0.649,True
+Bexar,11,"Agriculture, forestry, fishing and hunting",Hispanic,all workers,43,16.957,3.916,0.494,True
+Bexar,11,"Agriculture, forestry, fishing and hunting",Hispanic,"full-time, year-round",25,23.302,3.983,0.551,True
+Bexar,11,"Agriculture, forestry, fishing and hunting",Not Hispanic,all workers,38,26.242,3.196,0.733,True
+Bexar,11,"Agriculture, forestry, fishing and hunting",Not Hispanic,"full-time, year-round",19,35.326,2.983,1.048,True
+Travis,11,"Agriculture, forestry, fishing and hunting",Hispanic,all workers,13,19.537,4.37,0.807,True
+Travis,11,"Agriculture, forestry, fishing and hunting",Hispanic,"full-time, year-round",5,26.049,3.918,0.768,True
+Travis,11,"Agriculture, forestry, fishing and hunting",Not Hispanic,all workers,35,21.542,2.691,0.452,True
+Travis,11,"Agriculture, forestry, fishing and hunting",Not Hispanic,"full-time, year-round",18,32.663,2.337,0.479,True
+Collin,11,"Agriculture, forestry, fishing and hunting",Hispanic,all workers,5,10.019,2.519,0.606,True
+Collin,11,"Agriculture, forestry, fishing and hunting",Hispanic,"full-time, year-round",2,9.574,3.0,0.0,True
+Collin,11,"Agriculture, forestry, fishing and hunting",Not Hispanic,all workers,22,20.713,2.9,0.499,True
+Collin,11,"Agriculture, forestry, fishing and hunting",Not Hispanic,"full-time, year-round",8,20.713,2.73,0.797,True
+Denton,11,"Agriculture, forestry, fishing and hunting",Hispanic,all workers,5,13.506,3.991,0.224,True
+Denton,11,"Agriculture, forestry, fishing and hunting",Hispanic,"full-time, year-round",2,13.506,4.021,0.065,True
+Denton,11,"Agriculture, forestry, fishing and hunting",Not Hispanic,all workers,25,16.537,2.895,0.427,True
+Denton,11,"Agriculture, forestry, fishing and hunting",Not Hispanic,"full-time, year-round",15,16.537,3.051,0.615,True
+Fort Bend,11,"Agriculture, forestry, fishing and hunting",Hispanic,all workers,13,14.3,4.688,0.811,True
+Fort Bend,11,"Agriculture, forestry, fishing and hunting",Hispanic,"full-time, year-round",9,7.638,5.03,0.783,True
+Fort Bend,11,"Agriculture, forestry, fishing and hunting",Not Hispanic,all workers,18,23.717,3.277,0.468,True
+Fort Bend,11,"Agriculture, forestry, fishing and hunting",Not Hispanic,"full-time, year-round",11,23.717,3.213,0.472,True
+Hidalgo,11,"Agriculture, forestry, fishing and hunting",Hispanic,all workers,171,11.304,4.434,0.569,False
+Hidalgo,11,"Agriculture, forestry, fishing and hunting",Hispanic,"full-time, year-round",94,11.862,4.391,0.588,True
+Hidalgo,11,"Agriculture, forestry, fishing and hunting",Not Hispanic,all workers,9,27.539,3.041,0.838,True
+Hidalgo,11,"Agriculture, forestry, fishing and hunting",Not Hispanic,"full-time, year-round",6,32.382,3.32,0.981,True
+Montgomery,11,"Agriculture, forestry, fishing and hunting",Hispanic,all workers,9,26.208,2.588,1.067,True
+Montgomery,11,"Agriculture, forestry, fishing and hunting",Hispanic,"full-time, year-round",5,28.078,1.723,1.016,True
+Montgomery,11,"Agriculture, forestry, fishing and hunting",Not Hispanic,all workers,27,27.562,2.749,0.512,True
+Montgomery,11,"Agriculture, forestry, fishing and hunting",Not Hispanic,"full-time, year-round",13,40.076,2.279,0.402,True
+Williamson,11,"Agriculture, forestry, fishing and hunting",Hispanic,all workers,6,10.019,3.607,0.505,True
+Williamson,11,"Agriculture, forestry, fishing and hunting",Hispanic,"full-time, year-round",4,10.019,3.598,0.696,True
+Williamson,11,"Agriculture, forestry, fishing and hunting",Not Hispanic,all workers,16,11.775,3.189,1.054,True
+Williamson,11,"Agriculture, forestry, fishing and hunting",Not Hispanic,"full-time, year-round",7,17.533,3.531,0.797,True
+Webb,11,"Agriculture, forestry, fishing and hunting",Hispanic,all workers,8,22.758,2.712,1.06,True
+Webb,11,"Agriculture, forestry, fishing and hunting",Hispanic,"full-time, year-round",5,55.104,2.917,1.313,True
+Webb,11,"Agriculture, forestry, fishing and hunting",Not Hispanic,all workers,1,35.831,3.0,0.0,True
+Webb,11,"Agriculture, forestry, fishing and hunting",Not Hispanic,"full-time, year-round",1,35.831,3.0,0.0,True
+Cameron,11,"Agriculture, forestry, fishing and hunting",Hispanic,all workers,54,13.23,2.993,0.567,True
+Cameron,11,"Agriculture, forestry, fishing and hunting",Hispanic,"full-time, year-round",38,15.535,2.935,0.453,True
+Cameron,11,"Agriculture, forestry, fishing and hunting",Not Hispanic,all workers,7,5.984,2.06,0.902,True
+Cameron,11,"Agriculture, forestry, fishing and hunting",Not Hispanic,"full-time, year-round",4,62.618,2.086,0.215,True
+"Hidalgo, Webb and Cameron (pooled)",11,"Agriculture, forestry, fishing and hunting",Hispanic,all workers,233,12.364,4.026,0.477,False
+"Hidalgo, Webb and Cameron (pooled)",11,"Agriculture, forestry, fishing and hunting",Hispanic,"full-time, year-round",137,13.464,3.912,0.478,False
+"Hidalgo, Webb and Cameron (pooled)",11,"Agriculture, forestry, fishing and hunting",Not Hispanic,all workers,17,15.308,2.584,0.692,True
+"Hidalgo, Webb and Cameron (pooled)",11,"Agriculture, forestry, fishing and hunting",Not Hispanic,"full-time, year-round",11,32.382,2.867,0.696,True
+El Paso,21,"Mining, oil and gas",Hispanic,all workers,101,25.639,3.881,0.223,False
+El Paso,21,"Mining, oil and gas",Hispanic,"full-time, year-round",75,25.639,3.763,0.299,True
+El Paso,21,"Mining, oil and gas",Not Hispanic,all workers,13,37.988,3.06,0.578,True
+El Paso,21,"Mining, oil and gas",Not Hispanic,"full-time, year-round",12,37.988,3.012,0.601,True
+Harris,21,"Mining, oil and gas",Hispanic,all workers,401,37.384,3.623,0.185,False
+Harris,21,"Mining, oil and gas",Hispanic,"full-time, year-round",318,36.248,3.62,0.181,False
+Harris,21,"Mining, oil and gas",Not Hispanic,all workers,1386,64.729,2.761,0.076,False
+Harris,21,"Mining, oil and gas",Not Hispanic,"full-time, year-round",1230,66.149,2.801,0.083,False
+Dallas,21,"Mining, oil and gas",Hispanic,all workers,51,24.119,3.722,0.687,True
+Dallas,21,"Mining, oil and gas",Hispanic,"full-time, year-round",33,24.119,3.71,0.799,True
+Dallas,21,"Mining, oil and gas",Not Hispanic,all workers,201,54.427,2.546,0.21,False
+Dallas,21,"Mining, oil and gas",Not Hispanic,"full-time, year-round",137,58.877,2.563,0.248,False
+Tarrant,21,"Mining, oil and gas",Hispanic,all workers,53,34.177,4.053,0.412,True
+Tarrant,21,"Mining, oil and gas",Hispanic,"full-time, year-round",41,31.07,4.141,0.617,True
+Tarrant,21,"Mining, oil and gas",Not Hispanic,all workers,191,50.094,2.809,0.346,False
+Tarrant,21,"Mining, oil and gas",Not Hispanic,"full-time, year-round",160,50.094,2.607,0.222,False
+Bexar,21,"Mining, oil and gas",Hispanic,all workers,114,28.504,3.318,0.254,False
+Bexar,21,"Mining, oil and gas",Hispanic,"full-time, year-round",93,28.504,3.344,0.283,True
+Bexar,21,"Mining, oil and gas",Not Hispanic,all workers,91,33.498,2.969,0.327,True
+Bexar,21,"Mining, oil and gas",Not Hispanic,"full-time, year-round",76,33.498,3.204,0.364,True
+Travis,21,"Mining, oil and gas",Hispanic,all workers,29,19.18,3.477,0.694,True
+Travis,21,"Mining, oil and gas",Hispanic,"full-time, year-round",21,18.191,3.515,0.921,True
+Travis,21,"Mining, oil and gas",Not Hispanic,all workers,60,54.503,2.511,0.377,True
+Travis,21,"Mining, oil and gas",Not Hispanic,"full-time, year-round",39,60.113,2.445,0.442,True
+Collin,21,"Mining, oil and gas",Hispanic,all workers,8,51.252,3.414,1.099,True
+Collin,21,"Mining, oil and gas",Hispanic,"full-time, year-round",7,51.252,3.226,1.006,True
+Collin,21,"Mining, oil and gas",Not Hispanic,all workers,107,50.634,3.0,0.323,False
+Collin,21,"Mining, oil and gas",Not Hispanic,"full-time, year-round",89,55.104,3.011,0.348,True
+Denton,21,"Mining, oil and gas",Hispanic,all workers,15,23.806,2.993,0.63,True
+Denton,21,"Mining, oil and gas",Hispanic,"full-time, year-round",11,32.382,2.882,0.67,True
+Denton,21,"Mining, oil and gas",Not Hispanic,all workers,66,42.63,2.917,0.372,True
+Denton,21,"Mining, oil and gas",Not Hispanic,"full-time, year-round",51,58.877,3.046,0.269,True
+Fort Bend,21,"Mining, oil and gas",Hispanic,all workers,65,44.982,3.272,0.399,True
+Fort Bend,21,"Mining, oil and gas",Hispanic,"full-time, year-round",55,50.094,3.155,0.417,True
+Fort Bend,21,"Mining, oil and gas",Not Hispanic,all workers,361,60.297,3.393,0.171,False
+Fort Bend,21,"Mining, oil and gas",Not Hispanic,"full-time, year-round",313,60.297,3.447,0.178,False
+Hidalgo,21,"Mining, oil and gas",Hispanic,all workers,200,25.124,4.266,0.299,False
+Hidalgo,21,"Mining, oil and gas",Hispanic,"full-time, year-round",140,22.094,3.974,0.352,False
+Hidalgo,21,"Mining, oil and gas",Not Hispanic,all workers,17,41.426,3.756,0.5,True
+Hidalgo,21,"Mining, oil and gas",Not Hispanic,"full-time, year-round",11,41.426,3.581,0.51,True
+Montgomery,21,"Mining, oil and gas",Hispanic,all workers,64,38.859,3.608,0.36,True
+Montgomery,21,"Mining, oil and gas",Hispanic,"full-time, year-round",57,44.746,3.687,0.434,True
+Montgomery,21,"Mining, oil and gas",Not Hispanic,all workers,320,60.297,2.896,0.218,False
+Montgomery,21,"Mining, oil and gas",Not Hispanic,"full-time, year-round",279,60.297,2.893,0.245,False
+Williamson,21,"Mining, oil and gas",Hispanic,all workers,16,32.789,4.537,1.099,True
+Williamson,21,"Mining, oil and gas",Hispanic,"full-time, year-round",13,42.208,4.498,1.352,True
+Williamson,21,"Mining, oil and gas",Not Hispanic,all workers,33,27.562,2.851,0.559,True
+Williamson,21,"Mining, oil and gas",Not Hispanic,"full-time, year-round",22,29.907,2.894,0.65,True
+Webb,21,"Mining, oil and gas",Hispanic,all workers,95,24.055,4.215,0.388,True
+Webb,21,"Mining, oil and gas",Hispanic,"full-time, year-round",70,25.891,4.347,0.342,True
+Webb,21,"Mining, oil and gas",Not Hispanic,all workers,6,24.367,2.316,0.423,True
+Webb,21,"Mining, oil and gas",Not Hispanic,"full-time, year-round",3,52.599,2.488,0.819,True
+Cameron,21,"Mining, oil and gas",Hispanic,all workers,39,25.48,4.486,0.503,True
+Cameron,21,"Mining, oil and gas",Hispanic,"full-time, year-round",29,23.377,4.506,0.611,True
+Cameron,21,"Mining, oil and gas",Not Hispanic,all workers,4,22.05,2.492,1.37,True
+Cameron,21,"Mining, oil and gas",Not Hispanic,"full-time, year-round",3,22.05,2.833,1.506,True
+"Hidalgo, Webb and Cameron (pooled)",21,"Mining, oil and gas",Hispanic,all workers,334,25.124,4.279,0.202,False
+"Hidalgo, Webb and Cameron (pooled)",21,"Mining, oil and gas",Hispanic,"full-time, year-round",239,23.475,4.157,0.24,False
+"Hidalgo, Webb and Cameron (pooled)",21,"Mining, oil and gas",Not Hispanic,all workers,27,32.158,3.227,0.512,True
+"Hidalgo, Webb and Cameron (pooled)",21,"Mining, oil and gas",Not Hispanic,"full-time, year-round",17,41.426,3.275,0.49,True
+El Paso,22,Utilities,Hispanic,all workers,127,31.354,3.342,0.264,False
+El Paso,22,Utilities,Hispanic,"full-time, year-round",108,32.06,3.407,0.285,False
+El Paso,22,Utilities,Not Hispanic,all workers,21,45.924,2.12,0.725,True
+El Paso,22,Utilities,Not Hispanic,"full-time, year-round",16,45.924,2.246,0.886,True
+Harris,22,Utilities,Hispanic,all workers,308,30.057,3.208,0.191,False
+Harris,22,Utilities,Hispanic,"full-time, year-round",265,30.616,3.131,0.195,False
+Harris,22,Utilities,Not Hispanic,all workers,673,51.783,2.899,0.119,False
+Harris,22,Utilities,Not Hispanic,"full-time, year-round",582,51.783,2.882,0.128,False
+Dallas,22,Utilities,Hispanic,all workers,110,24.806,3.476,0.387,False
+Dallas,22,Utilities,Hispanic,"full-time, year-round",97,22.267,3.638,0.356,True
+Dallas,22,Utilities,Not Hispanic,all workers,218,47.59,2.563,0.212,False
+Dallas,22,Utilities,Not Hispanic,"full-time, year-round",195,47.59,2.537,0.236,False
+Tarrant,22,Utilities,Hispanic,all workers,85,25.225,3.786,0.548,True
+Tarrant,22,Utilities,Hispanic,"full-time, year-round",72,25.928,3.511,0.419,True
+Tarrant,22,Utilities,Not Hispanic,all workers,228,41.426,2.695,0.214,False
+Tarrant,22,Utilities,Not Hispanic,"full-time, year-round",200,41.967,2.752,0.234,False
+Bexar,22,Utilities,Hispanic,all workers,164,26.927,3.708,0.316,False
+Bexar,22,Utilities,Hispanic,"full-time, year-round",145,27.134,3.757,0.31,False
+Bexar,22,Utilities,Not Hispanic,all workers,99,40.064,3.225,0.327,True
+Bexar,22,Utilities,Not Hispanic,"full-time, year-round",87,37.07,3.128,0.353,True
+Travis,22,Utilities,Hispanic,all workers,48,36.248,3.012,0.444,True
+Travis,22,Utilities,Hispanic,"full-time, year-round",44,36.248,3.018,0.445,True
+Travis,22,Utilities,Not Hispanic,all workers,184,50.715,2.408,0.186,False
+Travis,22,Utilities,Not Hispanic,"full-time, year-round",160,52.098,2.475,0.219,False
+Collin,22,Utilities,Hispanic,all workers,14,40.399,3.38,0.964,True
+Collin,22,Utilities,Hispanic,"full-time, year-round",14,40.399,3.38,0.964,True
+Collin,22,Utilities,Not Hispanic,all workers,131,41.578,3.216,0.276,False
+Collin,22,Utilities,Not Hispanic,"full-time, year-round",116,43.582,3.221,0.295,False
+Denton,22,Utilities,Hispanic,all workers,27,28.053,3.392,0.472,True
+Denton,22,Utilities,Hispanic,"full-time, year-round",22,28.665,3.383,0.478,True
+Denton,22,Utilities,Not Hispanic,all workers,145,47.59,2.883,0.228,False
+Denton,22,Utilities,Not Hispanic,"full-time, year-round",126,47.59,2.889,0.257,False
+Fort Bend,22,Utilities,Hispanic,all workers,38,34.177,3.435,0.453,True
+Fort Bend,22,Utilities,Hispanic,"full-time, year-round",36,34.3,3.336,0.425,True
+Fort Bend,22,Utilities,Not Hispanic,all workers,171,54.102,3.426,0.269,False
+Fort Bend,22,Utilities,Not Hispanic,"full-time, year-round",154,55.104,3.5,0.271,False
+Hidalgo,22,Utilities,Hispanic,all workers,105,21.196,4.029,0.442,False
+Hidalgo,22,Utilities,Hispanic,"full-time, year-round",87,22.05,4.007,0.471,True
+Hidalgo,22,Utilities,Not Hispanic,all workers,8,32.158,2.333,0.76,True
+Hidalgo,22,Utilities,Not Hispanic,"full-time, year-round",5,57.881,2.158,1.078,True
+Montgomery,22,Utilities,Hispanic,all workers,23,31.354,3.848,0.854,True
+Montgomery,22,Utilities,Hispanic,"full-time, year-round",18,31.354,3.807,0.958,True
+Montgomery,22,Utilities,Not Hispanic,all workers,168,53.664,2.79,0.231,False
+Montgomery,22,Utilities,Not Hispanic,"full-time, year-round",152,53.664,2.805,0.253,False
+Williamson,22,Utilities,Hispanic,all workers,20,46.605,3.276,0.576,True
+Williamson,22,Utilities,Hispanic,"full-time, year-round",17,46.605,3.254,0.611,True
+Williamson,22,Utilities,Not Hispanic,all workers,104,48.091,3.257,0.447,False
+Williamson,22,Utilities,Not Hispanic,"full-time, year-round",91,45.085,3.313,0.473,True
+Webb,22,Utilities,Hispanic,all workers,37,22.997,3.681,0.613,True
+Webb,22,Utilities,Hispanic,"full-time, year-round",35,22.997,3.755,0.665,True
+Webb,22,Utilities,Not Hispanic,all workers,1,12.946,2.0,0.0,True
+Webb,22,Utilities,Not Hispanic,"full-time, year-round",1,12.946,2.0,0.0,True
+Cameron,22,Utilities,Hispanic,all workers,84,25.736,3.426,0.374,True
+Cameron,22,Utilities,Hispanic,"full-time, year-round",78,27.618,3.383,0.394,True
+Cameron,22,Utilities,Not Hispanic,all workers,6,30.616,1.862,0.863,True
+Cameron,22,Utilities,Not Hispanic,"full-time, year-round",2,30.616,1.118,0.29,True
+"Hidalgo, Webb and Cameron (pooled)",22,Utilities,Hispanic,all workers,226,22.997,3.768,0.25,False
+"Hidalgo, Webb and Cameron (pooled)",22,Utilities,Hispanic,"full-time, year-round",200,24.119,3.743,0.276,False
+"Hidalgo, Webb and Cameron (pooled)",22,Utilities,Not Hispanic,all workers,15,30.616,2.055,0.594,True
+"Hidalgo, Webb and Cameron (pooled)",22,Utilities,Not Hispanic,"full-time, year-round",8,30.616,1.628,0.651,True
 El Paso,23,Construction,Hispanic,all workers,769,19.537,3.773,0.159,False
 El Paso,23,Construction,Hispanic,"full-time, year-round",540,20.195,3.707,0.191,False
 El Paso,23,Construction,Not Hispanic,all workers,66,44.015,2.825,0.469,True
@@ -119,6 +299,66 @@ Cameron,31-33,Manufacturing,Not Hispanic,"full-time, year-round",49,25.891,3.407
 "Hidalgo, Webb and Cameron (pooled)",31-33,Manufacturing,Hispanic,"full-time, year-round",1002,20.354,4.034,0.146,False
 "Hidalgo, Webb and Cameron (pooled)",31-33,Manufacturing,Not Hispanic,all workers,151,30.057,3.281,0.261,False
 "Hidalgo, Webb and Cameron (pooled)",31-33,Manufacturing,Not Hispanic,"full-time, year-round",123,30.068,3.403,0.272,False
+El Paso,42,Wholesale trade,Hispanic,all workers,269,19.16,3.646,0.231,False
+El Paso,42,Wholesale trade,Hispanic,"full-time, year-round",202,20.038,3.46,0.226,False
+El Paso,42,Wholesale trade,Not Hispanic,all workers,49,22.913,2.977,0.352,True
+El Paso,42,Wholesale trade,Not Hispanic,"full-time, year-round",38,20.947,2.967,0.381,True
+Harris,42,Wholesale trade,Hispanic,all workers,795,20.716,3.617,0.128,False
+Harris,42,Wholesale trade,Hispanic,"full-time, year-round",660,22.05,3.594,0.14,False
+Harris,42,Wholesale trade,Not Hispanic,all workers,1305,33.396,2.861,0.092,False
+Harris,42,Wholesale trade,Not Hispanic,"full-time, year-round",1097,35.28,2.87,0.107,False
+Dallas,42,Wholesale trade,Hispanic,all workers,494,20.038,3.821,0.234,False
+Dallas,42,Wholesale trade,Hispanic,"full-time, year-round",386,21.59,3.784,0.238,False
+Dallas,42,Wholesale trade,Not Hispanic,all workers,867,31.245,2.633,0.122,False
+Dallas,42,Wholesale trade,Not Hispanic,"full-time, year-round",716,31.85,2.658,0.118,False
+Tarrant,42,Wholesale trade,Hispanic,all workers,315,20.665,3.614,0.264,False
+Tarrant,42,Wholesale trade,Hispanic,"full-time, year-round",272,20.713,3.595,0.215,False
+Tarrant,42,Wholesale trade,Not Hispanic,all workers,898,28.504,2.975,0.11,False
+Tarrant,42,Wholesale trade,Not Hispanic,"full-time, year-round",752,31.07,2.954,0.113,False
+Bexar,42,Wholesale trade,Hispanic,all workers,358,22.05,3.313,0.185,False
+Bexar,42,Wholesale trade,Hispanic,"full-time, year-round",292,23.302,3.329,0.181,False
+Bexar,42,Wholesale trade,Not Hispanic,all workers,281,29.438,2.882,0.226,False
+Bexar,42,Wholesale trade,Not Hispanic,"full-time, year-round",223,31.421,2.864,0.213,False
+Travis,42,Wholesale trade,Hispanic,all workers,97,27.262,3.54,0.582,True
+Travis,42,Wholesale trade,Hispanic,"full-time, year-round",75,29.438,3.558,0.699,True
+Travis,42,Wholesale trade,Not Hispanic,all workers,357,42.462,2.528,0.146,False
+Travis,42,Wholesale trade,Not Hispanic,"full-time, year-round",299,42.462,2.558,0.174,False
+Collin,42,Wholesale trade,Hispanic,all workers,64,35.831,3.277,0.423,True
+Collin,42,Wholesale trade,Hispanic,"full-time, year-round",57,36.081,3.299,0.467,True
+Collin,42,Wholesale trade,Not Hispanic,all workers,544,40.576,3.077,0.125,False
+Collin,42,Wholesale trade,Not Hispanic,"full-time, year-round",480,42.208,3.075,0.133,False
+Denton,42,Wholesale trade,Hispanic,all workers,99,26.531,3.413,0.299,True
+Denton,42,Wholesale trade,Hispanic,"full-time, year-round",78,28.998,3.471,0.375,True
+Denton,42,Wholesale trade,Not Hispanic,all workers,522,36.178,2.869,0.115,False
+Denton,42,Wholesale trade,Not Hispanic,"full-time, year-round",453,36.495,2.885,0.126,False
+Fort Bend,42,Wholesale trade,Hispanic,all workers,67,28.481,3.788,0.358,True
+Fort Bend,42,Wholesale trade,Hispanic,"full-time, year-round",58,27.829,3.768,0.376,True
+Fort Bend,42,Wholesale trade,Not Hispanic,all workers,277,41.459,3.32,0.18,False
+Fort Bend,42,Wholesale trade,Not Hispanic,"full-time, year-round",241,41.718,3.332,0.186,False
+Hidalgo,42,Wholesale trade,Hispanic,all workers,357,19.562,3.892,0.199,False
+Hidalgo,42,Wholesale trade,Hispanic,"full-time, year-round",256,20.909,3.908,0.239,False
+Hidalgo,42,Wholesale trade,Not Hispanic,all workers,19,20.713,3.205,0.44,True
+Hidalgo,42,Wholesale trade,Not Hispanic,"full-time, year-round",14,20.713,3.235,0.497,True
+Montgomery,42,Wholesale trade,Hispanic,all workers,67,34.168,3.676,0.434,True
+Montgomery,42,Wholesale trade,Hispanic,"full-time, year-round",60,38.22,3.684,0.471,True
+Montgomery,42,Wholesale trade,Not Hispanic,all workers,256,39.193,3.117,0.213,False
+Montgomery,42,Wholesale trade,Not Hispanic,"full-time, year-round",223,37.66,3.138,0.228,False
+Williamson,42,Wholesale trade,Hispanic,all workers,66,25.891,2.961,0.379,True
+Williamson,42,Wholesale trade,Hispanic,"full-time, year-round",57,25.891,2.995,0.375,True
+Williamson,42,Wholesale trade,Not Hispanic,all workers,213,33.141,3.202,0.294,False
+Williamson,42,Wholesale trade,Not Hispanic,"full-time, year-round",176,33.659,3.264,0.334,False
+Webb,42,Wholesale trade,Hispanic,all workers,106,18.759,3.912,0.389,False
+Webb,42,Wholesale trade,Hispanic,"full-time, year-round",86,19.294,3.912,0.422,True
+Webb,42,Wholesale trade,Not Hispanic,all workers,2,13.23,2.51,0.619,True
+Webb,42,Wholesale trade,Not Hispanic,"full-time, year-round",2,13.23,2.51,0.619,True
+Cameron,42,Wholesale trade,Hispanic,all workers,127,15.074,4.039,0.781,False
+Cameron,42,Wholesale trade,Hispanic,"full-time, year-round",99,16.506,3.99,0.866,True
+Cameron,42,Wholesale trade,Not Hispanic,all workers,11,34.168,2.38,0.782,True
+Cameron,42,Wholesale trade,Not Hispanic,"full-time, year-round",9,34.168,2.327,0.826,True
+"Hidalgo, Webb and Cameron (pooled)",42,Wholesale trade,Hispanic,all workers,590,17.663,3.929,0.239,False
+"Hidalgo, Webb and Cameron (pooled)",42,Wholesale trade,Hispanic,"full-time, year-round",441,19.036,3.928,0.256,False
+"Hidalgo, Webb and Cameron (pooled)",42,Wholesale trade,Not Hispanic,all workers,32,33.075,2.841,0.403,True
+"Hidalgo, Webb and Cameron (pooled)",42,Wholesale trade,Not Hispanic,"full-time, year-round",25,33.075,2.802,0.439,True
 El Paso,44-45,Retail trade,Hispanic,all workers,1435,14.527,3.587,0.105,False
 El Paso,44-45,Retail trade,Hispanic,"full-time, year-round",798,15.68,3.553,0.137,False
 El Paso,44-45,Retail trade,Not Hispanic,all workers,250,15.074,3.025,0.213,False
@@ -239,6 +479,186 @@ Cameron,48-49,Transportation and warehousing,Not Hispanic,"full-time, year-round
 "Hidalgo, Webb and Cameron (pooled)",48-49,Transportation and warehousing,Hispanic,"full-time, year-round",1179,19.295,3.857,0.127,False
 "Hidalgo, Webb and Cameron (pooled)",48-49,Transportation and warehousing,Not Hispanic,all workers,117,26.049,3.135,0.252,False
 "Hidalgo, Webb and Cameron (pooled)",48-49,Transportation and warehousing,Not Hispanic,"full-time, year-round",83,29.4,3.163,0.309,True
+El Paso,51,Information,Hispanic,all workers,214,20.038,3.226,0.228,False
+El Paso,51,Information,Hispanic,"full-time, year-round",157,21.011,3.157,0.268,False
+El Paso,51,Information,Not Hispanic,all workers,37,16.571,2.867,0.502,True
+El Paso,51,Information,Not Hispanic,"full-time, year-round",23,17.64,2.4,0.405,True
+Harris,51,Information,Hispanic,all workers,268,25.728,3.53,0.281,False
+Harris,51,Information,Hispanic,"full-time, year-round",199,26.95,3.379,0.321,False
+Harris,51,Information,Not Hispanic,all workers,643,34.177,3.023,0.157,False
+Harris,51,Information,Not Hispanic,"full-time, year-round",489,35.747,3.053,0.185,False
+Dallas,51,Information,Hispanic,all workers,212,28.942,3.097,0.259,False
+Dallas,51,Information,Hispanic,"full-time, year-round",165,30.057,3.19,0.294,False
+Dallas,51,Information,Not Hispanic,all workers,893,40.241,2.5,0.107,False
+Dallas,51,Information,Not Hispanic,"full-time, year-round",723,42.391,2.446,0.118,False
+Tarrant,51,Information,Hispanic,all workers,124,25.317,3.491,0.357,False
+Tarrant,51,Information,Hispanic,"full-time, year-round",94,30.065,3.403,0.441,True
+Tarrant,51,Information,Not Hispanic,all workers,605,36.248,3.03,0.167,False
+Tarrant,51,Information,Not Hispanic,"full-time, year-round",469,39.447,3.033,0.204,False
+Bexar,51,Information,Hispanic,all workers,291,26.927,3.155,0.204,False
+Bexar,51,Information,Hispanic,"full-time, year-round",226,30.552,3.16,0.235,False
+Bexar,51,Information,Not Hispanic,all workers,255,30.057,2.837,0.28,False
+Bexar,51,Information,Not Hispanic,"full-time, year-round",197,31.309,2.818,0.336,False
+Travis,51,Information,Hispanic,all workers,157,37.987,2.492,0.244,False
+Travis,51,Information,Hispanic,"full-time, year-round",128,39.251,2.504,0.265,False
+Travis,51,Information,Not Hispanic,all workers,861,47.089,2.338,0.091,False
+Travis,51,Information,Not Hispanic,"full-time, year-round",678,53.336,2.358,0.1,False
+Collin,51,Information,Hispanic,all workers,91,37.284,3.235,0.393,True
+Collin,51,Information,Hispanic,"full-time, year-round",74,48.237,2.999,0.359,True
+Collin,51,Information,Not Hispanic,all workers,781,56.349,3.167,0.157,False
+Collin,51,Information,Not Hispanic,"full-time, year-round",674,58.877,3.205,0.176,False
+Denton,51,Information,Hispanic,all workers,72,31.059,3.635,0.449,True
+Denton,51,Information,Hispanic,"full-time, year-round",54,38.27,3.667,0.502,True
+Denton,51,Information,Not Hispanic,all workers,576,50.094,3.051,0.134,False
+Denton,51,Information,Not Hispanic,"full-time, year-round",491,50.094,3.034,0.146,False
+Fort Bend,51,Information,Hispanic,all workers,27,36.634,3.43,0.627,True
+Fort Bend,51,Information,Hispanic,"full-time, year-round",22,36.634,3.257,0.617,True
+Fort Bend,51,Information,Not Hispanic,all workers,157,40.792,3.26,0.31,False
+Fort Bend,51,Information,Not Hispanic,"full-time, year-round",120,48.51,3.328,0.339,False
+Hidalgo,51,Information,Hispanic,all workers,148,17.64,3.657,0.242,False
+Hidalgo,51,Information,Hispanic,"full-time, year-round",113,18.836,3.773,0.289,False
+Hidalgo,51,Information,Not Hispanic,all workers,26,21.104,2.935,0.621,True
+Hidalgo,51,Information,Not Hispanic,"full-time, year-round",18,29.438,2.576,0.498,True
+Montgomery,51,Information,Hispanic,all workers,20,35.066,2.937,0.507,True
+Montgomery,51,Information,Hispanic,"full-time, year-round",16,30.87,2.803,0.64,True
+Montgomery,51,Information,Not Hispanic,all workers,121,33.075,3.306,0.473,False
+Montgomery,51,Information,Not Hispanic,"full-time, year-round",96,33.141,3.153,0.412,True
+Williamson,51,Information,Hispanic,all workers,75,31.972,3.116,0.295,True
+Williamson,51,Information,Hispanic,"full-time, year-round",57,36.382,2.924,0.322,True
+Williamson,51,Information,Not Hispanic,all workers,331,45.569,2.939,0.186,False
+Williamson,51,Information,Not Hispanic,"full-time, year-round",288,48.239,2.912,0.19,False
+Webb,51,Information,Hispanic,all workers,43,16.571,3.496,0.345,True
+Webb,51,Information,Hispanic,"full-time, year-round",32,16.053,3.5,0.451,True
+Webb,51,Information,Not Hispanic,all workers,2,18.169,2.0,0.0,True
+Webb,51,Information,Not Hispanic,"full-time, year-round",2,18.169,2.0,0.0,True
+Cameron,51,Information,Hispanic,all workers,86,18.742,3.688,0.333,True
+Cameron,51,Information,Hispanic,"full-time, year-round",57,23.152,3.863,0.5,True
+Cameron,51,Information,Not Hispanic,all workers,10,26.049,3.866,1.323,True
+Cameron,51,Information,Not Hispanic,"full-time, year-round",6,49.194,3.486,1.065,True
+"Hidalgo, Webb and Cameron (pooled)",51,Information,Hispanic,all workers,277,18.345,3.643,0.171,False
+"Hidalgo, Webb and Cameron (pooled)",51,Information,Hispanic,"full-time, year-round",202,19.295,3.761,0.215,False
+"Hidalgo, Webb and Cameron (pooled)",51,Information,Not Hispanic,all workers,38,24.119,3.129,0.531,True
+"Hidalgo, Webb and Cameron (pooled)",51,Information,Not Hispanic,"full-time, year-round",26,33.075,2.753,0.452,True
+El Paso,52,Finance and insurance,Hispanic,all workers,437,22.267,3.445,0.142,False
+El Paso,52,Finance and insurance,Hispanic,"full-time, year-round",358,23.302,3.422,0.159,False
+El Paso,52,Finance and insurance,Not Hispanic,all workers,84,31.07,2.786,0.27,True
+El Paso,52,Finance and insurance,Not Hispanic,"full-time, year-round",73,31.793,2.877,0.285,True
+Harris,52,Finance and insurance,Hispanic,all workers,891,26.495,3.269,0.119,False
+Harris,52,Finance and insurance,Hispanic,"full-time, year-round",740,27.616,3.181,0.135,False
+Harris,52,Finance and insurance,Not Hispanic,all workers,2462,35.724,2.74,0.072,False
+Harris,52,Finance and insurance,Not Hispanic,"full-time, year-round",2077,37.571,2.716,0.084,False
+Dallas,52,Finance and insurance,Hispanic,all workers,726,24.856,3.522,0.16,False
+Dallas,52,Finance and insurance,Hispanic,"full-time, year-round",640,25.082,3.445,0.15,False
+Dallas,52,Finance and insurance,Not Hispanic,all workers,3034,38.37,2.576,0.061,False
+Dallas,52,Finance and insurance,Not Hispanic,"full-time, year-round",2666,39.094,2.546,0.061,False
+Tarrant,52,Finance and insurance,Hispanic,all workers,504,25.047,3.239,0.19,False
+Tarrant,52,Finance and insurance,Hispanic,"full-time, year-round",443,25.047,3.243,0.203,False
+Tarrant,52,Finance and insurance,Not Hispanic,all workers,2277,35.623,2.816,0.071,False
+Tarrant,52,Finance and insurance,Not Hispanic,"full-time, year-round",1977,35.831,2.816,0.076,False
+Bexar,52,Finance and insurance,Hispanic,all workers,1407,27.011,3.177,0.088,False
+Bexar,52,Finance and insurance,Hispanic,"full-time, year-round",1235,27.562,3.136,0.092,False
+Bexar,52,Finance and insurance,Not Hispanic,all workers,1168,37.73,2.744,0.099,False
+Bexar,52,Finance and insurance,Not Hispanic,"full-time, year-round",1038,39.074,2.735,0.103,False
+Travis,52,Finance and insurance,Hispanic,all workers,225,31.07,2.893,0.216,False
+Travis,52,Finance and insurance,Hispanic,"full-time, year-round",192,31.07,2.84,0.193,False
+Travis,52,Finance and insurance,Not Hispanic,all workers,1156,47.344,2.556,0.132,False
+Travis,52,Finance and insurance,Not Hispanic,"full-time, year-round",985,48.237,2.574,0.149,False
+Collin,52,Finance and insurance,Hispanic,all workers,307,36.634,3.259,0.251,False
+Collin,52,Finance and insurance,Hispanic,"full-time, year-round",265,38.22,3.261,0.277,False
+Collin,52,Finance and insurance,Not Hispanic,all workers,2550,49.612,2.962,0.072,False
+Collin,52,Finance and insurance,Not Hispanic,"full-time, year-round",2270,50.094,2.954,0.073,False
+Denton,52,Finance and insurance,Hispanic,all workers,263,35.066,3.369,0.271,False
+Denton,52,Finance and insurance,Hispanic,"full-time, year-round",229,37.092,3.325,0.31,False
+Denton,52,Finance and insurance,Not Hispanic,all workers,1884,46.605,2.776,0.06,False
+Denton,52,Finance and insurance,Not Hispanic,"full-time, year-round",1699,47.101,2.805,0.065,False
+Fort Bend,52,Finance and insurance,Hispanic,all workers,115,31.588,3.747,0.304,False
+Fort Bend,52,Finance and insurance,Hispanic,"full-time, year-round",99,31.972,3.808,0.289,True
+Fort Bend,52,Finance and insurance,Not Hispanic,all workers,519,41.214,3.308,0.181,False
+Fort Bend,52,Finance and insurance,Not Hispanic,"full-time, year-round",458,42.208,3.281,0.163,False
+Hidalgo,52,Finance and insurance,Hispanic,all workers,377,21.801,3.655,0.198,False
+Hidalgo,52,Finance and insurance,Hispanic,"full-time, year-round",301,22.373,3.444,0.182,False
+Hidalgo,52,Finance and insurance,Not Hispanic,all workers,27,30.057,2.432,0.5,True
+Hidalgo,52,Finance and insurance,Not Hispanic,"full-time, year-round",23,30.057,2.402,0.542,True
+Montgomery,52,Finance and insurance,Hispanic,all workers,73,25.48,3.628,0.376,True
+Montgomery,52,Finance and insurance,Hispanic,"full-time, year-round",58,26.049,3.298,0.359,True
+Montgomery,52,Finance and insurance,Not Hispanic,all workers,326,36.382,2.862,0.183,False
+Montgomery,52,Finance and insurance,Not Hispanic,"full-time, year-round",281,37.384,2.899,0.204,False
+Williamson,52,Finance and insurance,Hispanic,all workers,148,32.06,3.199,0.251,False
+Williamson,52,Finance and insurance,Hispanic,"full-time, year-round",134,32.681,3.243,0.269,False
+Williamson,52,Finance and insurance,Not Hispanic,all workers,698,48.044,2.817,0.102,False
+Williamson,52,Finance and insurance,Not Hispanic,"full-time, year-round",603,48.044,2.813,0.115,False
+Webb,52,Finance and insurance,Hispanic,all workers,137,21.749,3.786,0.337,False
+Webb,52,Finance and insurance,Hispanic,"full-time, year-round",109,22.109,3.769,0.398,False
+Webb,52,Finance and insurance,Not Hispanic,all workers,7,58.799,4.632,0.972,True
+Webb,52,Finance and insurance,Not Hispanic,"full-time, year-round",6,58.799,4.665,1.015,True
+Cameron,52,Finance and insurance,Hispanic,all workers,220,20.038,3.583,0.275,False
+Cameron,52,Finance and insurance,Hispanic,"full-time, year-round",185,20.539,3.646,0.284,False
+Cameron,52,Finance and insurance,Not Hispanic,all workers,33,41.803,2.786,0.347,True
+Cameron,52,Finance and insurance,Not Hispanic,"full-time, year-round",26,44.859,2.714,0.406,True
+"Hidalgo, Webb and Cameron (pooled)",52,Finance and insurance,Hispanic,all workers,734,21.04,3.658,0.139,False
+"Hidalgo, Webb and Cameron (pooled)",52,Finance and insurance,Hispanic,"full-time, year-round",595,21.749,3.571,0.143,False
+"Hidalgo, Webb and Cameron (pooled)",52,Finance and insurance,Not Hispanic,all workers,67,35.326,2.894,0.392,True
+"Hidalgo, Webb and Cameron (pooled)",52,Finance and insurance,Not Hispanic,"full-time, year-round",55,44.083,2.872,0.444,True
+El Paso,53,Real estate and rental,Hispanic,all workers,177,18.034,3.377,0.229,False
+El Paso,53,Real estate and rental,Hispanic,"full-time, year-round",130,18.034,3.454,0.266,False
+El Paso,53,Real estate and rental,Not Hispanic,all workers,38,21.466,2.457,0.286,True
+El Paso,53,Real estate and rental,Not Hispanic,"full-time, year-round",18,21.466,2.434,0.43,True
+Harris,53,Real estate and rental,Hispanic,all workers,532,21.024,3.665,0.177,False
+Harris,53,Real estate and rental,Hispanic,"full-time, year-round",411,22.042,3.627,0.208,False
+Harris,53,Real estate and rental,Not Hispanic,all workers,814,29.366,2.727,0.129,False
+Harris,53,Real estate and rental,Not Hispanic,"full-time, year-round",607,29.438,2.682,0.162,False
+Dallas,53,Real estate and rental,Hispanic,all workers,292,21.784,3.315,0.161,False
+Dallas,53,Real estate and rental,Hispanic,"full-time, year-round",229,22.493,3.224,0.182,False
+Dallas,53,Real estate and rental,Not Hispanic,all workers,826,35.326,2.497,0.093,False
+Dallas,53,Real estate and rental,Not Hispanic,"full-time, year-round",674,35.831,2.46,0.101,False
+Tarrant,53,Real estate and rental,Hispanic,all workers,146,22.05,3.359,0.28,False
+Tarrant,53,Real estate and rental,Hispanic,"full-time, year-round",119,22.05,3.255,0.26,False
+Tarrant,53,Real estate and rental,Not Hispanic,all workers,536,28.261,2.814,0.156,False
+Tarrant,53,Real estate and rental,Not Hispanic,"full-time, year-round",402,30.318,2.828,0.19,False
+Bexar,53,Real estate and rental,Hispanic,all workers,286,21.04,3.169,0.196,False
+Bexar,53,Real estate and rental,Hispanic,"full-time, year-round",209,21.579,3.088,0.205,False
+Bexar,53,Real estate and rental,Not Hispanic,all workers,226,27.618,2.722,0.208,False
+Bexar,53,Real estate and rental,Not Hispanic,"full-time, year-round",157,30.148,2.76,0.249,False
+Travis,53,Real estate and rental,Hispanic,all workers,122,24.119,2.937,0.339,False
+Travis,53,Real estate and rental,Hispanic,"full-time, year-round",91,24.255,2.834,0.408,True
+Travis,53,Real estate and rental,Not Hispanic,all workers,395,33.864,2.449,0.129,False
+Travis,53,Real estate and rental,Not Hispanic,"full-time, year-round",300,35.212,2.45,0.16,False
+Collin,53,Real estate and rental,Hispanic,all workers,63,25.047,3.028,0.442,True
+Collin,53,Real estate and rental,Hispanic,"full-time, year-round",50,24.809,2.998,0.484,True
+Collin,53,Real estate and rental,Not Hispanic,all workers,430,37.66,2.834,0.137,False
+Collin,53,Real estate and rental,Not Hispanic,"full-time, year-round",338,40.076,2.84,0.141,False
+Denton,53,Real estate and rental,Hispanic,all workers,79,26.927,4.274,0.873,True
+Denton,53,Real estate and rental,Hispanic,"full-time, year-round",64,26.927,4.246,1.058,True
+Denton,53,Real estate and rental,Not Hispanic,all workers,336,35.212,3.039,0.181,False
+Denton,53,Real estate and rental,Not Hispanic,"full-time, year-round",273,35.831,3.091,0.197,False
+Fort Bend,53,Real estate and rental,Hispanic,all workers,46,22.913,3.056,0.406,True
+Fort Bend,53,Real estate and rental,Hispanic,"full-time, year-round",40,27.562,2.955,0.414,True
+Fort Bend,53,Real estate and rental,Not Hispanic,all workers,132,35.831,3.21,0.288,False
+Fort Bend,53,Real estate and rental,Not Hispanic,"full-time, year-round",99,35.831,3.044,0.311,True
+Hidalgo,53,Real estate and rental,Hispanic,all workers,128,19.295,3.958,0.369,False
+Hidalgo,53,Real estate and rental,Hispanic,"full-time, year-round",96,19.295,3.792,0.326,True
+Hidalgo,53,Real estate and rental,Not Hispanic,all workers,26,31.07,3.329,0.896,True
+Hidalgo,53,Real estate and rental,Not Hispanic,"full-time, year-round",15,34.018,3.641,1.181,True
+Montgomery,53,Real estate and rental,Hispanic,all workers,38,27.552,3.821,1.018,True
+Montgomery,53,Real estate and rental,Hispanic,"full-time, year-round",34,27.552,3.92,1.12,True
+Montgomery,53,Real estate and rental,Not Hispanic,all workers,144,32.561,2.771,0.238,False
+Montgomery,53,Real estate and rental,Not Hispanic,"full-time, year-round",102,36.469,2.815,0.323,False
+Williamson,53,Real estate and rental,Hispanic,all workers,42,31.059,3.214,0.494,True
+Williamson,53,Real estate and rental,Hispanic,"full-time, year-round",35,36.178,3.033,0.492,True
+Williamson,53,Real estate and rental,Not Hispanic,all workers,171,29.322,2.826,0.272,False
+Williamson,53,Real estate and rental,Not Hispanic,"full-time, year-round",124,31.086,2.618,0.215,False
+Webb,53,Real estate and rental,Hispanic,all workers,37,12.524,3.736,0.608,True
+Webb,53,Real estate and rental,Hispanic,"full-time, year-round",21,12.059,3.901,0.826,True
+Webb,53,Real estate and rental,Not Hispanic,all workers,2,16.587,2.429,1.793,True
+Webb,53,Real estate and rental,Not Hispanic,"full-time, year-round",1,24.806,5.0,,True
+Cameron,53,Real estate and rental,Hispanic,all workers,91,16.053,3.786,0.495,True
+Cameron,53,Real estate and rental,Hispanic,"full-time, year-round",65,16.537,3.491,0.42,True
+Cameron,53,Real estate and rental,Not Hispanic,all workers,23,18.841,2.476,0.707,True
+Cameron,53,Real estate and rental,Not Hispanic,"full-time, year-round",19,16.822,2.695,0.778,True
+"Hidalgo, Webb and Cameron (pooled)",53,Real estate and rental,Hispanic,all workers,256,18.034,3.867,0.286,False
+"Hidalgo, Webb and Cameron (pooled)",53,Real estate and rental,Hispanic,"full-time, year-round",182,18.007,3.694,0.223,False
+"Hidalgo, Webb and Cameron (pooled)",53,Real estate and rental,Not Hispanic,all workers,51,23.544,2.977,0.574,True
+"Hidalgo, Webb and Cameron (pooled)",53,Real estate and rental,Not Hispanic,"full-time, year-round",35,20.607,3.253,0.684,True
 El Paso,54,"Professional, scientific and technical services",Hispanic,all workers,567,24.806,3.215,0.154,False
 El Paso,54,"Professional, scientific and technical services",Hispanic,"full-time, year-round",415,26.927,3.144,0.161,False
 El Paso,54,"Professional, scientific and technical services",Not Hispanic,all workers,189,30.034,2.882,0.225,False
@@ -299,6 +719,63 @@ Cameron,54,"Professional, scientific and technical services",Not Hispanic,"full-
 "Hidalgo, Webb and Cameron (pooled)",54,"Professional, scientific and technical services",Hispanic,"full-time, year-round",548,23.043,3.5,0.156,False
 "Hidalgo, Webb and Cameron (pooled)",54,"Professional, scientific and technical services",Not Hispanic,all workers,149,32.105,2.868,0.284,False
 "Hidalgo, Webb and Cameron (pooled)",54,"Professional, scientific and technical services",Not Hispanic,"full-time, year-round",98,35.721,2.819,0.293,True
+El Paso,55,Management of companies,Hispanic,all workers,12,34.177,3.419,0.548,True
+El Paso,55,Management of companies,Hispanic,"full-time, year-round",7,44.879,3.453,0.909,True
+El Paso,55,Management of companies,Not Hispanic,all workers,5,23.625,2.477,0.833,True
+El Paso,55,Management of companies,Not Hispanic,"full-time, year-round",4,23.625,2.522,0.902,True
+Harris,55,Management of companies,Hispanic,all workers,36,31.354,3.485,0.525,True
+Harris,55,Management of companies,Hispanic,"full-time, year-round",33,31.354,3.476,0.55,True
+Harris,55,Management of companies,Not Hispanic,all workers,161,72.356,2.867,0.226,False
+Harris,55,Management of companies,Not Hispanic,"full-time, year-round",144,71.043,2.844,0.254,False
+Dallas,55,Management of companies,Hispanic,all workers,20,18.089,3.112,0.668,True
+Dallas,55,Management of companies,Hispanic,"full-time, year-round",18,18.089,3.214,0.678,True
+Dallas,55,Management of companies,Not Hispanic,all workers,95,41.343,2.723,0.409,True
+Dallas,55,Management of companies,Not Hispanic,"full-time, year-round",84,41.343,2.74,0.443,True
+Tarrant,55,Management of companies,Hispanic,all workers,10,20.539,3.195,1.074,True
+Tarrant,55,Management of companies,Hispanic,"full-time, year-round",5,33.659,3.832,1.456,True
+Tarrant,55,Management of companies,Not Hispanic,all workers,51,52.599,3.065,0.401,True
+Tarrant,55,Management of companies,Not Hispanic,"full-time, year-round",43,52.989,3.164,0.414,True
+Bexar,55,Management of companies,Hispanic,all workers,30,24.709,3.317,0.488,True
+Bexar,55,Management of companies,Hispanic,"full-time, year-round",26,23.551,3.122,0.415,True
+Bexar,55,Management of companies,Not Hispanic,all workers,17,27.672,3.422,0.623,True
+Bexar,55,Management of companies,Not Hispanic,"full-time, year-round",17,27.672,3.422,0.623,True
+Travis,55,Management of companies,Hispanic,all workers,6,51.252,1.847,0.392,True
+Travis,55,Management of companies,Hispanic,"full-time, year-round",5,121.274,1.769,0.412,True
+Travis,55,Management of companies,Not Hispanic,all workers,40,52.989,2.86,0.565,True
+Travis,55,Management of companies,Not Hispanic,"full-time, year-round",31,52.989,3.143,0.655,True
+Collin,55,Management of companies,Hispanic,all workers,4,63.587,4.019,0.766,True
+Collin,55,Management of companies,Hispanic,"full-time, year-round",4,63.587,4.019,0.766,True
+Collin,55,Management of companies,Not Hispanic,all workers,47,54.952,2.927,0.536,True
+Collin,55,Management of companies,Not Hispanic,"full-time, year-round",43,55.104,2.979,0.557,True
+Denton,55,Management of companies,Hispanic,all workers,6,66.701,2.413,0.825,True
+Denton,55,Management of companies,Hispanic,"full-time, year-round",6,66.701,2.413,0.825,True
+Denton,55,Management of companies,Not Hispanic,all workers,36,55.124,2.481,0.261,True
+Denton,55,Management of companies,Not Hispanic,"full-time, year-round",32,61.655,2.527,0.292,True
+Fort Bend,55,Management of companies,Hispanic,all workers,7,84.406,2.985,0.948,True
+Fort Bend,55,Management of companies,Hispanic,"full-time, year-round",7,84.406,2.985,0.948,True
+Fort Bend,55,Management of companies,Not Hispanic,all workers,44,72.356,4.185,1.14,True
+Fort Bend,55,Management of companies,Not Hispanic,"full-time, year-round",39,72.356,4.228,1.261,True
+Hidalgo,55,Management of companies,Hispanic,all workers,3,31.972,4.386,0.533,True
+Hidalgo,55,Management of companies,Hispanic,"full-time, year-round",3,31.972,4.386,0.533,True
+Hidalgo,55,Management of companies,Not Hispanic,all workers,2,40.036,7.6,0.974,True
+Hidalgo,55,Management of companies,Not Hispanic,"full-time, year-round",2,40.036,7.6,0.974,True
+Montgomery,55,Management of companies,Hispanic,all workers,8,38.587,3.869,0.909,True
+Montgomery,55,Management of companies,Hispanic,"full-time, year-round",7,38.587,3.466,0.904,True
+Montgomery,55,Management of companies,Not Hispanic,all workers,35,51.29,2.731,0.826,True
+Montgomery,55,Management of companies,Not Hispanic,"full-time, year-round",27,49.0,3.052,0.987,True
+Williamson,55,Management of companies,Hispanic,all workers,2,39.575,1.324,0.605,True
+Williamson,55,Management of companies,Hispanic,"full-time, year-round",2,39.575,1.324,0.605,True
+Williamson,55,Management of companies,Not Hispanic,all workers,11,52.92,3.237,0.582,True
+Williamson,55,Management of companies,Not Hispanic,"full-time, year-round",11,52.92,3.237,0.582,True
+Webb,55,Management of companies,Hispanic,all workers,1,11.021,3.0,0.0,True
+Webb,55,Management of companies,Hispanic,"full-time, year-round",1,11.021,3.0,0.0,True
+Cameron,55,Management of companies,Hispanic,all workers,5,42.446,2.69,0.699,True
+Cameron,55,Management of companies,Hispanic,"full-time, year-round",5,42.446,2.69,0.699,True
+Cameron,55,Management of companies,Not Hispanic,all workers,1,82.696,2.0,0.0,True
+"Hidalgo, Webb and Cameron (pooled)",55,Management of companies,Hispanic,all workers,9,33.075,3.328,0.606,True
+"Hidalgo, Webb and Cameron (pooled)",55,Management of companies,Hispanic,"full-time, year-round",9,33.075,3.328,0.606,True
+"Hidalgo, Webb and Cameron (pooled)",55,Management of companies,Not Hispanic,all workers,3,40.036,7.2,1.652,True
+"Hidalgo, Webb and Cameron (pooled)",55,Management of companies,Not Hispanic,"full-time, year-round",2,40.036,7.6,0.974,True
 El Paso,56,"Administrative, support and waste services",Hispanic,all workers,753,15.064,3.44,0.115,False
 El Paso,56,"Administrative, support and waste services",Hispanic,"full-time, year-round",471,15.074,3.469,0.125,False
 El Paso,56,"Administrative, support and waste services",Not Hispanic,all workers,123,17.124,3.139,0.379,False
@@ -479,6 +956,66 @@ Cameron,62,Health care and social assistance,Not Hispanic,"full-time, year-round
 "Hidalgo, Webb and Cameron (pooled)",62,Health care and social assistance,Hispanic,"full-time, year-round",2409,17.074,3.8,0.079,False
 "Hidalgo, Webb and Cameron (pooled)",62,Health care and social assistance,Not Hispanic,all workers,403,32.661,3.233,0.156,False
 "Hidalgo, Webb and Cameron (pooled)",62,Health care and social assistance,Not Hispanic,"full-time, year-round",304,35.326,3.184,0.18,False
+El Paso,71,"Arts, entertainment and recreation",Hispanic,all workers,166,12.542,3.774,0.273,False
+El Paso,71,"Arts, entertainment and recreation",Hispanic,"full-time, year-round",85,15.585,3.704,0.448,True
+El Paso,71,"Arts, entertainment and recreation",Not Hispanic,all workers,51,26.927,2.794,0.297,True
+El Paso,71,"Arts, entertainment and recreation",Not Hispanic,"full-time, year-round",24,26.927,3.156,0.49,True
+Harris,71,"Arts, entertainment and recreation",Hispanic,all workers,381,15.435,3.721,0.157,False
+Harris,71,"Arts, entertainment and recreation",Hispanic,"full-time, year-round",175,17.663,3.622,0.214,False
+Harris,71,"Arts, entertainment and recreation",Not Hispanic,all workers,836,17.581,2.952,0.117,False
+Harris,71,"Arts, entertainment and recreation",Not Hispanic,"full-time, year-round",315,24.806,2.627,0.224,False
+Dallas,71,"Arts, entertainment and recreation",Hispanic,all workers,258,16.87,3.697,0.272,False
+Dallas,71,"Arts, entertainment and recreation",Hispanic,"full-time, year-round",139,18.841,3.475,0.34,False
+Dallas,71,"Arts, entertainment and recreation",Not Hispanic,all workers,635,20.156,2.8,0.143,False
+Dallas,71,"Arts, entertainment and recreation",Not Hispanic,"full-time, year-round",267,26.409,2.529,0.202,False
+Tarrant,71,"Arts, entertainment and recreation",Hispanic,all workers,138,15.308,3.703,0.285,False
+Tarrant,71,"Arts, entertainment and recreation",Hispanic,"full-time, year-round",64,18.034,3.689,0.467,True
+Tarrant,71,"Arts, entertainment and recreation",Not Hispanic,all workers,640,19.11,3.161,0.158,False
+Tarrant,71,"Arts, entertainment and recreation",Not Hispanic,"full-time, year-round",239,24.493,2.9,0.202,False
+Bexar,71,"Arts, entertainment and recreation",Hispanic,all workers,326,16.662,3.568,0.242,False
+Bexar,71,"Arts, entertainment and recreation",Hispanic,"full-time, year-round",118,19.018,2.933,0.325,False
+Bexar,71,"Arts, entertainment and recreation",Not Hispanic,all workers,357,16.883,2.896,0.176,False
+Bexar,71,"Arts, entertainment and recreation",Not Hispanic,"full-time, year-round",135,20.038,2.508,0.209,False
+Travis,71,"Arts, entertainment and recreation",Hispanic,all workers,128,16.052,2.737,0.301,False
+Travis,71,"Arts, entertainment and recreation",Hispanic,"full-time, year-round",62,21.404,2.298,0.323,True
+Travis,71,"Arts, entertainment and recreation",Not Hispanic,all workers,483,23.658,2.626,0.127,False
+Travis,71,"Arts, entertainment and recreation",Not Hispanic,"full-time, year-round",195,32.523,2.476,0.204,False
+Collin,71,"Arts, entertainment and recreation",Hispanic,all workers,51,13.464,3.694,0.453,True
+Collin,71,"Arts, entertainment and recreation",Hispanic,"full-time, year-round",12,19.845,2.857,0.531,True
+Collin,71,"Arts, entertainment and recreation",Not Hispanic,all workers,397,19.041,3.574,0.209,False
+Collin,71,"Arts, entertainment and recreation",Not Hispanic,"full-time, year-round",127,26.927,3.268,0.336,False
+Denton,71,"Arts, entertainment and recreation",Hispanic,all workers,67,16.38,3.738,0.403,True
+Denton,71,"Arts, entertainment and recreation",Hispanic,"full-time, year-round",28,25.047,3.394,0.666,True
+Denton,71,"Arts, entertainment and recreation",Not Hispanic,all workers,385,22.05,3.162,0.152,False
+Denton,71,"Arts, entertainment and recreation",Not Hispanic,"full-time, year-round",147,34.855,2.794,0.249,False
+Fort Bend,71,"Arts, entertainment and recreation",Hispanic,all workers,47,15.308,3.679,0.345,True
+Fort Bend,71,"Arts, entertainment and recreation",Hispanic,"full-time, year-round",14,17.64,3.675,0.492,True
+Fort Bend,71,"Arts, entertainment and recreation",Not Hispanic,all workers,154,13.607,3.952,0.363,False
+Fort Bend,71,"Arts, entertainment and recreation",Not Hispanic,"full-time, year-round",38,25.891,3.189,0.587,True
+Hidalgo,71,"Arts, entertainment and recreation",Hispanic,all workers,129,13.464,3.961,0.254,False
+Hidalgo,71,"Arts, entertainment and recreation",Hispanic,"full-time, year-round",55,17.64,3.949,0.436,True
+Hidalgo,71,"Arts, entertainment and recreation",Not Hispanic,all workers,24,16.537,3.129,0.564,True
+Hidalgo,71,"Arts, entertainment and recreation",Not Hispanic,"full-time, year-round",10,38.74,3.832,0.95,True
+Montgomery,71,"Arts, entertainment and recreation",Hispanic,all workers,28,20.038,3.813,0.868,True
+Montgomery,71,"Arts, entertainment and recreation",Hispanic,"full-time, year-round",13,23.179,3.41,1.186,True
+Montgomery,71,"Arts, entertainment and recreation",Not Hispanic,all workers,146,16.079,3.692,0.406,False
+Montgomery,71,"Arts, entertainment and recreation",Not Hispanic,"full-time, year-round",49,26.933,3.22,0.669,True
+Williamson,71,"Arts, entertainment and recreation",Hispanic,all workers,39,22.947,3.949,0.502,True
+Williamson,71,"Arts, entertainment and recreation",Hispanic,"full-time, year-round",18,27.083,3.584,0.72,True
+Williamson,71,"Arts, entertainment and recreation",Not Hispanic,all workers,190,16.987,3.513,0.221,False
+Williamson,71,"Arts, entertainment and recreation",Not Hispanic,"full-time, year-round",64,24.054,3.311,0.431,True
+Webb,71,"Arts, entertainment and recreation",Hispanic,all workers,36,14.223,4.055,0.469,True
+Webb,71,"Arts, entertainment and recreation",Hispanic,"full-time, year-round",12,22.429,3.966,0.825,True
+Webb,71,"Arts, entertainment and recreation",Not Hispanic,all workers,10,11.025,3.278,0.805,True
+Webb,71,"Arts, entertainment and recreation",Not Hispanic,"full-time, year-round",2,9.045,4.319,0.427,True
+Cameron,71,"Arts, entertainment and recreation",Hispanic,all workers,77,12.059,3.461,0.462,True
+Cameron,71,"Arts, entertainment and recreation",Hispanic,"full-time, year-round",37,12.059,3.388,0.857,True
+Cameron,71,"Arts, entertainment and recreation",Not Hispanic,all workers,18,21.412,2.646,0.609,True
+Cameron,71,"Arts, entertainment and recreation",Not Hispanic,"full-time, year-round",8,13.782,2.833,0.933,True
+"Hidalgo, Webb and Cameron (pooled)",71,"Arts, entertainment and recreation",Hispanic,all workers,242,12.679,3.818,0.212,False
+"Hidalgo, Webb and Cameron (pooled)",71,"Arts, entertainment and recreation",Hispanic,"full-time, year-round",104,14.719,3.756,0.412,False
+"Hidalgo, Webb and Cameron (pooled)",71,"Arts, entertainment and recreation",Not Hispanic,all workers,52,16.537,3.014,0.386,True
+"Hidalgo, Webb and Cameron (pooled)",71,"Arts, entertainment and recreation",Not Hispanic,"full-time, year-round",20,20.539,3.74,0.553,True
 El Paso,72,Accommodation and food services,Hispanic,all workers,1106,10.909,3.823,0.143,False
 El Paso,72,Accommodation and food services,Hispanic,"full-time, year-round",408,13.23,3.715,0.221,False
 El Paso,72,Accommodation and food services,Not Hispanic,all workers,188,12.246,3.249,0.234,False
@@ -539,3 +1076,123 @@ Cameron,72,Accommodation and food services,Not Hispanic,"full-time, year-round",
 "Hidalgo, Webb and Cameron (pooled)",72,Accommodation and food services,Hispanic,"full-time, year-round",840,12.246,4.163,0.145,False
 "Hidalgo, Webb and Cameron (pooled)",72,Accommodation and food services,Not Hispanic,all workers,162,13.605,3.318,0.298,False
 "Hidalgo, Webb and Cameron (pooled)",72,Accommodation and food services,Not Hispanic,"full-time, year-round",57,17.128,2.957,0.475,True
+El Paso,81,Other services,Hispanic,all workers,433,15.435,3.725,0.203,False
+El Paso,81,Other services,Hispanic,"full-time, year-round",262,17.088,3.712,0.268,False
+El Paso,81,Other services,Not Hispanic,all workers,83,16.537,2.556,0.233,True
+El Paso,81,Other services,Not Hispanic,"full-time, year-round",55,19.75,2.501,0.3,True
+Harris,81,Other services,Hispanic,all workers,1474,17.533,3.78,0.117,False
+Harris,81,Other services,Hispanic,"full-time, year-round",946,18.089,3.8,0.137,False
+Harris,81,Other services,Not Hispanic,all workers,2026,20.539,3.016,0.078,False
+Harris,81,Other services,Not Hispanic,"full-time, year-round",1217,22.05,2.997,0.101,False
+Dallas,81,Other services,Hispanic,all workers,733,17.813,3.881,0.134,False
+Dallas,81,Other services,Hispanic,"full-time, year-round",504,18.089,3.87,0.174,False
+Dallas,81,Other services,Not Hispanic,all workers,1451,21.707,2.961,0.1,False
+Dallas,81,Other services,Not Hispanic,"full-time, year-round",889,22.969,2.902,0.112,False
+Tarrant,81,Other services,Hispanic,all workers,447,18.234,3.99,0.212,False
+Tarrant,81,Other services,Hispanic,"full-time, year-round",297,18.841,3.797,0.195,False
+Tarrant,81,Other services,Not Hispanic,all workers,1435,21.104,3.123,0.109,False
+Tarrant,81,Other services,Not Hispanic,"full-time, year-round",877,23.516,3.072,0.151,False
+Bexar,81,Other services,Hispanic,all workers,824,18.692,3.37,0.121,False
+Bexar,81,Other services,Hispanic,"full-time, year-round",539,19.11,3.259,0.172,False
+Bexar,81,Other services,Not Hispanic,all workers,621,20.713,3.329,0.181,False
+Bexar,81,Other services,Not Hispanic,"full-time, year-round",321,22.491,3.249,0.257,False
+Travis,81,Other services,Hispanic,all workers,262,22.05,3.032,0.243,False
+Travis,81,Other services,Hispanic,"full-time, year-round",178,21.707,3.018,0.288,False
+Travis,81,Other services,Not Hispanic,all workers,754,26.46,2.549,0.113,False
+Travis,81,Other services,Not Hispanic,"full-time, year-round",467,27.562,2.482,0.147,False
+Collin,81,Other services,Hispanic,all workers,125,18.841,3.485,0.353,False
+Collin,81,Other services,Hispanic,"full-time, year-round",85,21.196,3.422,0.419,True
+Collin,81,Other services,Not Hispanic,all workers,811,22.932,3.203,0.12,False
+Collin,81,Other services,Not Hispanic,"full-time, year-round",509,24.806,3.088,0.147,False
+Denton,81,Other services,Hispanic,all workers,136,20.038,3.488,0.277,False
+Denton,81,Other services,Hispanic,"full-time, year-round",97,21.04,3.392,0.321,True
+Denton,81,Other services,Not Hispanic,all workers,672,22.609,3.263,0.126,False
+Denton,81,Other services,Not Hispanic,"full-time, year-round",420,24.728,3.185,0.142,False
+Fort Bend,81,Other services,Hispanic,all workers,104,19.295,3.76,0.363,False
+Fort Bend,81,Other services,Hispanic,"full-time, year-round",72,18.987,3.693,0.446,True
+Fort Bend,81,Other services,Not Hispanic,all workers,401,19.626,3.526,0.242,False
+Fort Bend,81,Other services,Not Hispanic,"full-time, year-round",236,21.707,3.268,0.241,False
+Hidalgo,81,Other services,Hispanic,all workers,445,14.828,3.862,0.168,False
+Hidalgo,81,Other services,Hispanic,"full-time, year-round",271,16.25,3.785,0.185,False
+Hidalgo,81,Other services,Not Hispanic,all workers,42,20.038,2.819,0.46,True
+Hidalgo,81,Other services,Not Hispanic,"full-time, year-round",29,21.04,3.14,0.496,True
+Montgomery,81,Other services,Hispanic,all workers,97,17.663,4.364,0.519,True
+Montgomery,81,Other services,Hispanic,"full-time, year-round",65,20.903,4.485,0.629,True
+Montgomery,81,Other services,Not Hispanic,all workers,317,22.193,3.247,0.176,False
+Montgomery,81,Other services,Not Hispanic,"full-time, year-round",176,24.806,3.433,0.278,False
+Williamson,81,Other services,Hispanic,all workers,109,20.947,3.504,0.315,False
+Williamson,81,Other services,Hispanic,"full-time, year-round",53,23.551,3.198,0.292,True
+Williamson,81,Other services,Not Hispanic,all workers,468,23.551,3.158,0.143,False
+Williamson,81,Other services,Not Hispanic,"full-time, year-round",263,29.438,3.063,0.179,False
+Webb,81,Other services,Hispanic,all workers,156,13.464,3.995,0.331,False
+Webb,81,Other services,Hispanic,"full-time, year-round",108,14.13,3.941,0.397,False
+Webb,81,Other services,Not Hispanic,all workers,17,13.671,3.354,0.551,True
+Webb,81,Other services,Not Hispanic,"full-time, year-round",11,7.013,3.596,0.576,True
+Cameron,81,Other services,Hispanic,all workers,223,14.866,3.768,0.209,False
+Cameron,81,Other services,Hispanic,"full-time, year-round",140,15.325,3.759,0.266,False
+Cameron,81,Other services,Not Hispanic,all workers,44,22.05,2.751,0.413,True
+Cameron,81,Other services,Not Hispanic,"full-time, year-round",24,40.241,2.844,0.5,True
+"Hidalgo, Webb and Cameron (pooled)",81,Other services,Hispanic,all workers,824,14.313,3.863,0.146,False
+"Hidalgo, Webb and Cameron (pooled)",81,Other services,Hispanic,"full-time, year-round",519,15.074,3.81,0.168,False
+"Hidalgo, Webb and Cameron (pooled)",81,Other services,Not Hispanic,all workers,103,19.295,2.876,0.285,False
+"Hidalgo, Webb and Cameron (pooled)",81,Other services,Not Hispanic,"full-time, year-round",64,21.04,3.158,0.275,True
+El Paso,92,Public administration,Hispanic,all workers,840,31.44,3.299,0.127,False
+El Paso,92,Public administration,Hispanic,"full-time, year-round",743,32.204,3.304,0.132,False
+El Paso,92,Public administration,Not Hispanic,all workers,229,30.552,2.809,0.196,False
+El Paso,92,Public administration,Not Hispanic,"full-time, year-round",197,30.318,2.823,0.211,False
+Harris,92,Public administration,Hispanic,all workers,710,27.562,3.317,0.155,False
+Harris,92,Public administration,Hispanic,"full-time, year-round",596,28.942,3.289,0.182,False
+Harris,92,Public administration,Not Hispanic,all workers,1680,30.148,2.834,0.091,False
+Harris,92,Public administration,Not Hispanic,"full-time, year-round",1393,30.616,2.845,0.101,False
+Dallas,92,Public administration,Hispanic,all workers,352,27.963,3.202,0.169,False
+Dallas,92,Public administration,Hispanic,"full-time, year-round",308,27.963,3.228,0.187,False
+Dallas,92,Public administration,Not Hispanic,all workers,1036,31.656,2.524,0.094,False
+Dallas,92,Public administration,Not Hispanic,"full-time, year-round",854,32.971,2.497,0.101,False
+Tarrant,92,Public administration,Hispanic,all workers,321,29.848,3.339,0.18,False
+Tarrant,92,Public administration,Hispanic,"full-time, year-round",279,31.07,3.34,0.191,False
+Tarrant,92,Public administration,Not Hispanic,all workers,1283,35.647,2.868,0.096,False
+Tarrant,92,Public administration,Not Hispanic,"full-time, year-round",1098,36.248,2.886,0.101,False
+Bexar,92,Public administration,Hispanic,all workers,968,28.481,3.117,0.109,False
+Bexar,92,Public administration,Hispanic,"full-time, year-round",843,29.438,3.13,0.125,False
+Bexar,92,Public administration,Not Hispanic,all workers,945,37.485,2.765,0.113,False
+Bexar,92,Public administration,Not Hispanic,"full-time, year-round",833,38.072,2.764,0.115,False
+Travis,92,Public administration,Hispanic,all workers,412,29.295,2.779,0.155,False
+Travis,92,Public administration,Hispanic,"full-time, year-round",362,29.295,2.803,0.165,False
+Travis,92,Public administration,Not Hispanic,all workers,1290,35.326,2.487,0.082,False
+Travis,92,Public administration,Not Hispanic,"full-time, year-round",1132,35.831,2.53,0.095,False
+Collin,92,Public administration,Hispanic,all workers,78,36.068,3.628,0.269,True
+Collin,92,Public administration,Hispanic,"full-time, year-round",72,35.831,3.67,0.276,True
+Collin,92,Public administration,Not Hispanic,all workers,545,39.251,3.144,0.188,False
+Collin,92,Public administration,Not Hispanic,"full-time, year-round",448,41.214,3.201,0.218,False
+Denton,92,Public administration,Hispanic,all workers,103,30.148,3.038,0.343,False
+Denton,92,Public administration,Hispanic,"full-time, year-round",88,29.531,3.011,0.397,True
+Denton,92,Public administration,Not Hispanic,all workers,623,34.972,2.873,0.136,False
+Denton,92,Public administration,Not Hispanic,"full-time, year-round",524,35.28,2.862,0.134,False
+Fort Bend,92,Public administration,Hispanic,all workers,92,29.767,3.656,0.308,True
+Fort Bend,92,Public administration,Hispanic,"full-time, year-round",80,31.07,3.537,0.276,True
+Fort Bend,92,Public administration,Not Hispanic,all workers,361,34.177,3.244,0.199,False
+Fort Bend,92,Public administration,Not Hispanic,"full-time, year-round",283,35.326,3.234,0.203,False
+Hidalgo,92,Public administration,Hispanic,all workers,597,24.119,3.217,0.153,False
+Hidalgo,92,Public administration,Hispanic,"full-time, year-round",523,24.5,3.195,0.17,False
+Hidalgo,92,Public administration,Not Hispanic,all workers,69,32.728,2.739,0.346,True
+Hidalgo,92,Public administration,Not Hispanic,"full-time, year-round",63,35.326,2.588,0.307,True
+Montgomery,92,Public administration,Hispanic,all workers,92,24.045,3.725,0.361,True
+Montgomery,92,Public administration,Hispanic,"full-time, year-round",80,25.891,3.686,0.339,True
+Montgomery,92,Public administration,Not Hispanic,all workers,356,33.163,3.057,0.17,False
+Montgomery,92,Public administration,Not Hispanic,"full-time, year-round",296,33.498,3.143,0.191,False
+Williamson,92,Public administration,Hispanic,all workers,163,32.06,3.242,0.273,False
+Williamson,92,Public administration,Hispanic,"full-time, year-round",143,32.105,3.316,0.305,False
+Williamson,92,Public administration,Not Hispanic,all workers,718,34.565,2.947,0.132,False
+Williamson,92,Public administration,Not Hispanic,"full-time, year-round",635,34.972,2.906,0.137,False
+Webb,92,Public administration,Hispanic,all workers,268,31.559,3.383,0.182,False
+Webb,92,Public administration,Hispanic,"full-time, year-round",244,31.957,3.347,0.206,False
+Webb,92,Public administration,Not Hispanic,all workers,30,36.248,2.301,0.596,True
+Webb,92,Public administration,Not Hispanic,"full-time, year-round",29,38.072,2.293,0.603,True
+Cameron,92,Public administration,Hispanic,all workers,443,24.312,3.458,0.173,False
+Cameron,92,Public administration,Hispanic,"full-time, year-round",385,25.047,3.473,0.174,False
+Cameron,92,Public administration,Not Hispanic,all workers,59,29.459,2.95,0.453,True
+Cameron,92,Public administration,Not Hispanic,"full-time, year-round",47,31.01,2.984,0.564,True
+"Hidalgo, Webb and Cameron (pooled)",92,Public administration,Hispanic,all workers,1308,25.047,3.324,0.086,False
+"Hidalgo, Webb and Cameron (pooled)",92,Public administration,Hispanic,"full-time, year-round",1152,25.891,3.31,0.095,False
+"Hidalgo, Webb and Cameron (pooled)",92,Public administration,Not Hispanic,all workers,158,33.075,2.686,0.247,False
+"Hidalgo, Webb and Cameron (pooled)",92,Public administration,Not Hispanic,"full-time, year-round",139,35.667,2.606,0.257,False
