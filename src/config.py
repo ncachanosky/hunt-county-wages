@@ -34,6 +34,7 @@ NAMES = {fips: name for fips, (name, _) in COUNTIES.items()}
 # ACS samples are small in these counties, so they are also reported pooled.
 POOL_NAME = "Hidalgo, Webb and Cameron (pooled)"
 POOL = ["Hidalgo", "Webb", "Cameron"]
+BORDER = ["El Paso"] + POOL
 
 INDUSTRIES = {
     "11": "Agriculture, forestry, fishing and hunting",

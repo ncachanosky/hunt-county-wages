@@ -6,9 +6,10 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 from . import results
-from .config import FIGURES, LIVING_WAGE
+from .config import BORDER, FIGURES, LIVING_WAGE
 
 ORANGE, BLUE, SILVER, TEXT, QUIET = "#FF8200", "#041E42", "#B1B3B3", "#1F1F1F", "#5F6163"
+BAND = "#FFF1E0"  # light tint of UTEP orange, behind the border counties
 plt.rcParams.update({
     "font.family": ["Open Sans", "Arial", "Inter", "DejaVu Sans"], "font.size": 11,
     "text.color": TEXT, "axes.labelcolor": QUIET, "xtick.color": QUIET, "ytick.color": TEXT,
@@ -41,9 +42,26 @@ def highlight_el_paso(ax) -> None:
             tick.set_fontweight("bold")
 
 
-def dumbbell(ax, left, right, names, labels) -> None:
+def border_first(d):
+    """Border counties on top; the order inside each group is kept."""
+    return d.loc[[c for c in d.index if c in BORDER] + [c for c in d.index if c not in BORDER]]
+
+
+def county_rows(ax, names) -> np.ndarray:
+    """Row positions with the border counties apart, on a light background."""
+    n, k = len(names), len(BORDER)
+    y = np.arange(n)[::-1] + np.where(np.arange(n) < k, 1.0, 0.0)
+    ax.axhspan(n - k + .5, n + .5, color=BAND, lw=0, zorder=0)
+    for row, text in ((n - .02, "Border counties"), (n - k - 1 + .48, "Other counties")):
+        ax.annotate(text, (1, row), xycoords=("axes fraction", "data"), xytext=(-4, 0),
+                    textcoords="offset points", ha="right", va="center", fontsize=9.5,
+                    color=QUIET, fontweight="bold")
+    return y
+
+
+def dumbbell(ax, left, right, names, labels, y=None) -> None:
     """Two dots per row joined by a line. Each series is (values, label, color)."""
-    y = np.arange(len(names))[::-1]
+    y = np.arange(len(names))[::-1] if y is None else y
     ax.hlines(y, left[0], right[0], color=SILVER, lw=2, zorder=1)
     for values, label, color in (left, right):
         ax.scatter(values, y, s=75, color=color, label=label, zorder=2)
@@ -52,7 +70,7 @@ def dumbbell(ax, left, right, names, labels) -> None:
     for yi, text in zip(y, labels):
         ax.annotate(text, (1.0, yi), xycoords=("axes fraction", "data"), xytext=(8, 0),
                     textcoords="offset points", va="center")
-    ax.set_ylim(-.7, len(names) - .3)
+    ax.set_ylim(-.7, max(y) + .7)
     legend(ax)
 
 
@@ -64,24 +82,27 @@ def save(fig, name: str) -> None:
 
 def earnings_by_county() -> None:
     d = results.county_earnings().sort_values("earnings_hispanic")
-    fig, ax = canvas(6.6, "Hispanic workers earn less in every county",
+    d = border_first(d)
+    fig, ax = canvas(6.9, "Hispanic workers earn less in every county",
                      "Average monthly earnings, all industries, and the gap in percent", QWI, .14)
     dumbbell(ax, (d["earnings_hispanic"], "Hispanic", ORANGE),
              (d["earnings_not_hispanic"], "Not Hispanic", BLUE), d.index,
-             [f"{g:.0f}%" for g in d["gap_pct"]])
+             [f"{g:.0f}%" for g in d["gap_pct"]], county_rows(ax, d.index))
     ax.xaxis.set_major_formatter("${x:,.0f}")
     save(fig, "1_earnings_by_county")
 
 
 def gap_with_and_without_controls() -> None:
     d = results.wage_gap().drop("All 14 counties").sort_values("+ education")
-    fig, ax = canvas(6.6, "El Paso: one of the smallest gaps before controls, one of the largest after",
+    d = border_first(d)
+    fig, ax = canvas(6.9, "El Paso: one of the smallest gaps before controls, one of the largest after",
                      "How much less Hispanic workers earn per hour (%). Controls: industry, age, "
                      "sex, full-time status, education",
                      ACS + " Webb has a small sample (margin of ±9 points).", .14)
     dumbbell(ax, (d["+ education"], "With controls", ORANGE),
-             (d["No controls"], "Without controls", BLUE), d.index, [""] * len(d))
-    for (_, r), y in zip(d.iterrows(), np.arange(len(d))[::-1]):
+             (d["No controls"], "Without controls", BLUE), d.index, [""] * len(d),
+             rows := county_rows(ax, d.index))
+    for (_, r), y in zip(d.iterrows(), rows):
         ax.annotate(f"{r['+ education']:.0f}%", (r["+ education"], y), xytext=(-9, 0),
                     textcoords="offset points", ha="right", va="center")
         ax.annotate(f"{r['No controls']:.0f}%", (r["No controls"], y), xytext=(9, 0),
@@ -119,11 +140,12 @@ def gap_step_by_step() -> None:
 
 def living_wage_by_county() -> None:
     b = results.benchmarks().xs(results.MAIN_FAMILY, level="family").sort_values(LIVING_WAGE)
-    fig, ax = canvas(6.6, "A living wage costs less on the border",
+    b = border_first(b)
+    fig, ax = canvas(6.9, "A living wage costs less on the border",
                      "Hourly pay each parent needs: two working parents, two children",
                      "Sources: Census poverty thresholds, 2025; own living wage estimate from "
                      "public data.", .14)
-    y = np.arange(len(b))[::-1]
+    y = county_rows(ax, b.index)
     ax.hlines(y, b["1x poverty threshold"], b[LIVING_WAGE], color="#E6E6E6", lw=2, zorder=1)
     for column, label, color in (("1x poverty threshold", "Poverty line", SILVER),
                                  ("2x poverty threshold", "Twice the poverty line", BLUE),
@@ -134,6 +156,7 @@ def living_wage_by_county() -> None:
     ax.set_yticks(y, b.index)
     highlight_el_paso(ax)
     ax.set_xlim(5, 30)
+    ax.set_ylim(-.7, max(y) + .7)
     ax.xaxis.set_major_formatter("${x:.0f}")
     legend(ax)
     save(fig, "4_living_wage_by_county")

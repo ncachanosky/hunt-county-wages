@@ -55,6 +55,7 @@ industries and years are set in `src/config.py`.
 | `5_below_living_wage_el_paso` | Workers paid below the living wage, by industry |
 | `6_el_paso_against_dallas` | Hispanic pay in El Paso relative to Dallas, with and without prices |
 
+Figures 1, 2 and 4 put the four border counties (El Paso, Webb, Hidalgo, Cameron) first.
 Figures 5 and 6 show the 11 sectors with more than 10,000 jobs in El Paso.
 
 ## Three benchmarks
