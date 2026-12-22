@@ -1,5 +1,6 @@
-# Downloads and working files (rebuilt by run.py)
-data/
+# Large files rebuilt by run.py
+data/raw/
+data/clean/*.pkl
 # Correspondence and drafts that should stay off GitHub
 private/
 __pycache__/

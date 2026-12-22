@@ -10,7 +10,7 @@ import pandas as pd
 from .acs import REPLICATES
 from .config import INDUSTRIES, MAX_MOE, MIN_WORKERS, NAMES
 
-STEPS = ["1. industry", "2. + age, sex, full-time", "3. + education",
+STEPS = ["0. none", "1. industry", "2. + age, sex, full-time", "3. + education",
          "4. + birthplace, citizenship, English", "5. + occupation"]
 
 
@@ -23,8 +23,8 @@ def design(d: pd.DataFrame) -> tuple:
     # Less than high school, high school, some college or associate, bachelor's, higher
     education = pd.cut(d["SCHL"], [0, 15, 17, 20, 21, 24]).cat.codes
     blocks = [
-        [pd.Series(1.0, d.index), (d["ethnicity"] == "Hispanic").astype(float),
-         dummies(d["industry"])],
+        [pd.Series(1.0, d.index), (d["ethnicity"] == "Hispanic").astype(float)],
+        [dummies(d["industry"])],
         [d["AGEP"], d["AGEP"] ** 2 / 100, (d["SEX"] == 2).astype(float),
          d["full_time"].astype(float)],
         [dummies(education)],

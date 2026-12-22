@@ -4,8 +4,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "data" / "raw"
 CLEAN = ROOT / "data" / "clean"
-INPUTS = ROOT / "inputs"
+INPUTS = ROOT / "data" / "inputs"
 TABLES = ROOT / "output" / "tables"
+FIGURES = ROOT / "output" / "figures"
+SHARE = ROOT / "output" / "share"
 
 # Texas counties above 500,000 people plus the main border counties.
 # Value: (name, CBSA code of its metro area, for price parities and thresholds)

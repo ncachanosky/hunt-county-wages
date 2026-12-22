@@ -4,18 +4,58 @@ Hunt Institute wage report: Hispanic and non-Hispanic earnings compared with loc
 costs, in all 20 industry sectors and 14 Texas counties. All inputs are
 public data from federal agencies, plus the State of Texas child care price survey.
 
+## Where things are
+
+```
+data/
+  inputs/       small tables typed from official PDFs
+  raw/          downloads, about 1.8 GB (not on GitHub)
+  clean/        cleaned QWI files; the ACS file is rebuilt locally
+output/
+  figures/      plots (PNG)
+  share/        results_tables.xlsx, a short formatted workbook for readers
+  tables/       every table as CSV, and all_tables.xlsx
+src/            code
+tests/          checks on the calculations
+run.py          runs everything
+```
+
+Start with `output/share/results_tables.xlsx` and `output/figures`. More on the data
+files is in [data/README.md](data/README.md).
+
 ## Run it
 
 ```
 pip install -r requirements.txt
-python run.py            # download, clean, build tables
-python run.py tables     # rebuild the tables only
+python run.py                  # everything, from downloads to figures
+python run.py tables           # one step (or several, in order)
 python -m pytest
 ```
 
-The first run downloads about 1.8 GB into `data/raw`. Later runs reuse the files;
-delete one to get its latest release. Counties, industries and years are set in
-`src/config.py`.
+| Step | What it does | Code |
+|---|---|---|
+| `download` | Gets the source files into `data/raw` | `download.py` |
+| `qwi` | Cleans QWI: jobs and earnings | `qwi.py` |
+| `acs` | Cleans the ACS microdata: hourly wages, households | `acs.py`, `thresholds.py` |
+| `tables` | Builds the living wage, the wage gap estimates and all tables | `living_wage.py`, `gap.py`, `tables.py` |
+| `figures` | Draws the plots | `results.py`, `figures.py` |
+| `share` | Writes the short workbook | `results.py`, `share.py` |
+
+Later runs reuse the downloads; delete a file to get its latest release. Counties,
+industries and years are set in `src/config.py`.
+
+## Figures
+
+| File | Shows |
+|---|---|
+| `1_earnings_by_county` | Average monthly earnings and the gap, by county |
+| `2_gap_with_and_without_controls` | Hourly wage gap in each county, before and after controls |
+| `3_gap_step_by_step` | How each set of controls changes the gap, El Paso and Dallas |
+| `4_living_wage_by_county` | Poverty line, twice the poverty line and living wage |
+| `5_below_living_wage_el_paso` | Workers paid below the living wage, by industry |
+| `6_el_paso_against_dallas` | Hispanic pay in El Paso relative to Dallas, with and without prices |
+
+Figures 5 and 6 show the 11 sectors with more than 10,000 jobs in El Paso.
 
 ## Three benchmarks
 
@@ -70,7 +110,7 @@ All are in `output/tables`, as CSV files and together in `all_tables.xlsx`.
 | `9_workers_paid_below` | Share of workers paid less than each benchmark | ACS, SPM, own estimate |
 | `10_households_below` | Share of workers whose household income is below 1x and 2x its own threshold | ACS, SPM |
 | `11_living_wage_budget` | Living wage budget by item, 12 family types | See above |
-| `12_wage_gap_controls` | Hispanic wage gap as controls are added | ACS |
+| `12_wage_gap_controls` | Hispanic wage gap, without controls and as they are added | ACS |
 
 ## Why QWI job counts exceed QCEW
 
@@ -89,7 +129,8 @@ Collin -1%), but not in Cameron (-19%). Use QCEW for the number of jobs in
 professional services, and QWI for ethnic shares and earnings.
 
 Several other sectors in El Paso also run well above QCEW, such as transportation (24%)
-and retail (19%). Few jobs in those two lack a county in QCEW (about 2%), so the reason is not known.
+and retail (19%). Few jobs in those two lack a county in QCEW (about 2%), so the reason
+is not known.
 
 Two gaps in Collin are larger than this explains and are concentrated in one
 subsector each: scientific research (NAICS 5417) and educational support services

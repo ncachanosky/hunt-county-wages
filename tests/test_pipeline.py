@@ -95,4 +95,4 @@ def test_gap_recovers_a_known_difference():
     d["hourly_wage"] = np.exp(3 + 0.01 * d["AGEP"] - 0.2 * (d["ethnicity"] == "Hispanic"))
     d[["PWGTP"] + acs.REPLICATES] = 1.0
     x, ends = gap.design(d.assign(full_time=rng.random(n) > .3))
-    assert gap.estimate(d, x[:, :ends[2]])[0] == pytest.approx(100 * (np.exp(-.2) - 1), abs=.1)
+    assert gap.estimate(d, x[:, :ends[3]])[0] == pytest.approx(100 * (np.exp(-.2) - 1), abs=.1)
