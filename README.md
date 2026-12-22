@@ -57,9 +57,13 @@ industries and years are set in `src/config.py`.
 | `6_el_paso_against_dallas` | Hispanic pay in El Paso relative to Dallas, with and without prices |
 | `7_gap_by_year` | Hourly wage gap each year, 2012 to 2024, before and after controls |
 | `8_gap_by_year_two_sources` | Gap in average pay each year in QWI and in the ACS, El Paso and Dallas |
+| `9_households_below_2x_poverty_el_paso` | Workers whose household income is below twice the poverty line for its own size, by industry |
+
+Figures 4 and 5 use one family type for everyone (two working parents, two children).
+Figure 9 uses each worker's actual household. The pay figures do not adjust for household size.
 
 Figures 1, 2 and 4 put the four border counties (El Paso, Webb, Hidalgo, Cameron) first.
-Figures 5 and 6 show the 11 sectors with more than 10,000 jobs in El Paso.
+Figures 5, 6 and 9 show the 11 sectors with more than 10,000 jobs in El Paso.
 
 ## Three benchmarks
 

@@ -166,13 +166,11 @@ def living_wage_by_county() -> None:
     save(fig, "4_living_wage_by_county")
 
 
-def below_living_wage() -> None:
-    d = results.below_living_wage().loc["El Paso"].droplevel("industry_name")
+def share_below(d, name: str, title: str, subtitle: str) -> None:
+    """Share of El Paso full-time workers below a line, by industry and ethnicity."""
+    d = d.loc["El Paso"].droplevel("industry_name")
     d = d.loc[list(results.SHOWN)].sort_values("share_below_pct h")
-    line = results.benchmarks().loc[("El Paso", results.MAIN_FAMILY), LIVING_WAGE]
-    fig, ax = canvas(7.4, "Low pay is shared in retail and restaurants, not in manufacturing",
-                     f"El Paso: full-time workers paid less than a living wage (${line:.2f} an "
-                     "hour, two working parents, two children)",
+    fig, ax = canvas(7.4, title, subtitle,
                      ACS + " Lines: 90% margin of error. * Fewer than 100 workers in the sample.",
                      .28)
     y = np.arange(len(d))
@@ -188,7 +186,22 @@ def below_living_wage() -> None:
     ax.set_xlim(0, 95)
     ax.xaxis.set_major_formatter("{x:.0f}%")
     legend(ax)
-    save(fig, "5_below_living_wage_el_paso")
+    save(fig, name)
+
+
+def below_living_wage() -> None:
+    line = results.benchmarks().loc[("El Paso", results.MAIN_FAMILY), LIVING_WAGE]
+    share_below(results.below_living_wage(), "5_below_living_wage_el_paso",
+                "Low pay is shared in retail and restaurants, not in manufacturing",
+                f"El Paso: full-time workers paid less than a living wage (${line:.2f} an "
+                "hour, two working parents, two children)")
+
+
+def households_below() -> None:
+    share_below(results.households_below(), "9_households_below_2x_poverty_el_paso",
+                "Hispanic workers more often live in households below twice the poverty line",
+                "El Paso: full-time workers whose household income is below twice the poverty "
+                "line for its own size")
 
 
 def el_paso_against_dallas() -> None:
@@ -290,5 +303,5 @@ def main() -> None:
     FIGURES.mkdir(parents=True, exist_ok=True)
     for draw in (earnings_by_county, gap_with_and_without_controls, gap_step_by_step,
                  living_wage_by_county, below_living_wage, el_paso_against_dallas, gap_by_year,
-                 sources_by_year):
+                 sources_by_year, households_below):
         draw()

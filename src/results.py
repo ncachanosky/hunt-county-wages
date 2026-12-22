@@ -51,6 +51,17 @@ def below_living_wage(benchmark: str = LIVING_WAGE) -> pd.DataFrame:
                     ["share_below_pct", "moe90", "workers_in_sample", "use_with_caution"])
 
 
+def households_below(benchmark: str = "2x poverty threshold") -> pd.DataFrame:
+    """Share of full-time, year-round workers in households below a poverty line.
+
+    Each household is compared with the line for its own size, tenure and metro.
+    """
+    d = read("10_households_below")
+    d = d[(d["sample"] == "full-time, year-round") & (d["benchmark"] == benchmark)]
+    return by_group(d, ["county", "industry", "industry_name"],
+                    ["share_below_pct", "moe90", "workers_in_sample", "use_with_caution"])
+
+
 def wage_gap(value: str = "gap_pct") -> pd.DataFrame:
     """Gap (as % less) or its margin of error, by county and set of controls."""
     d = read("12_wage_gap_controls")
