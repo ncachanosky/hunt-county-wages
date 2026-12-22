@@ -1,0 +1,71 @@
+county,industry,industry_name,qwi_private_jobs,qcew_private_jobs,qwi_over_qcew
+El Paso,23,Construction,16413.75,16248.0,1.01
+Harris,23,Construction,187404.5,180772.0,1.037
+Dallas,23,Construction,104483.5,103015.0,1.014
+Tarrant,23,Construction,65489.0,65132.0,1.005
+Bexar,23,Construction,51802.75,50022.0,1.036
+Travis,23,Construction,53321.25,52830.0,1.009
+Collin,23,Construction,27820.5,25573.0,1.088
+Denton,23,Construction,21941.5,20144.0,1.089
+Fort Bend,23,Construction,15672.25,15164.0,1.034
+Hidalgo,23,Construction,8703.25,8630.0,1.008
+Montgomery,23,Construction,20078.5,20690.0,0.97
+Williamson,23,Construction,23545.75,22608.0,1.041
+Webb,23,Construction,2324.75,2277.0,1.021
+Cameron,23,Construction,3588.75,3550.0,1.011
+El Paso,31-33,Manufacturing,18851.25,17874.0,1.055
+Harris,31-33,Manufacturing,182023.0,177304.0,1.027
+Dallas,31-33,Manufacturing,123339.5,124714.0,0.989
+Tarrant,31-33,Manufacturing,97804.25,93180.0,1.05
+Bexar,31-33,Manufacturing,42835.75,42362.0,1.011
+Travis,31-33,Manufacturing,63087.5,60968.0,1.035
+Collin,31-33,Manufacturing,31346.0,31490.0,0.995
+Denton,31-33,Manufacturing,19235.5,19269.0,0.998
+Fort Bend,31-33,Manufacturing,17753.75,16855.0,1.053
+Hidalgo,31-33,Manufacturing,7107.0,7153.0,0.994
+Montgomery,31-33,Manufacturing,13905.75,13176.0,1.055
+Williamson,31-33,Manufacturing,15260.5,15723.0,0.971
+Webb,31-33,Manufacturing,1063.75,1095.0,0.971
+Cameron,31-33,Manufacturing,6400.25,6308.0,1.015
+El Paso,54,"Professional, scientific and technical services",15697.5,12895.0,1.217
+Harris,54,"Professional, scientific and technical services",244140.5,217731.0,1.121
+Dallas,54,"Professional, scientific and technical services",219119.0,193317.0,1.133
+Tarrant,54,"Professional, scientific and technical services",61606.0,53754.0,1.146
+Bexar,54,"Professional, scientific and technical services",61810.0,55969.0,1.104
+Travis,54,"Professional, scientific and technical services",145908.0,128694.0,1.134
+Collin,54,"Professional, scientific and technical services",82600.25,66546.0,1.241
+Denton,54,"Professional, scientific and technical services",25053.25,21782.0,1.15
+Fort Bend,54,"Professional, scientific and technical services",15845.0,13607.0,1.164
+Hidalgo,54,"Professional, scientific and technical services",8297.5,7833.0,1.059
+Montgomery,54,"Professional, scientific and technical services",18283.5,16009.0,1.142
+Williamson,54,"Professional, scientific and technical services",23196.25,20364.0,1.139
+Webb,54,"Professional, scientific and technical services",3203.75,3068.0,1.044
+Cameron,54,"Professional, scientific and technical services",5634.75,6561.0,0.859
+El Paso,61,Educational services,4120.0,3889.0,1.059
+Harris,61,Educational services,54502.5,51516.0,1.058
+Dallas,61,Educational services,31564.75,28199.0,1.119
+Tarrant,61,Educational services,19724.5,17661.0,1.117
+Bexar,61,Educational services,21572.75,20576.0,1.048
+Travis,61,Educational services,18123.0,17555.0,1.032
+Collin,61,Educational services,10612.0,7601.0,1.396
+Denton,61,Educational services,6139.75,5235.0,1.173
+Fort Bend,61,Educational services,4795.75,4507.0,1.064
+Hidalgo,61,Educational services,5693.25,5484.0,1.038
+Montgomery,61,Educational services,3096.75,2868.0,1.08
+Williamson,61,Educational services,4887.0,3942.0,1.24
+Webb,61,Educational services,691.0,656.0,1.053
+Cameron,61,Educational services,1943.25,2027.0,0.959
+El Paso,62,Health care and social assistance,53104.75,50110.0,1.06
+Harris,62,Health care and social assistance,296463.75,288243.0,1.029
+Dallas,62,Health care and social assistance,196524.0,189773.0,1.036
+Tarrant,62,Health care and social assistance,135172.0,121354.0,1.114
+Bexar,62,Health care and social assistance,146230.0,136031.0,1.075
+Travis,62,Health care and social assistance,92123.5,99211.0,0.929
+Collin,62,Health care and social assistance,68312.0,63093.0,1.083
+Denton,62,Health care and social assistance,37599.25,35560.0,1.057
+Fort Bend,62,Health care and social assistance,39042.0,37470.0,1.042
+Hidalgo,62,Health care and social assistance,84589.0,87177.0,0.97
+Montgomery,62,Health care and social assistance,28610.0,28364.0,1.009
+Williamson,62,Health care and social assistance,26973.75,25518.0,1.057
+Webb,62,Health care and social assistance,18005.25,18140.0,0.993
+Cameron,62,Health care and social assistance,44165.25,44434.0,0.994

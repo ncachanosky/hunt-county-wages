@@ -1,0 +1,12 @@
+# Downloads and working files (rebuilt by run.py)
+data/
+# Living wage values are licensed by MIT: never commit them
+inputs/living_wage.csv
+output/restricted/
+# Correspondence and sample tables shared by email
+private/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.DS_Store

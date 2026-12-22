@@ -1,0 +1,141 @@
+county,industry,industry_name,ethnicity,industry_share_of_jobs_pct,employment_2025,employment_change_2019_2025,employment_change_pct_2019_2025,monthly_earnings,price_parity,monthly_earnings_price_adjusted
+El Paso,23,Construction,Hispanic,4.802,13653.0,-213.25,-1.538,4765.5,89.534,5322.559
+El Paso,23,Construction,Not Hispanic,4.802,3699.25,61.0,1.677,5998.0,89.534,6699.131
+Harris,23,Construction,Hispanic,7.454,90243.5,4644.0,5.425,6682.5,98.942,6753.957
+Harris,23,Construction,Not Hispanic,7.454,101454.75,2383.0,2.405,9164.5,98.942,9262.497
+Dallas,23,Construction,Hispanic,5.613,42981.75,7119.0,19.851,6626.5,102.69,6452.917
+Dallas,23,Construction,Not Hispanic,5.613,64992.0,5268.0,8.821,9106.5,102.69,8867.952
+Tarrant,23,Construction,Hispanic,6.112,25840.25,5847.5,29.248,6426.75,102.69,6258.399
+Tarrant,23,Construction,Not Hispanic,6.112,41175.25,5352.25,14.941,8368.5,102.69,8149.284
+Bexar,23,Construction,Hispanic,5.435,28792.0,5617.25,24.239,6117.5,94.018,6506.733
+Bexar,23,Construction,Not Hispanic,5.435,23968.0,4885.5,25.602,8278.25,94.018,8804.963
+Travis,23,Construction,Hispanic,6.131,23857.0,6661.25,38.738,7026.5,97.344,7218.216
+Travis,23,Construction,Not Hispanic,6.131,35182.0,6742.0,23.706,9053.0,97.344,9300.008
+Collin,23,Construction,Hispanic,4.517,9241.75,3204.0,53.066,6552.0,102.69,6380.368
+Collin,23,Construction,Not Hispanic,4.517,19013.0,5084.75,36.507,8943.25,102.69,8708.978
+Denton,23,Construction,Hispanic,6.576,8180.75,2281.5,38.674,6416.5,102.69,6248.418
+Denton,23,Construction,Not Hispanic,6.576,14097.25,3193.25,29.285,7992.5,102.69,7783.134
+Fort Bend,23,Construction,Hispanic,6.058,6481.75,1376.25,26.956,6997.0,98.942,7071.82
+Fort Bend,23,Construction,Not Hispanic,6.058,9667.75,725.5,8.113,9576.75,98.942,9679.155
+Hidalgo,23,Construction,Hispanic,3.174,7656.75,1357.5,21.55,4696.0,85.582,5487.135
+Hidalgo,23,Construction,Not Hispanic,3.174,1820.75,498.75,37.727,5356.5,85.582,6258.91
+Montgomery,23,Construction,Hispanic,8.272,7262.75,1784.0,32.562,6170.0,98.942,6235.977
+Montgomery,23,Construction,Not Hispanic,8.272,13270.25,2649.25,24.944,8146.5,98.942,8233.612
+Williamson,23,Construction,Hispanic,9.593,9410.75,3738.0,65.894,6278.25,97.344,6449.55
+Williamson,23,Construction,Not Hispanic,9.593,14735.0,4775.5,47.949,7480.75,97.344,7684.86
+Webb,23,Construction,Hispanic,2.782,2379.0,358.25,17.729,4832.5,86.406,5592.783
+Webb,23,Construction,Not Hispanic,2.782,501.25,130.75,35.29,5548.25,86.406,6421.14
+Cameron,23,Construction,Hispanic,2.777,3032.5,439.0,16.927,4440.25,85.3,5205.451
+Cameron,23,Construction,Not Hispanic,2.777,940.0,330.5,54.225,5718.25,85.3,6703.693
+El Paso,31-33,Manufacturing,Hispanic,5.216,14828.75,1313.75,9.721,4962.75,89.534,5542.866
+El Paso,31-33,Manufacturing,Not Hispanic,5.216,4022.25,1248.25,44.998,7373.75,89.534,8235.698
+Harris,31-33,Manufacturing,Hispanic,7.078,71492.5,5463.5,8.274,6807.0,98.942,6879.788
+Harris,31-33,Manufacturing,Not Hispanic,7.078,110530.25,-8296.0,-6.982,10286.25,98.942,10396.242
+Dallas,31-33,Manufacturing,Hispanic,6.412,42534.75,5559.5,15.036,5756.75,102.69,5605.95
+Dallas,31-33,Manufacturing,Not Hispanic,6.412,80805.0,2369.75,3.021,9078.5,102.69,8840.686
+Tarrant,31-33,Manufacturing,Hispanic,8.92,28414.25,4386.0,18.254,6301.75,102.69,6136.673
+Tarrant,31-33,Manufacturing,Not Hispanic,8.92,69390.0,3216.75,4.861,9039.25,102.69,8802.464
+Bexar,31-33,Manufacturing,Hispanic,4.413,25857.0,3711.25,16.758,5931.25,94.018,6308.632
+Bexar,31-33,Manufacturing,Not Hispanic,4.413,16978.25,2743.5,19.273,8211.5,94.018,8733.966
+Travis,31-33,Manufacturing,Hispanic,6.551,16711.75,6762.5,67.97,8349.75,97.344,8577.57
+Travis,31-33,Manufacturing,Not Hispanic,6.551,46375.75,13125.75,39.476,12910.75,97.344,13263.016
+Collin,31-33,Manufacturing,Hispanic,5.011,6668.5,1644.5,32.733,7672.75,102.69,7471.76
+Collin,31-33,Manufacturing,Not Hispanic,5.011,24677.25,-179.0,-0.72,11742.75,102.69,11435.145
+Denton,31-33,Manufacturing,Hispanic,5.678,5457.0,587.0,12.053,6409.75,102.69,6241.844
+Denton,31-33,Manufacturing,Not Hispanic,5.678,13778.25,270.75,2.004,8334.0,102.69,8115.688
+Fort Bend,31-33,Manufacturing,Hispanic,6.66,5799.0,1103.75,23.508,6043.25,98.942,6107.871
+Fort Bend,31-33,Manufacturing,Not Hispanic,6.66,11954.5,1469.5,14.015,8393.75,98.942,8483.505
+Hidalgo,31-33,Manufacturing,Hispanic,2.381,5685.75,-149.0,-2.554,4528.25,85.582,5291.124
+Hidalgo,31-33,Manufacturing,Not Hispanic,2.381,1421.25,360.75,34.017,5734.5,85.582,6700.591
+Montgomery,31-33,Manufacturing,Hispanic,5.603,4480.0,1112.75,33.046,6519.0,98.942,6588.709
+Montgomery,31-33,Manufacturing,Not Hispanic,5.603,9425.5,888.75,10.411,9326.75,98.942,9426.482
+Williamson,31-33,Manufacturing,Hispanic,6.063,4097.25,543.5,15.294,7690.25,97.344,7900.076
+Williamson,31-33,Manufacturing,Not Hispanic,6.063,11163.0,872.5,8.479,12559.75,97.344,12902.439
+Webb,31-33,Manufacturing,Hispanic,1.028,893.75,279.75,45.562,4831.25,86.406,5591.336
+Webb,31-33,Manufacturing,Not Hispanic,1.028,170.25,82.75,94.571,5202.0,86.406,6020.415
+Cameron,31-33,Manufacturing,Hispanic,4.474,4814.0,120.5,2.567,4230.0,85.3,4958.968
+Cameron,31-33,Manufacturing,Not Hispanic,4.474,1586.0,89.25,5.963,6951.5,85.3,8149.472
+El Paso,54,"Professional, scientific and technical services",Hispanic,4.38,10005.0,2570.5,34.575,5326.5,89.534,5949.137
+El Paso,54,"Professional, scientific and technical services",Not Hispanic,4.38,5824.5,1879.5,47.643,8207.25,89.534,9166.629
+Harris,54,"Professional, scientific and technical services",Hispanic,9.497,60040.0,16527.0,37.982,8152.25,98.942,8239.423
+Harris,54,"Professional, scientific and technical services",Not Hispanic,9.497,184186.5,22882.0,14.186,12332.25,98.942,12464.12
+Dallas,54,"Professional, scientific and technical services",Hispanic,11.398,35574.5,8839.75,33.065,8260.0,102.69,8043.626
+Dallas,54,"Professional, scientific and technical services",Not Hispanic,11.398,183680.5,34524.25,23.146,12474.25,102.69,12147.483
+Tarrant,54,"Professional, scientific and technical services",Hispanic,5.648,11506.75,4032.25,53.947,6964.25,102.69,6781.819
+Tarrant,54,"Professional, scientific and technical services",Not Hispanic,5.648,50422.5,11573.75,29.792,10217.75,102.69,9950.093
+Bexar,54,"Professional, scientific and technical services",Hispanic,6.385,23524.25,2287.25,10.77,6471.25,94.018,6882.99
+Bexar,54,"Professional, scientific and technical services",Not Hispanic,6.385,38451.0,5698.0,17.397,9349.5,94.018,9944.372
+Travis,54,"Professional, scientific and technical services",Hispanic,15.162,29348.25,10563.25,56.232,9387.0,97.344,9643.121
+Travis,54,"Professional, scientific and technical services",Not Hispanic,15.162,116659.25,30680.5,35.684,15551.0,97.344,15975.304
+Collin,54,"Professional, scientific and technical services",Hispanic,13.205,12163.0,5378.25,79.27,7879.25,102.69,7672.85
+Collin,54,"Professional, scientific and technical services",Not Hispanic,13.205,70440.0,21331.0,43.436,11119.5,102.69,10828.221
+Denton,54,"Professional, scientific and technical services",Hispanic,7.424,4310.75,1402.25,48.212,6277.75,102.69,6113.302
+Denton,54,"Professional, scientific and technical services",Not Hispanic,7.424,20839.5,6432.25,44.646,8759.5,102.69,8530.042
+Fort Bend,54,"Professional, scientific and technical services",Hispanic,5.946,3144.5,1064.0,51.142,6368.25,98.942,6436.347
+Fort Bend,54,"Professional, scientific and technical services",Not Hispanic,5.946,12705.5,3224.0,34.003,9043.5,98.942,9140.203
+Hidalgo,54,"Professional, scientific and technical services",Hispanic,2.83,6199.0,1865.25,43.04,4685.5,85.582,5474.866
+Hidalgo,54,"Professional, scientific and technical services",Not Hispanic,2.83,2249.25,914.5,68.515,6889.75,85.582,8050.466
+Montgomery,54,"Professional, scientific and technical services",Hispanic,7.369,3870.5,1706.5,78.859,6815.25,98.942,6888.126
+Montgomery,54,"Professional, scientific and technical services",Not Hispanic,7.369,14419.25,2842.5,24.554,9173.5,98.942,9271.593
+Williamson,54,"Professional, scientific and technical services",Hispanic,9.218,4299.0,1755.75,69.036,8887.0,97.344,9129.479
+Williamson,54,"Professional, scientific and technical services",Not Hispanic,9.218,18904.0,6453.25,51.83,16280.25,97.344,16724.451
+Webb,54,"Professional, scientific and technical services",Hispanic,3.103,2459.0,298.75,13.829,4797.5,86.406,5552.276
+Webb,54,"Professional, scientific and technical services",Not Hispanic,3.103,754.0,349.0,86.173,7210.25,86.406,8344.617
+Cameron,54,"Professional, scientific and technical services",Hispanic,3.944,3604.25,1633.75,82.91,7138.75,85.3,8368.992
+Cameron,54,"Professional, scientific and technical services",Not Hispanic,3.944,2037.5,1153.0,130.356,12433.25,85.3,14575.909
+El Paso,61,Educational services,Hispanic,10.355,29838.0,-2301.25,-7.16,4169.0,89.534,4656.332
+El Paso,61,Educational services,Not Hispanic,10.355,7585.0,-745.25,-8.946,5174.25,89.534,5779.09
+Harris,61,Educational services,Hispanic,7.622,60352.0,7791.0,14.823,4616.25,98.942,4665.612
+Harris,61,Educational services,Not Hispanic,7.622,135651.75,-2372.5,-1.719,6237.5,98.942,6304.198
+Dallas,61,Educational services,Hispanic,6.482,33671.5,5918.25,21.325,4980.25,102.69,4849.791
+Dallas,61,Educational services,Not Hispanic,6.482,91012.25,-320.0,-0.35,6341.5,102.69,6175.382
+Tarrant,61,Educational services,Hispanic,7.481,19803.0,3866.5,24.262,4166.75,102.69,4057.601
+Tarrant,61,Educational services,Not Hispanic,7.481,62223.25,389.0,0.629,5145.0,102.69,5010.225
+Bexar,61,Educational services,Hispanic,9.368,50832.0,9070.75,21.72,4431.5,94.018,4713.459
+Bexar,61,Educational services,Not Hispanic,9.368,40104.25,4048.5,11.228,5446.25,94.018,5792.774
+Travis,61,Educational services,Hispanic,7.746,21404.5,3365.5,18.657,5415.25,97.344,5563.003
+Travis,61,Educational services,Not Hispanic,7.746,53187.5,4496.25,9.234,6740.25,97.344,6924.156
+Collin,61,Educational services,Hispanic,9.367,8746.25,3024.75,52.866,3638.25,102.69,3542.945
+Collin,61,Educational services,Not Hispanic,9.367,49844.5,12354.25,32.953,4219.5,102.69,4108.969
+Denton,61,Educational services,Hispanic,11.865,6668.0,1477.25,28.459,3982.25,102.69,3877.934
+Denton,61,Educational services,Not Hispanic,11.865,33530.25,4195.75,14.303,4759.0,102.69,4634.336
+Fort Bend,61,Educational services,Hispanic,14.11,10186.5,2034.5,24.957,4441.0,98.942,4488.488
+Fort Bend,61,Educational services,Not Hispanic,14.11,27427.75,2022.5,7.961,5274.5,98.942,5330.901
+Hidalgo,61,Educational services,Hispanic,14.846,38899.25,2357.75,6.452,4621.5,85.582,5400.084
+Hidalgo,61,Educational services,Not Hispanic,14.846,5424.0,921.0,20.453,5251.0,85.582,6135.636
+Montgomery,61,Educational services,Hispanic,13.109,7626.5,3453.75,82.769,3808.25,98.942,3848.972
+Montgomery,61,Educational services,Not Hispanic,13.109,24911.75,6465.0,35.047,4469.5,98.942,4517.293
+Williamson,61,Educational services,Hispanic,10.539,6341.5,1548.75,32.314,4234.0,97.344,4349.523
+Williamson,61,Educational services,Not Hispanic,10.539,20187.0,2484.0,14.032,4791.5,97.344,4922.235
+Webb,61,Educational services,Hispanic,12.546,11725.75,-1165.25,-9.039,3578.0,86.406,4140.916
+Webb,61,Educational services,Not Hispanic,12.546,1263.0,297.75,30.847,3768.75,86.406,4361.676
+Cameron,61,Educational services,Hispanic,10.372,12884.0,-2149.0,-14.295,4423.0,85.3,5185.229
+Cameron,61,Educational services,Not Hispanic,10.372,1951.75,-180.5,-8.465,5057.0,85.3,5928.488
+El Paso,62,Health care and social assistance,Hispanic,16.773,49295.75,6690.0,15.702,4070.25,89.534,4546.038
+El Paso,62,Health care and social assistance,Not Hispanic,16.773,11322.25,3624.0,47.076,6451.0,89.534,7205.084
+Harris,62,Health care and social assistance,Hispanic,13.241,93867.5,17986.5,23.704,5224.75,98.942,5280.619
+Harris,62,Health care and social assistance,Not Hispanic,13.241,246645.25,29189.0,13.423,7521.75,98.942,7602.181
+Dallas,62,Health care and social assistance,Hispanic,11.175,48797.25,10350.75,26.922,5199.75,102.69,5063.541
+Dallas,62,Health care and social assistance,Not Hispanic,11.175,166167.5,15000.25,9.923,7387.75,102.69,7194.225
+Tarrant,62,Health care and social assistance,Hispanic,13.359,32047.0,8104.5,33.85,4928.25,102.69,4799.153
+Tarrant,62,Health care and social assistance,Not Hispanic,13.359,114420.75,15289.0,15.423,6822.5,102.69,6643.782
+Bexar,62,Health care and social assistance,Hispanic,17.099,91288.75,10012.0,12.318,4468.0,94.018,4752.281
+Bexar,62,Health care and social assistance,Not Hispanic,17.099,74689.5,9448.5,14.482,6510.25,94.018,6924.472
+Travis,62,Health care and social assistance,Hispanic,10.607,32900.0,7805.75,31.106,5169.75,97.344,5310.805
+Travis,62,Health care and social assistance,Not Hispanic,10.607,69251.25,8430.75,13.862,7163.0,97.344,7358.44
+Collin,62,Health care and social assistance,Hispanic,11.016,13218.0,4019.75,43.701,4577.75,102.69,4457.834
+Collin,62,Health care and social assistance,Not Hispanic,11.016,55691.5,11487.5,25.987,6524.0,102.69,6353.102
+Denton,62,Health care and social assistance,Hispanic,11.612,7552.5,2221.75,41.678,4416.5,102.69,4300.808
+Denton,62,Health care and social assistance,Not Hispanic,11.612,31786.25,6722.5,26.822,5821.25,102.69,5668.76
+Fort Bend,62,Health care and social assistance,Hispanic,15.859,10463.25,2644.5,33.823,4109.0,98.942,4152.938
+Fort Bend,62,Health care and social assistance,Not Hispanic,15.859,31813.25,6777.25,27.07,5483.75,98.942,5542.388
+Hidalgo,62,Health care and social assistance,Hispanic,28.971,74010.0,11092.5,17.63,2909.25,85.582,3399.371
+Hidalgo,62,Health care and social assistance,Not Hispanic,28.971,12482.75,4457.25,55.539,4716.0,85.582,5510.505
+Montgomery,62,Health care and social assistance,Hispanic,12.016,7127.25,2320.75,48.284,4737.75,98.942,4788.411
+Montgomery,62,Health care and social assistance,Not Hispanic,12.016,22697.75,4459.5,24.451,6341.5,98.942,6409.311
+Williamson,62,Health care and social assistance,Hispanic,10.975,7733.75,2052.25,36.122,4391.5,97.344,4511.321
+Williamson,62,Health care and social assistance,Not Hispanic,10.975,19891.5,4139.25,26.277,5831.75,97.344,5990.867
+Webb,62,Health care and social assistance,Hispanic,18.209,16583.25,662.75,4.163,3179.0,86.406,3679.143
+Webb,62,Health care and social assistance,Not Hispanic,18.209,2267.25,822.0,56.876,4472.25,86.406,5175.856
+Cameron,62,Health care and social assistance,Hispanic,31.432,38991.25,3103.75,8.649,2924.75,85.3,3428.781
+Cameron,62,Health care and social assistance,Not Hispanic,31.432,5970.25,1780.75,42.505,4799.0,85.3,5626.026

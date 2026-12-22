@@ -1,0 +1,782 @@
+county,industry,industry_name,subsector,ethnicity,employment,monthly_earnings
+El Paso,23,Construction,236,Hispanic,4058.0,5176.5
+El Paso,23,Construction,237,Hispanic,2583.75,5378.0
+El Paso,23,Construction,238,Hispanic,7011.75,4311.0
+El Paso,23,Construction,236,Not Hispanic,997.0,6097.75
+El Paso,23,Construction,237,Not Hispanic,777.75,7829.0
+El Paso,23,Construction,238,Not Hispanic,1924.75,5173.0
+Harris,23,Construction,236,Hispanic,22083.0,7582.5
+Harris,23,Construction,237,Hispanic,21954.5,7114.5
+Harris,23,Construction,238,Hispanic,46206.25,6065.25
+Harris,23,Construction,236,Not Hispanic,28047.5,11130.25
+Harris,23,Construction,237,Not Hispanic,23224.0,9665.75
+Harris,23,Construction,238,Not Hispanic,50183.5,7812.0
+Dallas,23,Construction,236,Hispanic,7955.75,7634.0
+Dallas,23,Construction,237,Hispanic,7063.5,7113.25
+Dallas,23,Construction,238,Hispanic,27962.5,6224.25
+Dallas,23,Construction,236,Not Hispanic,16427.75,11501.75
+Dallas,23,Construction,237,Not Hispanic,9732.0,9408.5
+Dallas,23,Construction,238,Not Hispanic,38832.0,8006.5
+Tarrant,23,Construction,236,Hispanic,3764.75,7139.0
+Tarrant,23,Construction,237,Hispanic,6488.0,6972.0
+Tarrant,23,Construction,238,Hispanic,15588.0,6025.5
+Tarrant,23,Construction,236,Not Hispanic,8395.75,10733.25
+Tarrant,23,Construction,237,Not Hispanic,8373.0,8687.5
+Tarrant,23,Construction,238,Not Hispanic,24406.25,7424.0
+Bexar,23,Construction,236,Hispanic,5645.75,6766.75
+Bexar,23,Construction,237,Hispanic,5863.75,6441.0
+Bexar,23,Construction,238,Hispanic,17282.75,5797.5
+Bexar,23,Construction,236,Not Hispanic,6523.5,9819.25
+Bexar,23,Construction,237,Not Hispanic,4522.25,8852.75
+Bexar,23,Construction,238,Not Hispanic,12922.5,7291.0
+Travis,23,Construction,236,Hispanic,4358.0,7581.75
+Travis,23,Construction,237,Hispanic,6471.25,7528.5
+Travis,23,Construction,238,Hispanic,13027.75,6583.0
+Travis,23,Construction,236,Not Hispanic,9569.5,10893.0
+Travis,23,Construction,237,Not Hispanic,8593.75,8952.0
+Travis,23,Construction,238,Not Hispanic,17019.25,8038.5
+Collin,23,Construction,236,Hispanic,2494.5,7697.75
+Collin,23,Construction,237,Hispanic,2840.25,6632.75
+Collin,23,Construction,238,Hispanic,3906.75,5786.25
+Collin,23,Construction,236,Not Hispanic,6796.25,11367.5
+Collin,23,Construction,237,Not Hispanic,3797.5,8585.0
+Collin,23,Construction,238,Not Hispanic,8419.25,7096.75
+Denton,23,Construction,236,Hispanic,626.0,6136.0
+Denton,23,Construction,237,Hispanic,2989.25,7148.5
+Denton,23,Construction,238,Hispanic,4565.75,5978.75
+Denton,23,Construction,236,Not Hispanic,2583.75,9424.0
+Denton,23,Construction,237,Not Hispanic,3481.5,8946.5
+Denton,23,Construction,238,Not Hispanic,8032.25,7112.0
+Fort Bend,23,Construction,236,Hispanic,880.25,7741.0
+Fort Bend,23,Construction,237,Hispanic,2004.75,7578.25
+Fort Bend,23,Construction,238,Hispanic,3596.75,6472.75
+Fort Bend,23,Construction,236,Not Hispanic,1688.25,12186.0
+Fort Bend,23,Construction,237,Not Hispanic,3391.0,11157.75
+Fort Bend,23,Construction,238,Not Hispanic,4588.75,7283.25
+Hidalgo,23,Construction,236,Hispanic,1328.5,4929.5
+Hidalgo,23,Construction,237,Hispanic,2337.5,5287.25
+Hidalgo,23,Construction,238,Hispanic,3991.0,4269.0
+Hidalgo,23,Construction,236,Not Hispanic,361.0,6300.5
+Hidalgo,23,Construction,237,Not Hispanic,480.5,5551.75
+Hidalgo,23,Construction,238,Not Hispanic,979.25,4917.75
+Montgomery,23,Construction,236,Hispanic,1204.75,6460.5
+Montgomery,23,Construction,237,Hispanic,2455.0,7055.25
+Montgomery,23,Construction,238,Hispanic,3602.75,5515.5
+Montgomery,23,Construction,236,Not Hispanic,3079.25,9218.0
+Montgomery,23,Construction,237,Not Hispanic,3553.0,10603.75
+Montgomery,23,Construction,238,Not Hispanic,6637.75,6432.0
+Williamson,23,Construction,236,Hispanic,1616.5,7014.75
+Williamson,23,Construction,237,Hispanic,1569.0,6633.5
+Williamson,23,Construction,238,Hispanic,6225.25,6003.75
+Williamson,23,Construction,236,Not Hispanic,2817.25,8816.5
+Williamson,23,Construction,237,Not Hispanic,2437.25,7997.5
+Williamson,23,Construction,238,Not Hispanic,9480.0,6955.0
+Webb,23,Construction,236,Hispanic,481.5,5116.5
+Webb,23,Construction,237,Hispanic,768.75,5697.75
+Webb,23,Construction,238,Hispanic,1128.75,4119.0
+Webb,23,Construction,236,Not Hispanic,97.5,5440.75
+Webb,23,Construction,237,Not Hispanic,126.75,5165.25
+Webb,23,Construction,238,Not Hispanic,277.0,5777.5
+Cameron,23,Construction,236,Hispanic,662.5,5030.0
+Cameron,23,Construction,237,Hispanic,630.75,4713.0
+Cameron,23,Construction,238,Hispanic,1739.0,4073.25
+Cameron,23,Construction,236,Not Hispanic,194.0,5866.75
+Cameron,23,Construction,237,Not Hispanic,152.25,5618.25
+Cameron,23,Construction,238,Not Hispanic,593.75,5690.75
+El Paso,31-33,Manufacturing,311,Hispanic,1905.25,4281.75
+El Paso,31-33,Manufacturing,312,Hispanic,414.0,4910.25
+El Paso,31-33,Manufacturing,313,Hispanic,35.25,4030.75
+El Paso,31-33,Manufacturing,314,Hispanic,237.5,2750.5
+El Paso,31-33,Manufacturing,315,Hispanic,752.5,2634.0
+El Paso,31-33,Manufacturing,316,Hispanic,703.25,3675.5
+El Paso,31-33,Manufacturing,321,Hispanic,344.5,3569.25
+El Paso,31-33,Manufacturing,322,Hispanic,811.0,4825.75
+El Paso,31-33,Manufacturing,323,Hispanic,386.25,3562.75
+El Paso,31-33,Manufacturing,324,Hispanic,456.5,10403.75
+El Paso,31-33,Manufacturing,325,Hispanic,71.5,9637.0
+El Paso,31-33,Manufacturing,326,Hispanic,1196.25,3987.5
+El Paso,31-33,Manufacturing,327,Hispanic,1151.75,5549.25
+El Paso,31-33,Manufacturing,331,Hispanic,1123.5,7136.0
+El Paso,31-33,Manufacturing,332,Hispanic,784.75,3951.5
+El Paso,31-33,Manufacturing,333,Hispanic,846.0,4548.0
+El Paso,31-33,Manufacturing,334,Hispanic,395.25,6182.5
+El Paso,31-33,Manufacturing,335,Hispanic,1251.5,5174.5
+El Paso,31-33,Manufacturing,336,Hispanic,1025.5,6329.75
+El Paso,31-33,Manufacturing,337,Hispanic,221.5,2829.5
+El Paso,31-33,Manufacturing,339,Hispanic,715.25,5266.75
+El Paso,31-33,Manufacturing,311,Not Hispanic,412.5,4950.0
+El Paso,31-33,Manufacturing,312,Not Hispanic,112.0,5417.0
+El Paso,31-33,Manufacturing,313,Not Hispanic,6.75,7320.75
+El Paso,31-33,Manufacturing,314,Not Hispanic,29.5,3833.25
+El Paso,31-33,Manufacturing,315,Not Hispanic,191.5,2572.25
+El Paso,31-33,Manufacturing,316,Not Hispanic,293.25,6143.75
+El Paso,31-33,Manufacturing,321,Not Hispanic,97.25,5167.5
+El Paso,31-33,Manufacturing,322,Not Hispanic,180.5,5560.75
+El Paso,31-33,Manufacturing,323,Not Hispanic,95.0,5061.5
+El Paso,31-33,Manufacturing,324,Not Hispanic,269.25,13658.5
+El Paso,31-33,Manufacturing,325,Not Hispanic,64.0,12781.5
+El Paso,31-33,Manufacturing,326,Not Hispanic,241.0,5537.75
+El Paso,31-33,Manufacturing,327,Not Hispanic,160.25,7194.75
+El Paso,31-33,Manufacturing,331,Not Hispanic,242.75,7202.25
+El Paso,31-33,Manufacturing,332,Not Hispanic,207.5,5795.25
+El Paso,31-33,Manufacturing,333,Not Hispanic,229.25,6730.0
+El Paso,31-33,Manufacturing,334,Not Hispanic,162.75,10646.75
+El Paso,31-33,Manufacturing,335,Not Hispanic,362.0,6300.0
+El Paso,31-33,Manufacturing,336,Not Hispanic,443.75,12526.25
+El Paso,31-33,Manufacturing,337,Not Hispanic,31.25,2860.75
+El Paso,31-33,Manufacturing,339,Not Hispanic,189.75,7548.0
+Harris,31-33,Manufacturing,311,Hispanic,4634.25,3985.25
+Harris,31-33,Manufacturing,312,Hispanic,1154.5,6164.0
+Harris,31-33,Manufacturing,313,Hispanic,89.0,5012.0
+Harris,31-33,Manufacturing,314,Hispanic,593.5,3519.5
+Harris,31-33,Manufacturing,315,Hispanic,296.0,4444.75
+Harris,31-33,Manufacturing,316,Hispanic,47.0,3643.0
+Harris,31-33,Manufacturing,321,Hispanic,1346.75,4618.25
+Harris,31-33,Manufacturing,322,Hispanic,873.75,6037.0
+Harris,31-33,Manufacturing,323,Hispanic,1362.25,4352.75
+Harris,31-33,Manufacturing,324,Hispanic,1145.75,13624.5
+Harris,31-33,Manufacturing,325,Hispanic,7460.25,10504.75
+Harris,31-33,Manufacturing,326,Hispanic,3836.0,5587.25
+Harris,31-33,Manufacturing,327,Hispanic,2630.25,6350.0
+Harris,31-33,Manufacturing,331,Hispanic,1104.25,6862.25
+Harris,31-33,Manufacturing,332,Hispanic,20790.0,6304.5
+Harris,31-33,Manufacturing,333,Hispanic,13545.0,7484.75
+Harris,31-33,Manufacturing,334,Hispanic,2569.0,7485.0
+Harris,31-33,Manufacturing,335,Hispanic,2988.25,6629.5
+Harris,31-33,Manufacturing,336,Hispanic,1454.25,6259.75
+Harris,31-33,Manufacturing,337,Hispanic,1143.25,4363.0
+Harris,31-33,Manufacturing,339,Hispanic,2429.75,5240.75
+Harris,31-33,Manufacturing,311,Not Hispanic,4699.25,4732.5
+Harris,31-33,Manufacturing,312,Not Hispanic,2338.75,7489.5
+Harris,31-33,Manufacturing,313,Not Hispanic,71.75,4140.5
+Harris,31-33,Manufacturing,314,Not Hispanic,639.75,4734.0
+Harris,31-33,Manufacturing,315,Not Hispanic,406.0,6049.5
+Harris,31-33,Manufacturing,316,Not Hispanic,50.75,7649.75
+Harris,31-33,Manufacturing,321,Not Hispanic,1522.5,5753.75
+Harris,31-33,Manufacturing,322,Not Hispanic,672.75,8307.25
+Harris,31-33,Manufacturing,323,Not Hispanic,2679.0,5631.25
+Harris,31-33,Manufacturing,324,Not Hispanic,3728.75,18014.75
+Harris,31-33,Manufacturing,325,Not Hispanic,19162.0,15084.75
+Harris,31-33,Manufacturing,326,Not Hispanic,4094.0,8150.25
+Harris,31-33,Manufacturing,327,Not Hispanic,2569.0,7598.25
+Harris,31-33,Manufacturing,331,Not Hispanic,1256.25,8283.0
+Harris,31-33,Manufacturing,332,Not Hispanic,23164.25,8389.5
+Harris,31-33,Manufacturing,333,Not Hispanic,24407.25,10324.5
+Harris,31-33,Manufacturing,334,Not Hispanic,7871.0,11539.75
+Harris,31-33,Manufacturing,335,Not Hispanic,4204.75,10091.5
+Harris,31-33,Manufacturing,336,Not Hispanic,2298.25,8342.25
+Harris,31-33,Manufacturing,337,Not Hispanic,1270.5,5845.0
+Harris,31-33,Manufacturing,339,Not Hispanic,3423.5,8683.75
+Dallas,31-33,Manufacturing,311,Hispanic,6416.25,5427.5
+Dallas,31-33,Manufacturing,312,Hispanic,1450.75,5973.75
+Dallas,31-33,Manufacturing,313,Hispanic,72.5,5174.0
+Dallas,31-33,Manufacturing,314,Hispanic,490.75,3829.0
+Dallas,31-33,Manufacturing,315,Hispanic,469.5,4567.0
+Dallas,31-33,Manufacturing,316,Hispanic,27.0,4048.75
+Dallas,31-33,Manufacturing,321,Hispanic,1128.5,4784.5
+Dallas,31-33,Manufacturing,322,Hispanic,1261.5,5382.75
+Dallas,31-33,Manufacturing,323,Hispanic,1857.75,4405.5
+Dallas,31-33,Manufacturing,324,Hispanic,353.0,8625.5
+Dallas,31-33,Manufacturing,325,Hispanic,2914.0,6706.0
+Dallas,31-33,Manufacturing,326,Hispanic,3303.0,5476.75
+Dallas,31-33,Manufacturing,327,Hispanic,1464.75,6151.0
+Dallas,31-33,Manufacturing,331,Hispanic,1140.25,5735.25
+Dallas,31-33,Manufacturing,332,Hispanic,4670.75,5266.0
+Dallas,31-33,Manufacturing,333,Hispanic,2202.25,5407.5
+Dallas,31-33,Manufacturing,334,Hispanic,4302.25,8186.5
+Dallas,31-33,Manufacturing,335,Hispanic,684.75,5848.0
+Dallas,31-33,Manufacturing,336,Hispanic,3374.75,6444.0
+Dallas,31-33,Manufacturing,337,Hispanic,2628.0,4187.0
+Dallas,31-33,Manufacturing,339,Hispanic,2321.25,5278.0
+Dallas,31-33,Manufacturing,311,Not Hispanic,8620.0,6648.0
+Dallas,31-33,Manufacturing,312,Not Hispanic,2913.0,7154.75
+Dallas,31-33,Manufacturing,313,Not Hispanic,118.5,7757.25
+Dallas,31-33,Manufacturing,314,Not Hispanic,586.25,5637.75
+Dallas,31-33,Manufacturing,315,Not Hispanic,923.5,7499.0
+Dallas,31-33,Manufacturing,316,Not Hispanic,13.75,3695.75
+Dallas,31-33,Manufacturing,321,Not Hispanic,1963.0,6848.75
+Dallas,31-33,Manufacturing,322,Not Hispanic,1839.75,7168.5
+Dallas,31-33,Manufacturing,323,Not Hispanic,3569.0,6363.5
+Dallas,31-33,Manufacturing,324,Not Hispanic,802.5,16044.0
+Dallas,31-33,Manufacturing,325,Not Hispanic,5380.0,11124.5
+Dallas,31-33,Manufacturing,326,Not Hispanic,3504.5,6920.5
+Dallas,31-33,Manufacturing,327,Not Hispanic,1943.25,7506.5
+Dallas,31-33,Manufacturing,331,Not Hispanic,1205.75,7646.75
+Dallas,31-33,Manufacturing,332,Not Hispanic,6735.0,7446.5
+Dallas,31-33,Manufacturing,333,Not Hispanic,3584.25,8232.75
+Dallas,31-33,Manufacturing,334,Not Hispanic,19583.25,12780.0
+Dallas,31-33,Manufacturing,335,Not Hispanic,2066.5,7837.25
+Dallas,31-33,Manufacturing,336,Not Hispanic,8336.75,9340.75
+Dallas,31-33,Manufacturing,337,Not Hispanic,2591.25,5742.25
+Dallas,31-33,Manufacturing,339,Not Hispanic,4526.0,7846.0
+Tarrant,31-33,Manufacturing,311,Hispanic,3160.5,5652.0
+Tarrant,31-33,Manufacturing,312,Hispanic,391.25,8370.0
+Tarrant,31-33,Manufacturing,313,Hispanic,29.25,5339.25
+Tarrant,31-33,Manufacturing,314,Hispanic,198.5,4261.5
+Tarrant,31-33,Manufacturing,315,Hispanic,88.75,3874.75
+Tarrant,31-33,Manufacturing,316,Hispanic,87.75,3873.75
+Tarrant,31-33,Manufacturing,321,Hispanic,1028.25,4470.0
+Tarrant,31-33,Manufacturing,322,Hispanic,1259.0,6394.75
+Tarrant,31-33,Manufacturing,323,Hispanic,1042.5,4538.0
+Tarrant,31-33,Manufacturing,324,Hispanic,188.75,6414.25
+Tarrant,31-33,Manufacturing,325,Hispanic,1698.75,7704.5
+Tarrant,31-33,Manufacturing,326,Hispanic,1457.5,4609.75
+Tarrant,31-33,Manufacturing,327,Hispanic,970.0,6005.25
+Tarrant,31-33,Manufacturing,331,Hispanic,390.75,6313.5
+Tarrant,31-33,Manufacturing,332,Hispanic,3968.0,5471.75
+Tarrant,31-33,Manufacturing,333,Hispanic,2237.5,6272.75
+Tarrant,31-33,Manufacturing,334,Hispanic,835.5,6195.25
+Tarrant,31-33,Manufacturing,335,Hispanic,803.75,6969.25
+Tarrant,31-33,Manufacturing,336,Hispanic,7023.75,7922.75
+Tarrant,31-33,Manufacturing,337,Hispanic,579.75,4524.25
+Tarrant,31-33,Manufacturing,339,Hispanic,974.0,4954.0
+Tarrant,31-33,Manufacturing,311,Not Hispanic,4167.0,6646.5
+Tarrant,31-33,Manufacturing,312,Not Hispanic,1202.5,8572.75
+Tarrant,31-33,Manufacturing,313,Not Hispanic,64.25,7754.5
+Tarrant,31-33,Manufacturing,314,Not Hispanic,311.75,5700.0
+Tarrant,31-33,Manufacturing,315,Not Hispanic,155.75,12477.75
+Tarrant,31-33,Manufacturing,316,Not Hispanic,181.5,6722.25
+Tarrant,31-33,Manufacturing,321,Not Hispanic,1420.75,5688.75
+Tarrant,31-33,Manufacturing,322,Not Hispanic,1925.5,9017.5
+Tarrant,31-33,Manufacturing,323,Not Hispanic,2012.0,5892.0
+Tarrant,31-33,Manufacturing,324,Not Hispanic,216.0,8855.75
+Tarrant,31-33,Manufacturing,325,Not Hispanic,5003.75,13412.75
+Tarrant,31-33,Manufacturing,326,Not Hispanic,2250.75,6442.25
+Tarrant,31-33,Manufacturing,327,Not Hispanic,1395.25,8214.5
+Tarrant,31-33,Manufacturing,331,Not Hispanic,423.0,7870.5
+Tarrant,31-33,Manufacturing,332,Not Hispanic,5868.5,7273.5
+Tarrant,31-33,Manufacturing,333,Not Hispanic,4425.75,8447.25
+Tarrant,31-33,Manufacturing,334,Not Hispanic,2609.0,10135.0
+Tarrant,31-33,Manufacturing,335,Not Hispanic,2039.0,9091.75
+Tarrant,31-33,Manufacturing,336,Not Hispanic,30272.75,9832.25
+Tarrant,31-33,Manufacturing,337,Not Hispanic,1106.5,5646.5
+Tarrant,31-33,Manufacturing,339,Not Hispanic,2337.75,7118.75
+Bexar,31-33,Manufacturing,311,Hispanic,4313.75,5015.25
+Bexar,31-33,Manufacturing,312,Hispanic,1207.75,4942.5
+Bexar,31-33,Manufacturing,313,Hispanic,48.75,4373.25
+Bexar,31-33,Manufacturing,314,Hispanic,133.0,2934.25
+Bexar,31-33,Manufacturing,315,Hispanic,123.25,2656.25
+Bexar,31-33,Manufacturing,316,Hispanic,119.0,2640.0
+Bexar,31-33,Manufacturing,321,Hispanic,926.25,5042.0
+Bexar,31-33,Manufacturing,322,Hispanic,233.5,5721.75
+Bexar,31-33,Manufacturing,323,Hispanic,704.5,3958.5
+Bexar,31-33,Manufacturing,324,Hispanic,67.25,5892.5
+Bexar,31-33,Manufacturing,325,Hispanic,627.75,6837.5
+Bexar,31-33,Manufacturing,326,Hispanic,362.0,4821.5
+Bexar,31-33,Manufacturing,327,Hispanic,1632.25,6030.0
+Bexar,31-33,Manufacturing,331,Hispanic,146.75,6011.5
+Bexar,31-33,Manufacturing,332,Hispanic,1412.0,4883.5
+Bexar,31-33,Manufacturing,333,Hispanic,1132.75,5764.0
+Bexar,31-33,Manufacturing,334,Hispanic,917.0,7172.75
+Bexar,31-33,Manufacturing,335,Hispanic,375.0,6408.75
+Bexar,31-33,Manufacturing,336,Hispanic,9118.75,7052.25
+Bexar,31-33,Manufacturing,337,Hispanic,519.25,3803.0
+Bexar,31-33,Manufacturing,339,Hispanic,1736.0,5174.25
+Bexar,31-33,Manufacturing,311,Not Hispanic,2489.25,7486.5
+Bexar,31-33,Manufacturing,312,Not Hispanic,927.75,5614.0
+Bexar,31-33,Manufacturing,313,Not Hispanic,28.25,7474.75
+Bexar,31-33,Manufacturing,314,Not Hispanic,105.75,3568.5
+Bexar,31-33,Manufacturing,315,Not Hispanic,23.75,2963.25
+Bexar,31-33,Manufacturing,316,Not Hispanic,34.5,3769.5
+Bexar,31-33,Manufacturing,321,Not Hispanic,620.5,11654.25
+Bexar,31-33,Manufacturing,322,Not Hispanic,143.0,6496.25
+Bexar,31-33,Manufacturing,323,Not Hispanic,718.5,6767.75
+Bexar,31-33,Manufacturing,324,Not Hispanic,66.5,8104.75
+Bexar,31-33,Manufacturing,325,Not Hispanic,581.5,9676.0
+Bexar,31-33,Manufacturing,326,Not Hispanic,265.0,6111.25
+Bexar,31-33,Manufacturing,327,Not Hispanic,858.25,8268.5
+Bexar,31-33,Manufacturing,331,Not Hispanic,73.25,6453.25
+Bexar,31-33,Manufacturing,332,Not Hispanic,942.75,6803.75
+Bexar,31-33,Manufacturing,333,Not Hispanic,818.75,8447.75
+Bexar,31-33,Manufacturing,334,Not Hispanic,1479.0,10757.0
+Bexar,31-33,Manufacturing,335,Not Hispanic,306.75,7827.75
+Bexar,31-33,Manufacturing,336,Not Hispanic,4853.25,8282.75
+Bexar,31-33,Manufacturing,337,Not Hispanic,223.0,5359.25
+Bexar,31-33,Manufacturing,339,Not Hispanic,1418.5,9255.25
+Travis,31-33,Manufacturing,311,Hispanic,818.75,4496.75
+Travis,31-33,Manufacturing,312,Hispanic,627.5,5313.75
+Travis,31-33,Manufacturing,313,Hispanic,10.25,4532.0
+Travis,31-33,Manufacturing,314,Hispanic,29.5,5192.75
+Travis,31-33,Manufacturing,315,Hispanic,29.5,5982.75
+Travis,31-33,Manufacturing,321,Hispanic,386.25,5219.25
+Travis,31-33,Manufacturing,322,Hispanic,73.75,6504.0
+Travis,31-33,Manufacturing,323,Hispanic,426.0,4707.75
+Travis,31-33,Manufacturing,324,Hispanic,22.0,7489.25
+Travis,31-33,Manufacturing,325,Hispanic,699.0,7346.25
+Travis,31-33,Manufacturing,326,Hispanic,432.25,4634.5
+Travis,31-33,Manufacturing,327,Hispanic,377.25,7171.75
+Travis,31-33,Manufacturing,331,Hispanic,10.0,3409.0
+Travis,31-33,Manufacturing,332,Hispanic,699.0,5194.0
+Travis,31-33,Manufacturing,333,Hispanic,1432.25,8594.75
+Travis,31-33,Manufacturing,334,Hispanic,5200.25,11541.75
+Travis,31-33,Manufacturing,335,Hispanic,419.75,7758.0
+Travis,31-33,Manufacturing,336,Hispanic,3982.25,7616.25
+Travis,31-33,Manufacturing,337,Hispanic,234.5,5047.5
+Travis,31-33,Manufacturing,339,Hispanic,800.75,6658.25
+Travis,31-33,Manufacturing,311,Not Hispanic,1603.0,5489.25
+Travis,31-33,Manufacturing,312,Not Hispanic,1166.5,6861.75
+Travis,31-33,Manufacturing,313,Not Hispanic,28.5,7088.25
+Travis,31-33,Manufacturing,314,Not Hispanic,81.75,5375.5
+Travis,31-33,Manufacturing,315,Not Hispanic,102.5,8373.25
+Travis,31-33,Manufacturing,316,Not Hispanic,10.25,4485.5
+Travis,31-33,Manufacturing,321,Not Hispanic,316.0,6838.75
+Travis,31-33,Manufacturing,322,Not Hispanic,180.25,10486.75
+Travis,31-33,Manufacturing,323,Not Hispanic,917.75,6475.25
+Travis,31-33,Manufacturing,324,Not Hispanic,36.25,10339.25
+Travis,31-33,Manufacturing,325,Not Hispanic,2169.75,10621.25
+Travis,31-33,Manufacturing,326,Not Hispanic,602.0,5976.5
+Travis,31-33,Manufacturing,327,Not Hispanic,476.0,7570.75
+Travis,31-33,Manufacturing,331,Not Hispanic,12.75,11179.0
+Travis,31-33,Manufacturing,332,Not Hispanic,1049.75,6635.25
+Travis,31-33,Manufacturing,333,Not Hispanic,4995.75,11961.0
+Travis,31-33,Manufacturing,334,Not Hispanic,22150.25,16094.5
+Travis,31-33,Manufacturing,335,Not Hispanic,1161.75,12712.5
+Travis,31-33,Manufacturing,336,Not Hispanic,6955.75,10751.75
+Travis,31-33,Manufacturing,337,Not Hispanic,456.5,6863.0
+Travis,31-33,Manufacturing,339,Not Hispanic,1902.5,9977.0
+Collin,31-33,Manufacturing,311,Hispanic,626.0,4426.5
+Collin,31-33,Manufacturing,312,Hispanic,78.75,6366.25
+Collin,31-33,Manufacturing,313,Hispanic,22.5,5855.25
+Collin,31-33,Manufacturing,314,Hispanic,22.5,4033.75
+Collin,31-33,Manufacturing,315,Hispanic,19.5,5962.75
+Collin,31-33,Manufacturing,321,Hispanic,65.5,3995.0
+Collin,31-33,Manufacturing,322,Hispanic,192.0,5659.0
+Collin,31-33,Manufacturing,323,Hispanic,247.5,4547.5
+Collin,31-33,Manufacturing,325,Hispanic,429.5,5998.25
+Collin,31-33,Manufacturing,326,Hispanic,110.0,5592.0
+Collin,31-33,Manufacturing,327,Hispanic,210.75,6981.75
+Collin,31-33,Manufacturing,331,Hispanic,676.5,6889.0
+Collin,31-33,Manufacturing,332,Hispanic,510.5,6248.5
+Collin,31-33,Manufacturing,333,Hispanic,337.75,6510.75
+Collin,31-33,Manufacturing,334,Hispanic,1865.25,11727.75
+Collin,31-33,Manufacturing,335,Hispanic,269.25,5767.0
+Collin,31-33,Manufacturing,336,Hispanic,614.75,8054.25
+Collin,31-33,Manufacturing,337,Hispanic,94.0,4451.25
+Collin,31-33,Manufacturing,339,Hispanic,273.75,4715.5
+Collin,31-33,Manufacturing,311,Not Hispanic,1298.75,6030.5
+Collin,31-33,Manufacturing,312,Not Hispanic,409.25,5999.0
+Collin,31-33,Manufacturing,313,Not Hispanic,43.0,6406.25
+Collin,31-33,Manufacturing,314,Not Hispanic,95.75,6998.25
+Collin,31-33,Manufacturing,315,Not Hispanic,87.25,8834.75
+Collin,31-33,Manufacturing,316,Not Hispanic,5.5,5158.5
+Collin,31-33,Manufacturing,321,Not Hispanic,119.25,4541.5
+Collin,31-33,Manufacturing,322,Not Hispanic,304.0,7836.75
+Collin,31-33,Manufacturing,323,Not Hispanic,591.0,5808.75
+Collin,31-33,Manufacturing,325,Not Hispanic,1136.25,9769.5
+Collin,31-33,Manufacturing,326,Not Hispanic,317.5,8073.75
+Collin,31-33,Manufacturing,327,Not Hispanic,459.5,7299.75
+Collin,31-33,Manufacturing,331,Not Hispanic,1141.25,8521.5
+Collin,31-33,Manufacturing,332,Not Hispanic,1153.5,9629.0
+Collin,31-33,Manufacturing,333,Not Hispanic,1104.0,7322.25
+Collin,31-33,Manufacturing,334,Not Hispanic,12503.75,14789.75
+Collin,31-33,Manufacturing,335,Not Hispanic,1029.75,7451.0
+Collin,31-33,Manufacturing,336,Not Hispanic,1750.25,12794.0
+Collin,31-33,Manufacturing,337,Not Hispanic,215.75,6217.5
+Collin,31-33,Manufacturing,339,Not Hispanic,909.25,7500.25
+Denton,31-33,Manufacturing,311,Hispanic,389.0,5244.5
+Denton,31-33,Manufacturing,312,Hispanic,58.25,4221.0
+Denton,31-33,Manufacturing,313,Hispanic,15.5,4600.75
+Denton,31-33,Manufacturing,314,Hispanic,7.5,2855.25
+Denton,31-33,Manufacturing,315,Hispanic,10.25,5278.75
+Denton,31-33,Manufacturing,316,Hispanic,5.5,5839.25
+Denton,31-33,Manufacturing,321,Hispanic,97.0,5022.75
+Denton,31-33,Manufacturing,322,Hispanic,201.0,9225.75
+Denton,31-33,Manufacturing,323,Hispanic,143.5,5610.0
+Denton,31-33,Manufacturing,325,Hispanic,198.0,5936.75
+Denton,31-33,Manufacturing,326,Hispanic,195.0,5998.0
+Denton,31-33,Manufacturing,327,Hispanic,467.25,6037.75
+Denton,31-33,Manufacturing,331,Hispanic,209.5,6713.25
+Denton,31-33,Manufacturing,332,Hispanic,737.25,5916.75
+Denton,31-33,Manufacturing,333,Hispanic,219.75,6933.5
+Denton,31-33,Manufacturing,334,Hispanic,319.5,8111.0
+Denton,31-33,Manufacturing,335,Hispanic,63.75,7502.25
+Denton,31-33,Manufacturing,336,Hispanic,1096.5,7735.25
+Denton,31-33,Manufacturing,337,Hispanic,335.75,4647.5
+Denton,31-33,Manufacturing,339,Hispanic,684.75,4962.5
+Denton,31-33,Manufacturing,311,Not Hispanic,813.75,5488.0
+Denton,31-33,Manufacturing,312,Not Hispanic,181.25,4880.25
+Denton,31-33,Manufacturing,313,Not Hispanic,71.5,5050.75
+Denton,31-33,Manufacturing,314,Not Hispanic,31.5,3355.25
+Denton,31-33,Manufacturing,315,Not Hispanic,46.75,6526.75
+Denton,31-33,Manufacturing,316,Not Hispanic,21.75,3637.25
+Denton,31-33,Manufacturing,321,Not Hispanic,138.25,6895.25
+Denton,31-33,Manufacturing,322,Not Hispanic,535.75,10045.0
+Denton,31-33,Manufacturing,323,Not Hispanic,458.25,6054.25
+Denton,31-33,Manufacturing,324,Not Hispanic,8.25,5085.25
+Denton,31-33,Manufacturing,325,Not Hispanic,357.5,8502.25
+Denton,31-33,Manufacturing,326,Not Hispanic,339.5,7884.5
+Denton,31-33,Manufacturing,327,Not Hispanic,693.75,7129.25
+Denton,31-33,Manufacturing,331,Not Hispanic,378.0,7123.25
+Denton,31-33,Manufacturing,332,Not Hispanic,1592.5,8950.75
+Denton,31-33,Manufacturing,333,Not Hispanic,750.0,8144.0
+Denton,31-33,Manufacturing,334,Not Hispanic,1211.25,8888.25
+Denton,31-33,Manufacturing,335,Not Hispanic,263.0,10654.0
+Denton,31-33,Manufacturing,336,Not Hispanic,3920.25,9399.25
+Denton,31-33,Manufacturing,337,Not Hispanic,621.75,5906.75
+Denton,31-33,Manufacturing,339,Not Hispanic,1344.25,7761.0
+Fort Bend,31-33,Manufacturing,311,Hispanic,1023.25,4867.25
+Fort Bend,31-33,Manufacturing,312,Hispanic,94.75,6550.0
+Fort Bend,31-33,Manufacturing,314,Hispanic,17.0,2050.0
+Fort Bend,31-33,Manufacturing,315,Hispanic,16.25,2527.75
+Fort Bend,31-33,Manufacturing,321,Hispanic,36.5,5091.5
+Fort Bend,31-33,Manufacturing,322,Hispanic,6.75,5005.0
+Fort Bend,31-33,Manufacturing,323,Hispanic,207.25,4818.0
+Fort Bend,31-33,Manufacturing,324,Hispanic,7.75,19412.75
+Fort Bend,31-33,Manufacturing,325,Hispanic,674.5,7044.25
+Fort Bend,31-33,Manufacturing,326,Hispanic,374.5,4132.75
+Fort Bend,31-33,Manufacturing,327,Hispanic,278.75,6905.0
+Fort Bend,31-33,Manufacturing,331,Hispanic,29.0,5143.25
+Fort Bend,31-33,Manufacturing,332,Hispanic,1190.0,6571.5
+Fort Bend,31-33,Manufacturing,333,Hispanic,555.25,8572.25
+Fort Bend,31-33,Manufacturing,334,Hispanic,554.5,6542.25
+Fort Bend,31-33,Manufacturing,335,Hispanic,212.75,6156.25
+Fort Bend,31-33,Manufacturing,336,Hispanic,20.0,5765.5
+Fort Bend,31-33,Manufacturing,337,Hispanic,278.5,3637.25
+Fort Bend,31-33,Manufacturing,339,Hispanic,221.5,4965.25
+Fort Bend,31-33,Manufacturing,311,Not Hispanic,1804.0,5958.0
+Fort Bend,31-33,Manufacturing,312,Not Hispanic,205.0,6798.0
+Fort Bend,31-33,Manufacturing,314,Not Hispanic,18.75,3694.0
+Fort Bend,31-33,Manufacturing,315,Not Hispanic,70.75,2828.25
+Fort Bend,31-33,Manufacturing,316,Not Hispanic,19.0,1544.25
+Fort Bend,31-33,Manufacturing,321,Not Hispanic,43.5,5234.0
+Fort Bend,31-33,Manufacturing,322,Not Hispanic,12.5,6339.75
+Fort Bend,31-33,Manufacturing,323,Not Hispanic,875.25,5814.5
+Fort Bend,31-33,Manufacturing,324,Not Hispanic,50.25,24386.75
+Fort Bend,31-33,Manufacturing,325,Not Hispanic,1705.25,10416.75
+Fort Bend,31-33,Manufacturing,326,Not Hispanic,727.5,4418.0
+Fort Bend,31-33,Manufacturing,327,Not Hispanic,305.5,7537.25
+Fort Bend,31-33,Manufacturing,331,Not Hispanic,50.5,8828.25
+Fort Bend,31-33,Manufacturing,332,Not Hispanic,1624.25,9145.75
+Fort Bend,31-33,Manufacturing,333,Not Hispanic,1535.5,11675.5
+Fort Bend,31-33,Manufacturing,334,Not Hispanic,1721.25,9729.75
+Fort Bend,31-33,Manufacturing,335,Not Hispanic,464.0,9235.0
+Fort Bend,31-33,Manufacturing,336,Not Hispanic,37.5,7475.75
+Fort Bend,31-33,Manufacturing,337,Not Hispanic,315.0,4956.75
+Fort Bend,31-33,Manufacturing,339,Not Hispanic,367.5,6105.25
+Hidalgo,31-33,Manufacturing,311,Hispanic,1030.5,3998.0
+Hidalgo,31-33,Manufacturing,312,Hispanic,53.75,1702.5
+Hidalgo,31-33,Manufacturing,314,Hispanic,25.0,1631.25
+Hidalgo,31-33,Manufacturing,316,Hispanic,190.75,3716.75
+Hidalgo,31-33,Manufacturing,321,Hispanic,132.25,4745.5
+Hidalgo,31-33,Manufacturing,322,Hispanic,347.0,5944.25
+Hidalgo,31-33,Manufacturing,323,Hispanic,110.75,2695.0
+Hidalgo,31-33,Manufacturing,325,Hispanic,228.75,3553.75
+Hidalgo,31-33,Manufacturing,326,Hispanic,468.0,3808.75
+Hidalgo,31-33,Manufacturing,327,Hispanic,502.25,4400.25
+Hidalgo,31-33,Manufacturing,331,Hispanic,119.75,5226.25
+Hidalgo,31-33,Manufacturing,332,Hispanic,434.0,3710.5
+Hidalgo,31-33,Manufacturing,333,Hispanic,428.0,4555.75
+Hidalgo,31-33,Manufacturing,334,Hispanic,124.0,6777.75
+Hidalgo,31-33,Manufacturing,335,Hispanic,269.25,5782.75
+Hidalgo,31-33,Manufacturing,336,Hispanic,635.75,5739.0
+Hidalgo,31-33,Manufacturing,337,Hispanic,269.5,4978.25
+Hidalgo,31-33,Manufacturing,339,Hispanic,248.25,4092.0
+Hidalgo,31-33,Manufacturing,311,Not Hispanic,283.5,3465.5
+Hidalgo,31-33,Manufacturing,312,Not Hispanic,13.75,1787.25
+Hidalgo,31-33,Manufacturing,314,Not Hispanic,4.5,1082.25
+Hidalgo,31-33,Manufacturing,316,Not Hispanic,45.75,6377.25
+Hidalgo,31-33,Manufacturing,321,Not Hispanic,47.25,4837.0
+Hidalgo,31-33,Manufacturing,322,Not Hispanic,54.0,7328.75
+Hidalgo,31-33,Manufacturing,323,Not Hispanic,27.5,1946.0
+Hidalgo,31-33,Manufacturing,325,Not Hispanic,40.25,5190.25
+Hidalgo,31-33,Manufacturing,326,Not Hispanic,106.5,6142.0
+Hidalgo,31-33,Manufacturing,327,Not Hispanic,109.0,3651.75
+Hidalgo,31-33,Manufacturing,331,Not Hispanic,33.25,6900.25
+Hidalgo,31-33,Manufacturing,332,Not Hispanic,169.75,4002.25
+Hidalgo,31-33,Manufacturing,333,Not Hispanic,93.0,4960.5
+Hidalgo,31-33,Manufacturing,334,Not Hispanic,124.75,12310.75
+Hidalgo,31-33,Manufacturing,335,Not Hispanic,56.5,7555.25
+Hidalgo,31-33,Manufacturing,336,Not Hispanic,99.75,6652.25
+Hidalgo,31-33,Manufacturing,337,Not Hispanic,27.75,4085.25
+Hidalgo,31-33,Manufacturing,339,Not Hispanic,50.5,5055.75
+Montgomery,31-33,Manufacturing,311,Hispanic,214.5,4327.5
+Montgomery,31-33,Manufacturing,312,Hispanic,29.25,2812.5
+Montgomery,31-33,Manufacturing,315,Hispanic,11.0,3873.25
+Montgomery,31-33,Manufacturing,321,Hispanic,88.25,4883.0
+Montgomery,31-33,Manufacturing,323,Hispanic,40.5,5158.25
+Montgomery,31-33,Manufacturing,324,Hispanic,18.25,7472.75
+Montgomery,31-33,Manufacturing,325,Hispanic,642.25,9441.25
+Montgomery,31-33,Manufacturing,326,Hispanic,194.25,7041.0
+Montgomery,31-33,Manufacturing,327,Hispanic,348.25,5842.75
+Montgomery,31-33,Manufacturing,331,Hispanic,87.5,6251.0
+Montgomery,31-33,Manufacturing,332,Hispanic,1163.0,6327.5
+Montgomery,31-33,Manufacturing,333,Hispanic,797.25,7387.0
+Montgomery,31-33,Manufacturing,334,Hispanic,99.25,6066.0
+Montgomery,31-33,Manufacturing,335,Hispanic,46.25,6294.0
+Montgomery,31-33,Manufacturing,336,Hispanic,109.75,5331.75
+Montgomery,31-33,Manufacturing,337,Hispanic,35.75,5309.25
+Montgomery,31-33,Manufacturing,339,Hispanic,552.0,4311.25
+Montgomery,31-33,Manufacturing,311,Not Hispanic,456.25,4455.5
+Montgomery,31-33,Manufacturing,312,Not Hispanic,109.0,3458.5
+Montgomery,31-33,Manufacturing,315,Not Hispanic,20.0,4224.0
+Montgomery,31-33,Manufacturing,321,Not Hispanic,126.5,6069.25
+Montgomery,31-33,Manufacturing,323,Not Hispanic,128.25,5000.5
+Montgomery,31-33,Manufacturing,324,Not Hispanic,54.25,12505.5
+Montgomery,31-33,Manufacturing,325,Not Hispanic,1746.75,14017.75
+Montgomery,31-33,Manufacturing,326,Not Hispanic,490.0,12014.25
+Montgomery,31-33,Manufacturing,327,Not Hispanic,485.25,7017.25
+Montgomery,31-33,Manufacturing,331,Not Hispanic,88.0,9309.0
+Montgomery,31-33,Manufacturing,332,Not Hispanic,2341.5,7774.5
+Montgomery,31-33,Manufacturing,333,Not Hispanic,1866.0,9643.0
+Montgomery,31-33,Manufacturing,334,Not Hispanic,343.5,8494.0
+Montgomery,31-33,Manufacturing,335,Not Hispanic,148.75,8413.5
+Montgomery,31-33,Manufacturing,336,Not Hispanic,249.75,10697.0
+Montgomery,31-33,Manufacturing,337,Not Hispanic,52.75,7106.0
+Montgomery,31-33,Manufacturing,339,Not Hispanic,700.75,7275.25
+Williamson,31-33,Manufacturing,311,Hispanic,217.5,4638.25
+Williamson,31-33,Manufacturing,312,Hispanic,22.5,4594.0
+Williamson,31-33,Manufacturing,314,Hispanic,16.25,2904.75
+Williamson,31-33,Manufacturing,315,Hispanic,6.75,5369.5
+Williamson,31-33,Manufacturing,321,Hispanic,50.75,4888.25
+Williamson,31-33,Manufacturing,323,Hispanic,44.5,3260.75
+Williamson,31-33,Manufacturing,324,Hispanic,5.25,7908.5
+Williamson,31-33,Manufacturing,325,Hispanic,176.25,5211.25
+Williamson,31-33,Manufacturing,326,Hispanic,83.25,4111.0
+Williamson,31-33,Manufacturing,327,Hispanic,336.75,6784.75
+Williamson,31-33,Manufacturing,331,Hispanic,8.0,5217.5
+Williamson,31-33,Manufacturing,332,Hispanic,644.0,4993.0
+Williamson,31-33,Manufacturing,333,Hispanic,277.0,6620.75
+Williamson,31-33,Manufacturing,334,Hispanic,1179.5,12193.75
+Williamson,31-33,Manufacturing,335,Hispanic,321.75,6814.5
+Williamson,31-33,Manufacturing,336,Hispanic,246.5,6820.25
+Williamson,31-33,Manufacturing,337,Hispanic,158.75,4749.0
+Williamson,31-33,Manufacturing,339,Hispanic,290.25,6292.25
+Williamson,31-33,Manufacturing,311,Not Hispanic,301.0,4436.0
+Williamson,31-33,Manufacturing,312,Not Hispanic,91.5,5052.0
+Williamson,31-33,Manufacturing,314,Not Hispanic,49.75,4177.75
+Williamson,31-33,Manufacturing,315,Not Hispanic,28.0,4202.75
+Williamson,31-33,Manufacturing,321,Not Hispanic,115.0,6018.0
+Williamson,31-33,Manufacturing,323,Not Hispanic,141.5,5798.75
+Williamson,31-33,Manufacturing,324,Not Hispanic,14.5,6215.25
+Williamson,31-33,Manufacturing,325,Not Hispanic,407.5,9306.25
+Williamson,31-33,Manufacturing,326,Not Hispanic,126.0,5849.25
+Williamson,31-33,Manufacturing,327,Not Hispanic,375.75,7362.0
+Williamson,31-33,Manufacturing,331,Not Hispanic,20.25,7737.0
+Williamson,31-33,Manufacturing,332,Not Hispanic,1372.75,6373.25
+Williamson,31-33,Manufacturing,333,Not Hispanic,774.0,8870.0
+Williamson,31-33,Manufacturing,334,Not Hispanic,4536.25,18601.0
+Williamson,31-33,Manufacturing,335,Not Hispanic,816.0,9076.25
+Williamson,31-33,Manufacturing,336,Not Hispanic,960.75,8668.0
+Williamson,31-33,Manufacturing,337,Not Hispanic,226.5,5887.25
+Williamson,31-33,Manufacturing,339,Not Hispanic,795.0,10072.75
+Webb,31-33,Manufacturing,311,Hispanic,174.5,2833.5
+Webb,31-33,Manufacturing,316,Hispanic,15.25,5181.0
+Webb,31-33,Manufacturing,323,Hispanic,53.25,2727.5
+Webb,31-33,Manufacturing,327,Hispanic,249.25,7238.25
+Webb,31-33,Manufacturing,331,Hispanic,108.25,3948.75
+Webb,31-33,Manufacturing,332,Hispanic,132.5,4269.0
+Webb,31-33,Manufacturing,333,Hispanic,22.25,7824.25
+Webb,31-33,Manufacturing,334,Hispanic,5.5,2532.25
+Webb,31-33,Manufacturing,336,Hispanic,16.75,4817.0
+Webb,31-33,Manufacturing,337,Hispanic,30.25,2248.25
+Webb,31-33,Manufacturing,339,Hispanic,28.75,6463.75
+Webb,31-33,Manufacturing,311,Not Hispanic,48.25,2377.75
+Webb,31-33,Manufacturing,323,Not Hispanic,10.25,7095.0
+Webb,31-33,Manufacturing,327,Not Hispanic,27.25,6253.0
+Webb,31-33,Manufacturing,331,Not Hispanic,30.25,3688.25
+Webb,31-33,Manufacturing,332,Not Hispanic,17.5,3006.5
+Webb,31-33,Manufacturing,337,Not Hispanic,8.0,3744.5
+Webb,31-33,Manufacturing,339,Not Hispanic,5.0,4231.75
+Cameron,31-33,Manufacturing,311,Hispanic,899.75,3698.5
+Cameron,31-33,Manufacturing,312,Hispanic,20.25,4936.0
+Cameron,31-33,Manufacturing,314,Hispanic,29.0,2503.25
+Cameron,31-33,Manufacturing,321,Hispanic,33.25,3786.5
+Cameron,31-33,Manufacturing,322,Hispanic,154.25,4956.5
+Cameron,31-33,Manufacturing,323,Hispanic,75.25,3274.25
+Cameron,31-33,Manufacturing,325,Hispanic,119.25,7126.75
+Cameron,31-33,Manufacturing,326,Hispanic,133.75,3820.5
+Cameron,31-33,Manufacturing,327,Hispanic,201.25,4576.75
+Cameron,31-33,Manufacturing,331,Hispanic,115.75,4247.5
+Cameron,31-33,Manufacturing,332,Hispanic,520.25,4230.0
+Cameron,31-33,Manufacturing,333,Hispanic,521.5,4237.0
+Cameron,31-33,Manufacturing,334,Hispanic,28.0,6846.25
+Cameron,31-33,Manufacturing,335,Hispanic,246.75,4633.5
+Cameron,31-33,Manufacturing,336,Hispanic,1527.75,4198.5
+Cameron,31-33,Manufacturing,337,Hispanic,48.5,4697.75
+Cameron,31-33,Manufacturing,339,Hispanic,42.75,3075.75
+Cameron,31-33,Manufacturing,311,Not Hispanic,487.75,4745.75
+Cameron,31-33,Manufacturing,312,Not Hispanic,22.0,6099.5
+Cameron,31-33,Manufacturing,314,Not Hispanic,10.0,2740.0
+Cameron,31-33,Manufacturing,315,Not Hispanic,3.0,5214.5
+Cameron,31-33,Manufacturing,321,Not Hispanic,15.25,5100.5
+Cameron,31-33,Manufacturing,322,Not Hispanic,45.25,5916.75
+Cameron,31-33,Manufacturing,323,Not Hispanic,14.75,4289.75
+Cameron,31-33,Manufacturing,325,Not Hispanic,208.0,13737.75
+Cameron,31-33,Manufacturing,326,Not Hispanic,23.0,5522.0
+Cameron,31-33,Manufacturing,327,Not Hispanic,45.5,4198.75
+Cameron,31-33,Manufacturing,331,Not Hispanic,38.25,7864.75
+Cameron,31-33,Manufacturing,332,Not Hispanic,99.75,5559.75
+Cameron,31-33,Manufacturing,333,Not Hispanic,148.75,7630.75
+Cameron,31-33,Manufacturing,334,Not Hispanic,42.5,17206.5
+Cameron,31-33,Manufacturing,335,Not Hispanic,69.0,6817.75
+Cameron,31-33,Manufacturing,336,Not Hispanic,269.5,4241.25
+Cameron,31-33,Manufacturing,337,Not Hispanic,9.75,8417.5
+Cameron,31-33,Manufacturing,339,Not Hispanic,7.0,4032.0
+El Paso,54,"Professional, scientific and technical services",541,Hispanic,10005.0,5326.5
+El Paso,54,"Professional, scientific and technical services",541,Not Hispanic,5824.5,8207.25
+Harris,54,"Professional, scientific and technical services",541,Hispanic,60040.0,8152.25
+Harris,54,"Professional, scientific and technical services",541,Not Hispanic,184186.5,12332.25
+Dallas,54,"Professional, scientific and technical services",541,Hispanic,35574.5,8260.0
+Dallas,54,"Professional, scientific and technical services",541,Not Hispanic,183680.5,12474.25
+Tarrant,54,"Professional, scientific and technical services",541,Hispanic,11506.75,6964.25
+Tarrant,54,"Professional, scientific and technical services",541,Not Hispanic,50422.5,10217.75
+Bexar,54,"Professional, scientific and technical services",541,Hispanic,23524.25,6471.25
+Bexar,54,"Professional, scientific and technical services",541,Not Hispanic,38451.0,9349.5
+Travis,54,"Professional, scientific and technical services",541,Hispanic,29348.25,9387.0
+Travis,54,"Professional, scientific and technical services",541,Not Hispanic,116659.25,15551.0
+Collin,54,"Professional, scientific and technical services",541,Hispanic,12163.0,7879.25
+Collin,54,"Professional, scientific and technical services",541,Not Hispanic,70440.0,11119.5
+Denton,54,"Professional, scientific and technical services",541,Hispanic,4310.75,6277.75
+Denton,54,"Professional, scientific and technical services",541,Not Hispanic,20839.5,8759.5
+Fort Bend,54,"Professional, scientific and technical services",541,Hispanic,3144.5,6368.25
+Fort Bend,54,"Professional, scientific and technical services",541,Not Hispanic,12705.5,9043.5
+Hidalgo,54,"Professional, scientific and technical services",541,Hispanic,6199.0,4685.5
+Hidalgo,54,"Professional, scientific and technical services",541,Not Hispanic,2249.25,6889.75
+Montgomery,54,"Professional, scientific and technical services",541,Hispanic,3870.5,6815.25
+Montgomery,54,"Professional, scientific and technical services",541,Not Hispanic,14419.25,9173.5
+Williamson,54,"Professional, scientific and technical services",541,Hispanic,4299.0,8887.0
+Williamson,54,"Professional, scientific and technical services",541,Not Hispanic,18904.0,16280.25
+Webb,54,"Professional, scientific and technical services",541,Hispanic,2459.0,4797.5
+Webb,54,"Professional, scientific and technical services",541,Not Hispanic,754.0,7210.25
+Cameron,54,"Professional, scientific and technical services",541,Hispanic,3604.25,7138.75
+Cameron,54,"Professional, scientific and technical services",541,Not Hispanic,2037.5,12433.25
+El Paso,61,Educational services,611,Hispanic,29838.0,4169.0
+El Paso,61,Educational services,611,Not Hispanic,7585.0,5174.25
+Harris,61,Educational services,611,Hispanic,60352.0,4616.25
+Harris,61,Educational services,611,Not Hispanic,135651.75,6237.5
+Dallas,61,Educational services,611,Hispanic,33671.5,4980.25
+Dallas,61,Educational services,611,Not Hispanic,91012.25,6341.5
+Tarrant,61,Educational services,611,Hispanic,19803.0,4166.75
+Tarrant,61,Educational services,611,Not Hispanic,62223.25,5145.0
+Bexar,61,Educational services,611,Hispanic,50832.0,4431.5
+Bexar,61,Educational services,611,Not Hispanic,40104.25,5446.25
+Travis,61,Educational services,611,Hispanic,21404.5,5415.25
+Travis,61,Educational services,611,Not Hispanic,53187.5,6740.25
+Collin,61,Educational services,611,Hispanic,8746.25,3638.25
+Collin,61,Educational services,611,Not Hispanic,49844.5,4219.5
+Denton,61,Educational services,611,Hispanic,6668.0,3982.25
+Denton,61,Educational services,611,Not Hispanic,33530.25,4759.0
+Fort Bend,61,Educational services,611,Hispanic,10186.5,4441.0
+Fort Bend,61,Educational services,611,Not Hispanic,27427.75,5274.5
+Hidalgo,61,Educational services,611,Hispanic,38899.25,4621.5
+Hidalgo,61,Educational services,611,Not Hispanic,5424.0,5251.0
+Montgomery,61,Educational services,611,Hispanic,7626.5,3808.25
+Montgomery,61,Educational services,611,Not Hispanic,24911.75,4469.5
+Williamson,61,Educational services,611,Hispanic,6341.5,4234.0
+Williamson,61,Educational services,611,Not Hispanic,20187.0,4791.5
+Webb,61,Educational services,611,Hispanic,11725.75,3578.0
+Webb,61,Educational services,611,Not Hispanic,1263.0,3768.75
+Cameron,61,Educational services,611,Hispanic,12884.0,4423.0
+Cameron,61,Educational services,611,Not Hispanic,1951.75,5057.0
+El Paso,62,Health care and social assistance,621,Hispanic,22133.25,3726.75
+El Paso,62,Health care and social assistance,622,Hispanic,12076.25,6384.0
+El Paso,62,Health care and social assistance,623,Hispanic,4079.0,3831.25
+El Paso,62,Health care and social assistance,624,Hispanic,11006.75,2385.75
+El Paso,62,Health care and social assistance,621,Not Hispanic,5791.75,7513.75
+El Paso,62,Health care and social assistance,622,Not Hispanic,2735.5,7265.0
+El Paso,62,Health care and social assistance,623,Not Hispanic,877.75,4112.0
+El Paso,62,Health care and social assistance,624,Not Hispanic,1917.25,3046.75
+Harris,62,Health care and social assistance,621,Hispanic,46999.5,4736.25
+Harris,62,Health care and social assistance,622,Hispanic,27551.75,7178.25
+Harris,62,Health care and social assistance,623,Hispanic,5262.75,3570.25
+Harris,62,Health care and social assistance,624,Hispanic,14053.25,3209.0
+Harris,62,Health care and social assistance,621,Not Hispanic,106727.25,7268.75
+Harris,62,Health care and social assistance,622,Not Hispanic,92277.5,9494.0
+Harris,62,Health care and social assistance,623,Not Hispanic,16881.75,3949.5
+Harris,62,Health care and social assistance,624,Not Hispanic,30759.0,3519.75
+Dallas,62,Health care and social assistance,621,Hispanic,27887.0,4829.25
+Dallas,62,Health care and social assistance,622,Hispanic,13259.25,6719.25
+Dallas,62,Health care and social assistance,623,Hispanic,2577.25,3632.75
+Dallas,62,Health care and social assistance,624,Hispanic,5074.25,3722.25
+Dallas,62,Health care and social assistance,621,Not Hispanic,86969.0,7594.25
+Dallas,62,Health care and social assistance,622,Not Hispanic,50036.25,8680.5
+Dallas,62,Health care and social assistance,623,Not Hispanic,13106.0,4480.0
+Dallas,62,Health care and social assistance,624,Not Hispanic,16056.5,4088.5
+Tarrant,62,Health care and social assistance,621,Hispanic,16304.75,4896.0
+Tarrant,62,Health care and social assistance,622,Hispanic,9342.75,5937.25
+Tarrant,62,Health care and social assistance,623,Hispanic,2482.0,3735.5
+Tarrant,62,Health care and social assistance,624,Hispanic,3917.5,3263.5
+Tarrant,62,Health care and social assistance,621,Not Hispanic,50831.25,7713.5
+Tarrant,62,Health care and social assistance,622,Not Hispanic,36964.25,7600.5
+Tarrant,62,Health care and social assistance,623,Not Hispanic,12589.5,4172.0
+Tarrant,62,Health care and social assistance,624,Not Hispanic,14036.0,3512.25
+Bexar,62,Health care and social assistance,621,Hispanic,44676.25,4339.5
+Bexar,62,Health care and social assistance,622,Hispanic,23961.75,5727.5
+Bexar,62,Health care and social assistance,623,Hispanic,7749.5,3970.0
+Bexar,62,Health care and social assistance,624,Hispanic,14901.0,3120.75
+Bexar,62,Health care and social assistance,621,Not Hispanic,34593.25,7664.0
+Bexar,62,Health care and social assistance,622,Not Hispanic,21801.5,6852.0
+Bexar,62,Health care and social assistance,623,Not Hispanic,6605.25,4562.75
+Bexar,62,Health care and social assistance,624,Not Hispanic,11689.75,3456.25
+Travis,62,Health care and social assistance,621,Hispanic,18440.25,5533.75
+Travis,62,Health care and social assistance,622,Hispanic,4724.75,5345.0
+Travis,62,Health care and social assistance,623,Hispanic,3190.25,4401.25
+Travis,62,Health care and social assistance,624,Hispanic,6544.5,4238.5
+Travis,62,Health care and social assistance,621,Not Hispanic,38751.0,8292.25
+Travis,62,Health care and social assistance,622,Not Hispanic,11737.0,6553.75
+Travis,62,Health care and social assistance,623,Not Hispanic,6784.25,5034.25
+Travis,62,Health care and social assistance,624,Not Hispanic,11978.5,4919.0
+Collin,62,Health care and social assistance,621,Hispanic,8088.25,4911.75
+Collin,62,Health care and social assistance,622,Hispanic,1885.0,5787.25
+Collin,62,Health care and social assistance,623,Hispanic,1277.25,3370.75
+Collin,62,Health care and social assistance,624,Hispanic,1968.0,2707.5
+Collin,62,Health care and social assistance,621,Not Hispanic,31415.25,7606.25
+Collin,62,Health care and social assistance,622,Not Hispanic,10706.75,6906.5
+Collin,62,Health care and social assistance,623,Not Hispanic,6157.0,3987.5
+Collin,62,Health care and social assistance,624,Not Hispanic,7412.75,3002.75
+Denton,62,Health care and social assistance,621,Hispanic,4328.75,4693.0
+Denton,62,Health care and social assistance,622,Hispanic,938.5,5206.5
+Denton,62,Health care and social assistance,623,Hispanic,1055.25,4465.75
+Denton,62,Health care and social assistance,624,Hispanic,1230.0,2759.25
+Denton,62,Health care and social assistance,621,Not Hispanic,16573.5,6617.75
+Denton,62,Health care and social assistance,622,Not Hispanic,5096.5,6068.5
+Denton,62,Health care and social assistance,623,Not Hispanic,5615.5,5201.5
+Denton,62,Health care and social assistance,624,Not Hispanic,4500.25,3125.0
+Fort Bend,62,Health care and social assistance,621,Hispanic,6217.5,3961.75
+Fort Bend,62,Health care and social assistance,622,Hispanic,1413.25,6472.5
+Fort Bend,62,Health care and social assistance,623,Hispanic,1098.5,3849.25
+Fort Bend,62,Health care and social assistance,624,Hispanic,1733.5,2610.25
+Fort Bend,62,Health care and social assistance,621,Not Hispanic,17601.75,5596.75
+Fort Bend,62,Health care and social assistance,622,Not Hispanic,5439.75,7868.5
+Fort Bend,62,Health care and social assistance,623,Not Hispanic,4127.75,4461.5
+Fort Bend,62,Health care and social assistance,624,Not Hispanic,4643.25,2722.0
+Hidalgo,62,Health care and social assistance,621,Hispanic,43132.0,2688.25
+Hidalgo,62,Health care and social assistance,622,Hispanic,8907.75,5562.0
+Hidalgo,62,Health care and social assistance,623,Hispanic,2933.0,3157.0
+Hidalgo,62,Health care and social assistance,624,Hispanic,19036.75,1940.0
+Hidalgo,62,Health care and social assistance,621,Not Hispanic,7390.25,4686.0
+Hidalgo,62,Health care and social assistance,622,Not Hispanic,2301.25,7272.5
+Hidalgo,62,Health care and social assistance,623,Not Hispanic,559.5,3535.5
+Hidalgo,62,Health care and social assistance,624,Not Hispanic,2232.0,1916.25
+Montgomery,62,Health care and social assistance,621,Hispanic,4204.75,4637.5
+Montgomery,62,Health care and social assistance,622,Hispanic,1215.25,6801.0
+Montgomery,62,Health care and social assistance,623,Hispanic,710.75,3412.75
+Montgomery,62,Health care and social assistance,624,Hispanic,996.5,3085.5
+Montgomery,62,Health care and social assistance,621,Not Hispanic,12213.75,6827.0
+Montgomery,62,Health care and social assistance,622,Not Hispanic,4597.5,7948.75
+Montgomery,62,Health care and social assistance,623,Not Hispanic,2997.5,4037.75
+Montgomery,62,Health care and social assistance,624,Not Hispanic,2889.0,3397.0
+Williamson,62,Health care and social assistance,621,Hispanic,3206.75,4894.75
+Williamson,62,Health care and social assistance,622,Hispanic,1469.75,5478.25
+Williamson,62,Health care and social assistance,623,Hispanic,1304.25,3655.25
+Williamson,62,Health care and social assistance,624,Hispanic,1753.25,2976.75
+Williamson,62,Health care and social assistance,621,Not Hispanic,8483.75,7059.75
+Williamson,62,Health care and social assistance,622,Not Hispanic,4330.0,6562.75
+Williamson,62,Health care and social assistance,623,Not Hispanic,3103.5,4365.75
+Williamson,62,Health care and social assistance,624,Not Hispanic,3973.75,3286.5
+Webb,62,Health care and social assistance,621,Hispanic,8561.25,2986.0
+Webb,62,Health care and social assistance,622,Hispanic,2270.5,6090.5
+Webb,62,Health care and social assistance,623,Hispanic,1043.25,2959.25
+Webb,62,Health care and social assistance,624,Hispanic,4708.0,2222.75
+Webb,62,Health care and social assistance,621,Not Hispanic,1143.75,4417.0
+Webb,62,Health care and social assistance,622,Not Hispanic,325.25,6592.25
+Webb,62,Health care and social assistance,623,Not Hispanic,179.25,3241.75
+Webb,62,Health care and social assistance,624,Not Hispanic,619.0,3823.0
+Cameron,62,Health care and social assistance,621,Hispanic,20030.75,2633.25
+Cameron,62,Health care and social assistance,622,Hispanic,3849.0,5778.0
+Cameron,62,Health care and social assistance,623,Hispanic,5802.25,3788.5
+Cameron,62,Health care and social assistance,624,Hispanic,9309.75,1950.25
+Cameron,62,Health care and social assistance,621,Not Hispanic,3094.75,5449.75
+Cameron,62,Health care and social assistance,622,Not Hispanic,938.25,6813.25
+Cameron,62,Health care and social assistance,623,Not Hispanic,725.0,3863.5
+Cameron,62,Health care and social assistance,624,Not Hispanic,1212.0,1950.25
