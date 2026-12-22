@@ -6,8 +6,8 @@ import pandas as pd
 
 from .acs import REPLICATES
 from .config import (BASE_YEAR, CLEAN, COUNTIES, HOURS_PER_MONTH, INDUSTRIES, INPUTS,
-                     MAX_MOE, MIN_WORKERS, NAMES, POOL, POOL_NAME, RAW, RESTRICTED,
-                     TABLES, YEAR)
+                     MAX_MOE, MIN_WORKERS, NAMES, NO_COUNTY, POOL, POOL_NAME, RAW,
+                     RESTRICTED, STATE, TABLES, YEAR)
 
 ORDER = list(NAMES.values()) + [POOL_NAME]
 GROUPS = ["Not Hispanic", "Hispanic"]
@@ -103,23 +103,33 @@ def gap_decomposition(q: pd.DataFrame) -> pd.DataFrame:
     return tidy(pd.DataFrame(rows))
 
 
+def qcew_private_jobs(area: str) -> pd.Series:
+    """Private QCEW jobs in one area by industry code; NaN where withheld."""
+    d = pd.read_csv(RAW / f"qcew_{area}.csv", dtype=str)
+    d = d[d["own_code"] == "5"].set_index("industry_code")
+    return d["annual_avg_emplvl"].astype(float).where(d["disclosure_code"] != "N")
+
+
 def qcew_check(q: pd.DataFrame) -> pd.DataFrame:
     """Compare private QWI jobs with private QCEW jobs.
 
     Government jobs are left out because QCEW withholds many of those cells.
+    QCEW keeps jobs without a county in a separate area, while QWI assigns every
+    job to a county, so QWI county counts run higher. The last column is the share
+    of Texas jobs in the industry that QCEW leaves without a county.
     """
     q = q[(q["year"] == YEAR) & (q["ethnicity"] == "All")].set_index(["county", "industry"])
+    no_county = 100 * qcew_private_jobs(NO_COUNTY) / qcew_private_jobs(STATE)
     rows = []
     for fips, c in NAMES.items():
-        d = pd.read_csv(RAW / f"qcew_{fips}.csv", dtype=str)
-        d = d[d["own_code"] == "5"].set_index("industry_code")
+        jobs = qcew_private_jobs(fips)
         for i in INDUSTRIES:
-            x = d.loc[i]
-            jobs = np.nan if x["disclosure_code"] == "N" else float(x["annual_avg_emplvl"])
-            rows.append({"county": c, "industry": i, "qwi_private_jobs":
-                         q.loc[(c, i), "employment"], "qcew_private_jobs": jobs})
+            rows.append({"county": c, "industry": i,
+                         "qwi_private_jobs": q.loc[(c, i), "employment"],
+                         "qcew_private_jobs": jobs[i],
+                         "texas_jobs_without_county_pct": no_county[i]})
     d = pd.DataFrame(rows)
-    d["qwi_over_qcew"] = d["qwi_private_jobs"] / d["qcew_private_jobs"]
+    d.insert(4, "qwi_over_qcew", d["qwi_private_jobs"] / d["qcew_private_jobs"])
     return tidy(d)
 
 

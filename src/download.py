@@ -1,7 +1,7 @@
 """Download the public source files into data/raw. Finished files are reused."""
 import requests
 
-from .config import ACS_YEAR, COUNTIES, RAW, YEAR
+from .config import ACS_YEAR, COUNTIES, NO_COUNTY, RAW, STATE, YEAR
 
 QWI = "https://lehd.ces.census.gov/data/qwi/latest_release/tx"
 PUMS = f"https://www2.census.gov/programs-surveys/acs/data/pums/{ACS_YEAR}/5-Year"
@@ -18,7 +18,7 @@ FILES = {
                          "2020_Census_Tract_to_2020_PUMA.txt",
     "rpp.zip": "https://apps.bea.gov/regional/zip/MARPP.zip",
     **{f"qcew_{f}.csv": f"https://data.bls.gov/cew/data/api/{YEAR}/a/area/{f}.csv"
-       for f in COUNTIES},
+       for f in [*COUNTIES, STATE, NO_COUNTY]},
 }
 
 

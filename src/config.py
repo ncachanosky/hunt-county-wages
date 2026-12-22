@@ -26,6 +26,8 @@ COUNTIES = {
     "48479": ("Webb", "29700"),
     "48061": ("Cameron", "15180"),
 }
+# QCEW areas: Texas, and Texas jobs that employers did not assign to a county.
+STATE, NO_COUNTY = "48000", "48999"
 NAMES = {fips: name for fips, (name, _) in COUNTIES.items()}
 
 # ACS samples are small in these counties, so they are also reported pooled.
