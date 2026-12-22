@@ -12,9 +12,9 @@ REPLICATES = [f"PWGTP{i}" for i in range(1, 81)]
 CONTROLS = ["SEX", "SCHL", "NATIVITY", "CIT", "ENG", "SOCP"]
 
 
-def puma_to_county() -> dict:
-    """Map 2020 PUMAs to study counties; fail if one crosses a county line."""
-    p = pd.read_csv(RAW / "tract_to_puma.txt", dtype=str, encoding="utf-8-sig")
+def puma_to_county(name: str = "tract_to_puma.txt") -> dict:
+    """Map PUMAs to study counties; fail if one crosses a county line."""
+    p = pd.read_csv(RAW / name, dtype=str, encoding="utf-8-sig")
     p = p[p["STATEFP"] == "48"]
     fips = "48" + p["COUNTYFP"]
     pumas = p.loc[fips.isin(NAMES), "PUMA5CE"].unique()

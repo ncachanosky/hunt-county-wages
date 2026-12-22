@@ -9,7 +9,7 @@ public data from federal agencies, plus the State of Texas child care price surv
 ```
 data/
   inputs/       small tables typed from official PDFs
-  raw/          downloads, about 1.8 GB (not on GitHub)
+  raw/          downloads, about 2.3 GB (not on GitHub)
   clean/        cleaned QWI files; the ACS file is rebuilt locally
 output/
   figures/      plots (PNG)
@@ -37,6 +37,7 @@ python -m pytest
 | `download` | Gets the source files into `data/raw` | `download.py` |
 | `qwi` | Cleans QWI: jobs and earnings | `qwi.py` |
 | `acs` | Cleans the ACS microdata: hourly wages, households | `acs.py`, `thresholds.py` |
+| `yearly` | Estimates the gap for each year | `yearly.py`, `gap.py` |
 | `tables` | Builds the living wage, the wage gap estimates and all tables | `living_wage.py`, `gap.py`, `tables.py` |
 | `figures` | Draws the plots | `results.py`, `figures.py` |
 | `share` | Writes the short workbook | `results.py`, `share.py` |
@@ -54,6 +55,8 @@ industries and years are set in `src/config.py`.
 | `4_living_wage_by_county` | Poverty line, twice the poverty line and living wage |
 | `5_below_living_wage_el_paso` | Workers paid below the living wage, by industry |
 | `6_el_paso_against_dallas` | Hispanic pay in El Paso relative to Dallas, with and without prices |
+| `7_gap_by_year` | Hourly wage gap each year, 2012 to 2024, before and after controls |
+| `8_gap_by_year_two_sources` | Gap in average pay each year in QWI and in the ACS, El Paso and Dallas |
 
 Figures 1, 2 and 4 put the four border counties (El Paso, Webb, Hidalgo, Cameron) first.
 Figures 5 and 6 show the 11 sectors with more than 10,000 jobs in El Paso.
@@ -112,6 +115,34 @@ All are in `output/tables`, as CSV files and together in `all_tables.xlsx`.
 | `10_households_below` | Share of workers whose household income is below 1x and 2x its own threshold | ACS, SPM |
 | `11_living_wage_budget` | Living wage budget by item, 12 family types | See above |
 | `12_wage_gap_controls` | Hispanic wage gap, without controls and as they are added | ACS |
+| `13_yearly_earnings_gap` | Gap in average monthly earnings by county, 1996 to 2025 | QWI |
+| `14_yearly_wage_gap` | Hourly wage gap by year, without and with controls | ACS 1-year |
+| `15_change_in_wage_gap` | Change in that gap, 2012-2014 to 2022-2024 | ACS 1-year |
+| `16_yearly_source_check` | Gap in average pay and Hispanic share of workers in both sources | QWI, ACS 1-year |
+
+## The gap over time
+
+Use the ACS series (tables 14 and 15, figure 7) for the trend. The two Census sources
+disagree near the border, and there is a reason to doubt the QWI trend there:
+
+- In QWI, El Paso's gap in average pay falls from 42% in 2012-2014 to 28% in 2022-2024. In the
+  ACS, measured in a similar way, it goes from 38% to 33%, within the margin of error.
+- From 2019 to 2025 QWI shows non-Hispanic jobs growing 37% in El Paso, 44% in Hidalgo and
+  48% in Webb, against 6%, 9% and under 1% for Hispanic jobs. The Hispanic share of El Paso workers
+  falls from 78% to 73%, while in the ACS it stays between 85% and 88%.
+- QWI takes ethnicity from the 2000 and 2010 censuses and the ACS, and imputes the rest.
+  [LEHD documentation](https://lehd.ces.census.gov/data/lehd-snapshot-doc/S2024/sections/person_level/icf.html)
+  says newer workers get a simpler imputation. If Hispanic workers are increasingly
+  recorded as non-Hispanic, the measured gap shrinks. This is our reading; Census
+  describes the effect on race and ethnicity as relatively mild.
+
+The same problem may affect the level of the QWI gap in border counties (figure 1). Part
+of the difference between sources is that QWI counts jobs where people work and the ACS
+counts workers where they live.
+
+The yearly ACS estimates use one-year samples, so single years in El Paso move by
+several points by chance. The three smaller border counties are pooled. Weeks worked are
+grouped into the ranges used before 2019. Counties match ACS areas exactly from 2012.
 
 ## Why QWI job counts exceed QCEW
 
@@ -127,7 +158,8 @@ Table 6 shows QWI above QCEW in most counties, most of all in professional servi
 This is an inference from the totals; the files do not identify imputed jobs. Average
 pay in professional services is close in both sources in most counties (El Paso +7%,
 Collin -1%), but not in Cameron (-19%). Use QCEW for the number of jobs in
-professional services, and QWI for ethnic shares and earnings.
+professional services, and QWI for average earnings. For ethnic shares near the border, see
+"The gap over time" above.
 
 Several other sectors in El Paso also run well above QCEW, such as transportation (24%)
 and retail (19%). Few jobs in those two lack a county in QCEW (about 2%), so the reason

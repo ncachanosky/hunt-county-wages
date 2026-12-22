@@ -43,6 +43,15 @@ def sheets() -> list:
     for step in ("No controls", "+ education"):
         controls[f"Margin of error: {step.lstrip('+ ').lower()}"] = moe[step].to_numpy()
 
+    y = results.read("14_yearly_wage_gap")
+    names = {"0. none": "No controls", "3. + education": "With controls"}
+    y = y.assign(gap_pct=-y["gap_pct"], controls=y["controls"].map(names))
+    w = y.pivot(index=["area", "year"], columns="controls", values=["gap_pct", "moe90"])
+    w = w.loc[y["area"].unique().tolist()].reset_index()
+    by_year = pd.DataFrame({"County": w["area"], "Year": w["year"].astype(str)} | {
+        f"{prefix}{c.lower() if prefix else c}": w[value, c] for value, prefix in (
+            ("gap_pct", ""), ("moe90", "Margin of error: ")) for c in names.values()})
+
     b = results.benchmarks().reset_index()
     needs = pd.DataFrame({
         "County": b["county"], "Family": b["family"],
@@ -70,6 +79,10 @@ def sheets() -> list:
          "unexplained, not a measure of discrimination. Margins are 90%, in points. The last "
          "row also reflects pay differences between counties.",
          controls, "0.0"),
+        ("Gap by year", "Hispanic hourly wage gap by year, without and with controls (% less)",
+         "Census ACS 1-year microdata. Workers aged 18 to 64. Controls: industry, age, sex, "
+         "full-time status, education. Groups of counties compare workers inside the same "
+         "county. Margins are 90%, in points. No comparable 2020 data.", by_year, "0.0"),
         ("Earnings by county", "Average monthly earnings by county, all industries ($)",
          QWI, counties, "#,##0"),
         ("Earnings by industry", "Average monthly earnings by county and industry ($)",

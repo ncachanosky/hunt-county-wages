@@ -1,0 +1,121 @@
+area,year,controls,gap_pct,moe90,workers_in_sample,workers_in_smaller_group,use_with_caution
+El Paso,2012,0. none,-25.609,5.748,2806,484,False
+El Paso,2013,0. none,-26.185,4.895,2842,525,False
+El Paso,2014,0. none,-30.201,5.267,2706,493,False
+El Paso,2015,0. none,-25.546,4.751,2696,442,False
+El Paso,2016,0. none,-24.683,5.438,2717,440,False
+El Paso,2017,0. none,-27.579,5.473,2796,494,False
+El Paso,2018,0. none,-24.831,4.547,2811,500,False
+El Paso,2019,0. none,-20.663,6.173,2660,460,False
+El Paso,2021,0. none,-19.318,7.555,2740,482,False
+El Paso,2022,0. none,-26.246,7.4,2928,469,False
+El Paso,2023,0. none,-28.265,5.528,3218,482,False
+El Paso,2024,0. none,-17.485,6.365,3026,432,False
+El Paso,2012,3. + education,-10.561,6.276,2806,484,False
+El Paso,2013,3. + education,-9.304,5.435,2842,525,False
+El Paso,2014,3. + education,-12.586,5.905,2706,493,False
+El Paso,2015,3. + education,-9.528,5.969,2696,442,False
+El Paso,2016,3. + education,-11.872,5.243,2717,440,False
+El Paso,2017,3. + education,-11.293,5.486,2796,494,False
+El Paso,2018,3. + education,-9.195,5.305,2811,500,False
+El Paso,2019,3. + education,-7.82,5.69,2660,460,False
+El Paso,2021,3. + education,-12.729,6.995,2740,482,False
+El Paso,2022,3. + education,-17.528,5.672,2928,469,False
+El Paso,2023,3. + education,-17.052,5.753,3218,482,False
+El Paso,2024,3. + education,-5.663,6.132,3026,432,False
+"Hidalgo, Webb and Cameron",2012,0. none,-34.271,6.206,4111,362,False
+"Hidalgo, Webb and Cameron",2013,0. none,-35.284,5.19,4208,411,False
+"Hidalgo, Webb and Cameron",2014,0. none,-35.311,4.931,4162,386,False
+"Hidalgo, Webb and Cameron",2015,0. none,-34.54,4.975,4261,343,False
+"Hidalgo, Webb and Cameron",2016,0. none,-31.798,5.223,4128,345,False
+"Hidalgo, Webb and Cameron",2017,0. none,-30.659,5.504,4299,382,False
+"Hidalgo, Webb and Cameron",2018,0. none,-27.598,5.663,4516,378,False
+"Hidalgo, Webb and Cameron",2019,0. none,-28.165,8.666,4527,391,False
+"Hidalgo, Webb and Cameron",2021,0. none,-33.833,5.427,4275,339,False
+"Hidalgo, Webb and Cameron",2022,0. none,-33.413,4.884,5462,498,False
+"Hidalgo, Webb and Cameron",2023,0. none,-29.604,4.336,5900,438,False
+"Hidalgo, Webb and Cameron",2024,0. none,-31.605,4.579,5744,480,False
+"Hidalgo, Webb and Cameron",2012,3. + education,-15.591,4.925,4111,362,False
+"Hidalgo, Webb and Cameron",2013,3. + education,-15.293,6.474,4208,411,False
+"Hidalgo, Webb and Cameron",2014,3. + education,-15.668,5.343,4162,386,False
+"Hidalgo, Webb and Cameron",2015,3. + education,-18.488,6.116,4261,343,False
+"Hidalgo, Webb and Cameron",2016,3. + education,-11.413,6.017,4128,345,False
+"Hidalgo, Webb and Cameron",2017,3. + education,-14.582,6.559,4299,382,False
+"Hidalgo, Webb and Cameron",2018,3. + education,-14.369,6.102,4516,378,False
+"Hidalgo, Webb and Cameron",2019,3. + education,-12.224,9.025,4527,391,False
+"Hidalgo, Webb and Cameron",2021,3. + education,-13.188,6.393,4275,339,False
+"Hidalgo, Webb and Cameron",2022,3. + education,-16.155,5.267,5462,498,False
+"Hidalgo, Webb and Cameron",2023,3. + education,-15.641,5.157,5900,438,False
+"Hidalgo, Webb and Cameron",2024,3. + education,-18.82,5.596,5744,480,False
+Dallas,2012,0. none,-36.736,1.593,9548,3099,False
+Dallas,2013,0. none,-35.646,2.045,10045,3187,False
+Dallas,2014,0. none,-36.176,1.626,10263,3330,False
+Dallas,2015,0. none,-35.477,1.545,10594,3641,False
+Dallas,2016,0. none,-33.887,1.516,10671,3527,False
+Dallas,2017,0. none,-31.498,1.821,10916,3645,False
+Dallas,2018,0. none,-32.694,1.776,10972,3784,False
+Dallas,2019,0. none,-34.531,1.996,10770,3611,False
+Dallas,2021,0. none,-32.724,1.946,9752,3322,False
+Dallas,2022,0. none,-33.319,2.036,10441,3537,False
+Dallas,2023,0. none,-34.062,2.074,10138,3450,False
+Dallas,2024,0. none,-34.627,2.408,9837,3516,False
+Dallas,2012,3. + education,-12.961,2.661,9548,3099,False
+Dallas,2013,3. + education,-8.171,2.999,10045,3187,False
+Dallas,2014,3. + education,-10.397,2.518,10263,3330,False
+Dallas,2015,3. + education,-9.652,2.574,10594,3641,False
+Dallas,2016,3. + education,-9.629,2.132,10671,3527,False
+Dallas,2017,3. + education,-6.996,2.653,10916,3645,False
+Dallas,2018,3. + education,-8.524,2.926,10972,3784,False
+Dallas,2019,3. + education,-10.865,2.443,10770,3611,False
+Dallas,2021,3. + education,-10.656,2.567,9752,3322,False
+Dallas,2022,3. + education,-8.139,3.298,10441,3537,False
+Dallas,2023,3. + education,-8.082,3.318,10138,3450,False
+Dallas,2024,3. + education,-8.962,3.292,9837,3516,False
+Other 9 counties,2012,0. none,-32.805,1.095,45089,13708,False
+Other 9 counties,2013,0. none,-32.307,1.01,47952,14190,False
+Other 9 counties,2014,0. none,-32.855,1.05,48150,14587,False
+Other 9 counties,2015,0. none,-31.947,0.83,49300,15009,False
+Other 9 counties,2016,0. none,-31.806,1.08,50738,15711,False
+Other 9 counties,2017,0. none,-30.373,0.918,51387,15828,False
+Other 9 counties,2018,0. none,-31.247,1.014,52102,16286,False
+Other 9 counties,2019,0. none,-29.516,1.09,52318,15904,False
+Other 9 counties,2021,0. none,-30.472,1.177,48306,15577,False
+Other 9 counties,2022,0. none,-28.099,1.16,55732,17215,False
+Other 9 counties,2023,0. none,-28.822,0.902,57943,18363,False
+Other 9 counties,2024,0. none,-30.258,1.033,54615,17686,False
+Other 9 counties,2012,3. + education,-9.805,1.4,45089,13708,False
+Other 9 counties,2013,3. + education,-10.546,1.195,47952,14190,False
+Other 9 counties,2014,3. + education,-10.002,1.271,48150,14587,False
+Other 9 counties,2015,3. + education,-10.517,1.053,49300,15009,False
+Other 9 counties,2016,3. + education,-11.254,1.296,50738,15711,False
+Other 9 counties,2017,3. + education,-9.347,1.329,51387,15828,False
+Other 9 counties,2018,3. + education,-10.761,1.162,52102,16286,False
+Other 9 counties,2019,3. + education,-9.565,1.185,52318,15904,False
+Other 9 counties,2021,3. + education,-10.393,1.419,48306,15577,False
+Other 9 counties,2022,3. + education,-9.686,1.323,55732,17215,False
+Other 9 counties,2023,3. + education,-10.498,1.143,57943,18363,False
+Other 9 counties,2024,3. + education,-10.183,1.365,54615,17686,False
+All 14 counties,2012,0. none,-33.337,0.928,61554,22878,False
+All 14 counties,2013,0. none,-32.794,0.9,65047,23491,False
+All 14 counties,2014,0. none,-33.423,0.854,65281,23906,False
+All 14 counties,2015,0. none,-32.448,0.78,66851,24822,False
+All 14 counties,2016,0. none,-31.979,0.875,68254,25298,False
+All 14 counties,2017,0. none,-30.497,0.762,69398,25692,False
+All 14 counties,2018,0. none,-31.257,0.848,70401,26519,False
+All 14 counties,2019,0. none,-30.161,0.959,70275,25851,False
+All 14 counties,2021,0. none,-30.662,0.997,65073,25093,False
+All 14 counties,2022,0. none,-29.013,1.066,74563,28175,False
+All 14 counties,2023,0. none,-29.67,0.784,77199,30011,False
+All 14 counties,2024,0. none,-30.718,0.905,73222,29060,False
+All 14 counties,2012,3. + education,-10.424,1.099,61554,22878,False
+All 14 counties,2013,3. + education,-10.44,1.061,65047,23491,False
+All 14 counties,2014,3. + education,-10.417,1.048,65281,23906,False
+All 14 counties,2015,3. + education,-10.58,0.962,66851,24822,False
+All 14 counties,2016,3. + education,-10.982,1.067,68254,25298,False
+All 14 counties,2017,3. + education,-9.224,1.113,69398,25692,False
+All 14 counties,2018,3. + education,-10.558,1.066,70401,26519,False
+All 14 counties,2019,3. + education,-9.84,1.065,70275,25851,False
+All 14 counties,2021,3. + education,-10.7,1.228,65073,25093,False
+All 14 counties,2022,3. + education,-9.938,1.25,74563,28175,False
+All 14 counties,2023,3. + education,-10.672,1.005,77199,30011,False
+All 14 counties,2024,3. + education,-10.303,1.16,73222,29060,False

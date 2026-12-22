@@ -252,6 +252,9 @@ def main() -> None:
         "11_living_wage_budget": tidy(budget),
         "12_wage_gap_controls": gap.gap_table(acs),
     }
+    for name in ("13_yearly_earnings_gap", "14_yearly_wage_gap", "15_change_in_wage_gap",
+                 "16_yearly_source_check"):  # from the yearly step
+        tables[name] = pd.read_csv(TABLES / f"{name}.csv")
     TABLES.mkdir(parents=True, exist_ok=True)
     for name, t in tables.items():
         t.round(3).to_csv(TABLES / f"{name}.csv", index=False)

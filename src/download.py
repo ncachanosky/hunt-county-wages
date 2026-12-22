@@ -1,7 +1,7 @@
 """Download the public source files into data/raw. Finished files are reused."""
 import requests
 
-from .config import ACS_YEAR, COUNTIES, NO_COUNTY, RAW, STATE, YEAR
+from .config import ACS_YEAR, ACS_YEARS, COUNTIES, NO_COUNTY, RAW, STATE, YEAR
 
 QWI = "https://lehd.ces.census.gov/data/qwi/latest_release/tx"
 PUMS = f"https://www2.census.gov/programs-surveys/acs/data/pums/{ACS_YEAR}/5-Year"
@@ -20,6 +20,11 @@ FILES = {
                            f"p60/290/SPM-pov-threshold-{YEAR}.xlsx",
     "tract_to_puma.txt": "https://www2.census.gov/geo/docs/maps-data/data/rel2020/"
                          "2020_Census_Tract_to_2020_PUMA.txt",
+    # 1-year ACS files and the 2010 PUMAs they use through 2021, for the yearly gap
+    **{f"acs_persons_{y}.zip": "https://www2.census.gov/programs-surveys/acs/data/pums/"
+                               f"{y}/1-Year/csv_ptx.zip" for y in ACS_YEARS},
+    "tract_to_puma_2010.txt": "https://www2.census.gov/geo/docs/maps-data/data/rel/"
+                              "2010_Census_Tract_to_2010_PUMA.txt",
     # HUD Fair Market Rents, FY 2026, and the 2025 Texas child care price survey
     "fmr.xlsx": "https://www.huduser.gov/portal/datasets/fmr/fmr2026/"
                 "FY26_FMRs_revised.xlsx",

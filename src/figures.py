@@ -202,8 +202,83 @@ def el_paso_against_dallas() -> None:
     save(fig, "6_el_paso_against_dallas")
 
 
+def panels(count: int, title: str, subtitle: str, source: str, height: float):
+    """Small panels side by side, two per row, with the shared title and source."""
+    fig, axes = plt.subplots(count // 2, 2, figsize=(10, height), sharex=True, sharey=True)
+    fig.subplots_adjust(left=.07, right=.97, top=1 - 1.6 / height, bottom=1.1 / height,
+                        hspace=.28, wspace=.08)
+    fig.text(.02, 1 - .32 / height, title, fontsize=15, fontweight="bold", va="center")
+    fig.text(.02, 1 - .64 / height, subtitle, color=QUIET, va="center")
+    fig.text(.02, .35 / height, source, fontsize=9, color=QUIET, va="center")
+    for ax in axes.flat:
+        ax.grid(axis="y")
+        ax.tick_params(length=0)
+        ax.yaxis.set_major_formatter("{x:.0f}%")
+    return fig, axes.flat
+
+
+def yearly_line(ax, d, gap: str, moe: str | None, label: str, color: str) -> None:
+    """A line by year with its margin of error, broken where a year is missing."""
+    d = d.set_index("year").reindex(range(d["year"].min(), d["year"].max() + 1))
+    if moe:
+        ax.fill_between(d.index, -d[gap] - d[moe], -d[gap] + d[moe], color=color, alpha=.13, lw=0)
+    ax.plot(d.index, -d[gap], color=color, lw=2, marker="o", ms=5, label=label)
+
+
+def shared_legend(fig, ax, height: float) -> None:
+    fig.legend(*ax.get_legend_handles_labels(), loc="center left", ncol=2, frameon=False,
+               bbox_to_anchor=(.01, 1 - .98 / height), handletextpad=.4, columnspacing=1.5)
+
+
+def gap_by_year() -> None:
+    d = results.read("14_yearly_wage_gap")
+    fig, axes = panels(4, "The raw gap has narrowed a little; the gap with controls has not",
+                       "How much less Hispanic workers earn per hour (%). Controls: industry, "
+                       "age, sex, full-time status, education",
+                       "Source: Census ACS 1-year microdata. No comparable 2020 data. Bands: 90% "
+                       "margins of error. Panels with several counties\ncompare workers inside "
+                       "the same county.", 7.6)
+    for ax, area in zip(axes, ("El Paso", "Hidalgo, Webb and Cameron", "Dallas",
+                               "Other 9 counties")):
+        for step, label, color in (("0. none", "Without controls", BLUE),
+                                   ("3. + education", "With controls", ORANGE)):
+            yearly_line(ax, d[(d["area"] == area) & (d["controls"] == step)], "gap_pct", "moe90",
+                        label, color)
+        border = area in BORDER or area.startswith(BORDER[1])
+        ax.set_facecolor(BAND if border else "white")
+        ax.set_title(area + (" (border)" if border else ""), loc="left", fontsize=11.5,
+                     fontweight="bold")
+        ax.set_ylim(0, 45)
+        ax.set_xticks(range(2012, 2025, 2))
+    shared_legend(fig, axes[0], 7.6)
+    save(fig, "7_gap_by_year")
+
+
+def sources_by_year() -> None:
+    d = results.read("16_yearly_source_check")
+    fig, axes = panels(2, "Employer records show a falling gap in El Paso; the survey shows a "
+                       "smaller change",
+                       "How much less Hispanic workers earn on average (%), all industries, "
+                       "no controls",
+                       "Sources: Census QWI (employer records, by place of work); ACS 1-year "
+                       "microdata (survey, by place of residence, people who\nworked 50 weeks or "
+                       "more, no federal jobs). No comparable 2020 survey data. Bands: 90% "
+                       "margins of error.", 5.4)
+    for ax, county in zip(axes, ("El Paso", "Dallas")):
+        g = d[d["county"] == county]
+        yearly_line(ax, g, "qwi_gap_pct", None, "Employer records (QWI)", BLUE)
+        yearly_line(ax, g.dropna(subset="acs_gap_pct"), "acs_gap_pct", "acs_moe90",
+                    "Household survey (ACS)", ORANGE)
+        ax.set_title(county, loc="left", fontsize=11.5, fontweight="bold")
+        ax.set_ylim(0, 60)
+        ax.set_xticks(range(2012, 2026, 2))
+    shared_legend(fig, axes[0], 5.4)
+    save(fig, "8_gap_by_year_two_sources")
+
+
 def main() -> None:
     FIGURES.mkdir(parents=True, exist_ok=True)
     for draw in (earnings_by_county, gap_with_and_without_controls, gap_step_by_step,
-                 living_wage_by_county, below_living_wage, el_paso_against_dallas):
+                 living_wage_by_county, below_living_wage, el_paso_against_dallas, gap_by_year,
+                 sources_by_year):
         draw()

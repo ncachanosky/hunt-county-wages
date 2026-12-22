@@ -64,6 +64,9 @@ SECTOR = {"31": "31-33", "32": "31-33", "33": "31-33", "44": "44-45", "45": "44-
 
 BASE_YEAR, YEAR = 2019, 2025  # QWI comparison years (all four quarters)
 ACS_YEAR = 2024               # last year of the 5-year ACS microdata file
+# 1-year ACS files for the yearly gap. Counties match PUMAs from 2012; Census released
+# only an experimental file for 2020.
+ACS_YEARS = [y for y in range(2012, 2025) if y != 2020]
 
 # Full-time, year-round work: 40 hours x 52 weeks.
 HOURS_PER_YEAR = 2080
@@ -82,7 +85,10 @@ LIVING_WAGE = "living wage (own estimate)"
 # CPI-U averages, all items (BLS, CUUR0000SA0). 2025 is the mean of 11 months: BLS
 # did not publish October because of the shutdown. They move ACS amounts from
 # 2024 dollars to the 2025 dollars of QWI and the poverty thresholds.
-CPI_2024, CPI_2025 = 313.689, 321.943
+CPI = {2012: 229.594, 2013: 232.957, 2014: 236.736, 2015: 237.017, 2016: 240.007,
+       2017: 245.120, 2018: 251.107, 2019: 255.657, 2021: 270.970, 2022: 292.655,
+       2023: 304.702, 2024: 313.689, 2025: 321.943}
+CPI_2024, CPI_2025 = CPI[2024], CPI[2025]
 
 # ACS hourly wages outside this range are treated as reporting errors.
 HOURLY_RANGE = (2, 500)

@@ -3,7 +3,7 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from src import acs, gap, living_wage, qwi, tables, thresholds
+from src import acs, gap, living_wage, qwi, tables, thresholds, yearly
 from src.config import YEAR
 
 
@@ -96,3 +96,18 @@ def test_gap_recovers_a_known_difference():
     d[["PWGTP"] + acs.REPLICATES] = 1.0
     x, ends = gap.design(d.assign(full_time=rng.random(n) > .3))
     assert gap.estimate(d, x[:, :ends[3]])[0] == pytest.approx(100 * (np.exp(-.2) - 1), abs=.1)
+
+
+def test_weeks_worked_agree_in_old_and_new_files():
+    new = yearly.weeks_worked(pd.DataFrame({"WKWN": [52, 50, 49, 44, 30, 20, 5, np.nan]}))
+    old = yearly.weeks_worked(pd.DataFrame({"WKW": [1, 1, 2, 3, 4, 5, 6, np.nan]}))
+    pd.testing.assert_series_equal(new, old, check_names=False)
+
+
+def test_change_in_gap_combines_independent_years():
+    years = [y for p in yearly.PERIODS.values() for y in p]
+    t = pd.DataFrame({"area": "x", "controls": "0. none", "year": years,
+                      "gap_pct": [-30.0] * 3 + [-20.0] * 3, "moe90": 3.0})
+    row = yearly.change(t).iloc[0]
+    assert row["change"] == pytest.approx(10)
+    assert row["moe90"] == pytest.approx(3 * np.sqrt(6) / 3)
