@@ -70,10 +70,21 @@ def sheets() -> list:
     }).reset_index().drop(columns="industry").rename(
         columns={"county": "County", "industry_name": "Industry"})
 
+    s = results.households_below()
+    poor = results.households_below("1x poverty threshold")
+    households = pd.DataFrame({
+        "Hispanic (%)": s["share_below_pct h"], "± points": s["moe90 h"],
+        "Non-Hispanic (%)": s["share_below_pct n"], "± points ": s["moe90 n"],
+        "Hispanic below the poverty line (%)": poor["share_below_pct h"],
+        "Non-Hispanic below the poverty line (%)": poor["share_below_pct n"], SMALL: flag(s),
+    }).reset_index().drop(columns="industry").rename(
+        columns={"county": "County", "industry_name": "Industry"})
+
     order = {name: i for i, name in enumerate(NAMES.values())}
     rank = lambda col: col.map(lambda v: order.get(v, len(order))) if col.name == "County" else col
     industries = industries.sort_values("County", key=rank, kind="stable")
     below = below.sort_values("County", key=rank, kind="stable")
+    households = households.sort_values("County", key=rank, kind="stable")
     return [
         ("Gap and controls", "Hispanic hourly wage gap, without and with controls (% less)",
          f"{ACS} Workers aged 18 to 64. Controls add up from left to right. What remains is "
@@ -96,6 +107,11 @@ def sheets() -> list:
          f"{ACS} Compared with what each of two working parents with two children needs. "
          "Margins are 90%. The last column names groups with a small or imprecise sample.",
          below, "0"),
+        ("Households below 2x poverty",
+         "Full-time workers in households below twice the poverty line (%)",
+         f"{ACS} Total household income compared with twice the Census poverty threshold for that "
+         "household's own size, tenure and metro area. Margins are 90%. The last column names "
+         "groups with a small or imprecise sample.", households, "0"),
     ]
 
 
