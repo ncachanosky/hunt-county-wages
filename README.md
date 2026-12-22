@@ -1,8 +1,8 @@
 # Hunt-county-wages
 
 Hunt Institute wage report: Hispanic and non-Hispanic earnings compared with local
-costs, by industry, in 14 Texas counties. All data come from federal statistical
-agencies: Census, BLS and BEA.
+costs, by industry, in 14 Texas counties. All inputs are
+public data from federal agencies, plus the State of Texas child care price survey.
 
 ## Run it
 
@@ -17,21 +17,41 @@ The first run downloads about 1.8 GB into `data/raw`. Later runs reuse the files
 delete one to get its latest release. Counties, industries and years are set in
 `src/config.py`.
 
-## The local cost threshold
+## Three benchmarks
 
-There is no official living wage. The study uses the Census Bureau's
+Earnings are compared with the Census poverty threshold, twice that threshold, and
+our own living wage. The last one is **our estimate, not an official figure**: no
+federal agency publishes a living wage.
+
+**Poverty thresholds.** The Census
 [Supplemental Poverty Measure](https://www2.census.gov/programs-surveys/demo/tables/p60/290/)
-(SPM) thresholds for 2025, which vary by metro area (through rents), housing tenure
-and family size. Read them with three points in mind:
+thresholds for 2025 vary by metro area (through rents), tenure and family size. They
+cover food, clothing, housing, utilities, phone and internet, plus a little more, and
+leave out taxes, child care, commuting and medical costs. Tables 7 to 9 use the renter
+threshold. The 2x line is a common low-income marker.
 
-- They cover food, clothing, housing, utilities, phone and internet, plus a little
-  more. They leave out taxes, child care, commuting and medical costs. Census
-  subtracts those from income instead; this study compares income and wages **before**
-  those costs, so the shares below the threshold are understated.
-- A poverty threshold is a much lower bar than a living wage. Every result is shown
-  at 1x and 2x the threshold. The 2x line is a common low-income marker, not an
-  official living wage.
-- Counties in one metro area share a threshold.
+**Living wage.** The hourly pay each adult needs, working 2,080 hours a year, to cover
+a basic budget and federal taxes. The structure follows the public
+[MIT method](https://livingwage.mit.edu/pages/methodology).
+
+| Item | Source | Varies by |
+|---|---|---|
+| Housing | HUD Fair Market Rents, FY 2026; ACS rents split metros into counties | County |
+| Child care | 2025 Texas Child Care Market Rate Survey, median center price | Workforce area |
+| Food | USDA Low-Cost Food Plan, December 2025 | Metro prices (BEA) |
+| Transport, medical, phone, other needs, recreation | BLS Consumer Expenditure Survey, 2025 (from FRED) | Metro prices (BEA), except phone |
+| Internet | FCC Urban Rate Survey, 2025 | National |
+| Health premium | AHRQ MEPS-IC, 2025 employee contribution | Texas |
+| Taxes | 2025 federal income and payroll tax, with the earned income, child and child care credits | Family |
+
+Choices that matter: children are 4, 9 and 15; the 15-year-old needs no paid care; a
+family with one of two adults working needs no paid care; new vehicles, education and
+eating out are left out; spending items are averages for households of that size, not
+minimum needs. The estimate has no margin of error.
+
+Checked against the values MIT publishes for El Paso, Dallas, Travis and Webb (12
+families each), ours is about 10% lower on average. The gap is largest, near 20%, with three
+children, where MIT adds care for the teenager.
 
 ## Tables
 
@@ -45,10 +65,12 @@ All are in `output/tables`, as CSV files and together in `all_tables.xlsx`.
 | `4_acs_wages_households` | Median hourly wage and household size | ACS |
 | `5_household_types` | Workers by household type | ACS |
 | `6_qwi_vs_qcew` | Check of private QWI jobs against QCEW, and jobs without a county | QWI, QCEW |
-| `7_thresholds` | Threshold and hourly pay needed, by family | SPM |
-| `8_earnings_vs_threshold` | Average earnings as % of the threshold | QWI, SPM |
-| `9_workers_paid_below` | Share of workers with an hourly wage below what a family needs | ACS, SPM |
-| `10_households_below` | Share of workers whose household income is below its own threshold | ACS, SPM |
+| `7_benchmarks` | Pay needed under the three benchmarks, four family types | SPM, own estimate |
+| `8_earnings_vs_benchmarks` | Average earnings as % of each benchmark | QWI, SPM, own estimate |
+| `9_workers_paid_below` | Share of workers paid less than each benchmark | ACS, SPM, own estimate |
+| `10_households_below` | Share of workers whose household income is below 1x and 2x its own threshold | ACS, SPM |
+| `11_living_wage_budget` | Living wage budget by item, 12 family types | See above |
+| `12_wage_gap_controls` | Hispanic wage gap as controls are added | ACS |
 
 ## Why QWI job counts exceed QCEW
 
@@ -75,8 +97,7 @@ subsector each: scientific research (NAICS 5417) and educational support service
 - **QWI earnings** are average monthly earnings in full-quarter jobs (`EarnS`),
   averaged over four quarters. Private, state and local employers; federal jobs
   and the self-employed are not covered. Jobs are counted where people work.
-- **Hourly pay needed** is the annual threshold / 2,080 hours / working adults. Tables
-  7 to 9 use the renter threshold.
+- **Hourly pay needed** is the annual amount / 2,080 hours / working adults.
 - **ACS hourly wage** is annual wages / (weeks x usual hours), 2020–2024 pooled, in
   2025 dollars. Employees only, counted where they live.
 - **Household income below threshold** compares total household income with the
@@ -88,3 +109,6 @@ subsector each: scientific research (NAICS 5417) and educational support service
 - **Price parities** are for metro areas, so counties in one metro share a value.
 - **The gap decomposition** is accounting. It covers all sectors and does not control
   for education, age, occupation or hours.
+- **The wage gap with controls** (table 12) comes from weighted regressions of the log
+  hourly wage for workers aged 18 to 64. What remains is unexplained, not a measure of
+  discrimination, and occupation may itself be an outcome of unequal access.

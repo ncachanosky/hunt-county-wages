@@ -1,0 +1,169 @@
+county,family,benchmark,annual_amount,monthly_per_worker,hourly_per_worker
+El Paso,1 adult,1x poverty threshold,17049.415,1420.785,8.197
+El Paso,1 adult,2x poverty threshold,34098.831,2841.569,16.394
+El Paso,1 adult,living wage (own estimate),34238.541,2853.212,16.461
+El Paso,"1 adult, 2 children",1x poverty threshold,30543.512,2545.293,14.684
+El Paso,"1 adult, 2 children",2x poverty threshold,61087.025,5090.585,29.369
+El Paso,"1 adult, 2 children",living wage (own estimate),72273.654,6022.804,34.747
+El Paso,"2 adults (1 working), 2 children",1x poverty threshold,36787.0,3065.583,17.686
+El Paso,"2 adults (1 working), 2 children",2x poverty threshold,73574.0,6131.167,35.372
+El Paso,"2 adults (1 working), 2 children",living wage (own estimate),56649.978,4720.832,27.236
+El Paso,"2 adults (both working), 2 children",1x poverty threshold,36787.0,1532.792,8.843
+El Paso,"2 adults (both working), 2 children",2x poverty threshold,73574.0,3065.583,17.686
+El Paso,"2 adults (both working), 2 children",living wage (own estimate),80939.54,3372.481,19.457
+Harris,1 adult,1x poverty threshold,19506.697,1625.558,9.378
+Harris,1 adult,2x poverty threshold,39013.393,3251.116,18.756
+Harris,1 adult,living wage (own estimate),42036.48,3503.04,20.21
+Harris,"1 adult, 2 children",1x poverty threshold,34945.657,2912.138,16.801
+Harris,"1 adult, 2 children",2x poverty threshold,69891.315,5824.276,33.602
+Harris,"1 adult, 2 children",living wage (own estimate),85495.219,7124.602,41.103
+Harris,"2 adults (1 working), 2 children",1x poverty threshold,42089.0,3507.417,20.235
+Harris,"2 adults (1 working), 2 children",2x poverty threshold,84178.0,7014.833,40.47
+Harris,"2 adults (1 working), 2 children",living wage (own estimate),67288.962,5607.413,32.35
+Harris,"2 adults (both working), 2 children",1x poverty threshold,42089.0,1753.708,10.118
+Harris,"2 adults (both working), 2 children",2x poverty threshold,84178.0,3507.417,20.235
+Harris,"2 adults (both working), 2 children",living wage (own estimate),94875.963,3953.165,22.807
+Dallas,1 adult,1x poverty threshold,20799.295,1733.275,10.0
+Dallas,1 adult,2x poverty threshold,41598.59,3466.549,19.999
+Dallas,1 adult,living wage (own estimate),45893.853,3824.488,22.064
+Dallas,"1 adult, 2 children",1x poverty threshold,37261.308,3105.109,17.914
+Dallas,"1 adult, 2 children",2x poverty threshold,74522.617,6210.218,35.828
+Dallas,"1 adult, 2 children",living wage (own estimate),91797.043,7649.754,44.133
+Dallas,"2 adults (1 working), 2 children",1x poverty threshold,44878.0,3739.833,21.576
+Dallas,"2 adults (1 working), 2 children",2x poverty threshold,89756.0,7479.667,43.152
+Dallas,"2 adults (1 working), 2 children",living wage (own estimate),73365.753,6113.813,35.272
+Dallas,"2 adults (both working), 2 children",1x poverty threshold,44878.0,1869.917,10.788
+Dallas,"2 adults (both working), 2 children",2x poverty threshold,89756.0,3739.833,21.576
+Dallas,"2 adults (both working), 2 children",living wage (own estimate),101281.266,4220.053,24.346
+Tarrant,1 adult,1x poverty threshold,20799.295,1733.275,10.0
+Tarrant,1 adult,2x poverty threshold,41598.59,3466.549,19.999
+Tarrant,1 adult,living wage (own estimate),44908.79,3742.399,21.591
+Tarrant,"1 adult, 2 children",1x poverty threshold,37261.308,3105.109,17.914
+Tarrant,"1 adult, 2 children",2x poverty threshold,74522.617,6210.218,35.828
+Tarrant,"1 adult, 2 children",living wage (own estimate),90816.608,7568.051,43.662
+Tarrant,"2 adults (1 working), 2 children",1x poverty threshold,44878.0,3739.833,21.576
+Tarrant,"2 adults (1 working), 2 children",2x poverty threshold,89756.0,7479.667,43.152
+Tarrant,"2 adults (1 working), 2 children",living wage (own estimate),71718.913,5976.576,34.48
+Tarrant,"2 adults (both working), 2 children",1x poverty threshold,44878.0,1869.917,10.788
+Tarrant,"2 adults (both working), 2 children",2x poverty threshold,89756.0,3739.833,21.576
+Tarrant,"2 adults (both working), 2 children",living wage (own estimate),100300.831,4179.201,24.111
+Bexar,1 adult,1x poverty threshold,19232.79,1602.732,9.247
+Bexar,1 adult,2x poverty threshold,38465.58,3205.465,18.493
+Bexar,1 adult,living wage (own estimate),38061.814,3171.818,18.299
+Bexar,"1 adult, 2 children",1x poverty threshold,34454.962,2871.247,16.565
+Bexar,"1 adult, 2 children",2x poverty threshold,68909.924,5742.494,33.13
+Bexar,"1 adult, 2 children",living wage (own estimate),81378.818,6781.568,39.124
+Bexar,"2 adults (1 working), 2 children",1x poverty threshold,41498.0,3458.167,19.951
+Bexar,"2 adults (1 working), 2 children",2x poverty threshold,82996.0,6916.333,39.902
+Bexar,"2 adults (1 working), 2 children",living wage (own estimate),61251.055,5104.255,29.448
+Bexar,"2 adults (both working), 2 children",1x poverty threshold,41498.0,1729.083,9.975
+Bexar,"2 adults (both working), 2 children",2x poverty threshold,82996.0,3458.167,19.951
+Bexar,"2 adults (both working), 2 children",living wage (own estimate),90044.705,3751.863,21.645
+Travis,1 adult,1x poverty threshold,21767.006,1813.917,10.465
+Travis,1 adult,2x poverty threshold,43534.012,3627.834,20.93
+Travis,1 adult,living wage (own estimate),44042.459,3670.205,21.174
+Travis,"1 adult, 2 children",1x poverty threshold,38994.933,3249.578,18.748
+Travis,"1 adult, 2 children",2x poverty threshold,77989.866,6499.156,37.495
+Travis,"1 adult, 2 children",living wage (own estimate),94003.682,7833.64,45.194
+Travis,"2 adults (1 working), 2 children",1x poverty threshold,46966.0,3913.833,22.58
+Travis,"2 adults (1 working), 2 children",2x poverty threshold,93932.0,7827.667,45.16
+Travis,"2 adults (1 working), 2 children",living wage (own estimate),69893.05,5824.421,33.602
+Travis,"2 adults (both working), 2 children",1x poverty threshold,46966.0,1956.917,11.29
+Travis,"2 adults (both working), 2 children",2x poverty threshold,93932.0,3913.833,22.58
+Travis,"2 adults (both working), 2 children",living wage (own estimate),102669.569,4277.899,24.68
+Collin,1 adult,1x poverty threshold,20799.295,1733.275,10.0
+Collin,1 adult,2x poverty threshold,41598.59,3466.549,19.999
+Collin,1 adult,living wage (own estimate),50864.483,4238.707,24.454
+Collin,"1 adult, 2 children",1x poverty threshold,37261.308,3105.109,17.914
+Collin,"1 adult, 2 children",2x poverty threshold,74522.617,6210.218,35.828
+Collin,"1 adult, 2 children",living wage (own estimate),100945.425,8412.119,48.531
+Collin,"2 adults (1 working), 2 children",1x poverty threshold,44878.0,3739.833,21.576
+Collin,"2 adults (1 working), 2 children",2x poverty threshold,89756.0,7479.667,43.152
+Collin,"2 adults (1 working), 2 children",living wage (own estimate),79432.937,6619.411,38.189
+Collin,"2 adults (both working), 2 children",1x poverty threshold,44878.0,1869.917,10.788
+Collin,"2 adults (both working), 2 children",2x poverty threshold,89756.0,3739.833,21.576
+Collin,"2 adults (both working), 2 children",living wage (own estimate),109862.452,4577.602,26.409
+Denton,1 adult,1x poverty threshold,20799.295,1733.275,10.0
+Denton,1 adult,2x poverty threshold,41598.59,3466.549,19.999
+Denton,1 adult,living wage (own estimate),48144.509,4012.042,23.146
+Denton,"1 adult, 2 children",1x poverty threshold,37261.308,3105.109,17.914
+Denton,"1 adult, 2 children",2x poverty threshold,74522.617,6210.218,35.828
+Denton,"1 adult, 2 children",living wage (own estimate),97153.478,8096.123,46.708
+Denton,"2 adults (1 working), 2 children",1x poverty threshold,44878.0,3739.833,21.576
+Denton,"2 adults (1 working), 2 children",2x poverty threshold,89756.0,7479.667,43.152
+Denton,"2 adults (1 working), 2 children",living wage (own estimate),76112.918,6342.743,36.593
+Denton,"2 adults (both working), 2 children",1x poverty threshold,44878.0,1869.917,10.788
+Denton,"2 adults (both working), 2 children",2x poverty threshold,89756.0,3739.833,21.576
+Denton,"2 adults (both working), 2 children",living wage (own estimate),106542.433,4439.268,25.611
+Fort Bend,1 adult,1x poverty threshold,19506.697,1625.558,9.378
+Fort Bend,1 adult,2x poverty threshold,39013.393,3251.116,18.756
+Fort Bend,1 adult,living wage (own estimate),46405.42,3867.118,22.31
+Fort Bend,"1 adult, 2 children",1x poverty threshold,34945.657,2912.138,16.801
+Fort Bend,"1 adult, 2 children",2x poverty threshold,69891.315,5824.276,33.602
+Fort Bend,"1 adult, 2 children",living wage (own estimate),90864.237,7572.02,43.685
+Fort Bend,"2 adults (1 working), 2 children",1x poverty threshold,42089.0,3507.417,20.235
+Fort Bend,"2 adults (1 working), 2 children",2x poverty threshold,84178.0,7014.833,40.47
+Fort Bend,"2 adults (1 working), 2 children",living wage (own estimate),73982.69,6165.224,35.569
+Fort Bend,"2 adults (both working), 2 children",1x poverty threshold,42089.0,1753.708,10.118
+Fort Bend,"2 adults (both working), 2 children",2x poverty threshold,84178.0,3507.417,20.235
+Fort Bend,"2 adults (both working), 2 children",living wage (own estimate),100244.982,4176.874,24.097
+Hidalgo,1 adult,1x poverty threshold,16604.027,1383.669,7.983
+Hidalgo,1 adult,2x poverty threshold,33208.055,2767.338,15.965
+Hidalgo,1 adult,living wage (own estimate),34552.169,2879.347,16.612
+Hidalgo,"1 adult, 2 children",1x poverty threshold,29745.613,2478.801,14.301
+Hidalgo,"1 adult, 2 children",2x poverty threshold,59491.227,4957.602,28.602
+Hidalgo,"1 adult, 2 children",living wage (own estimate),72686.846,6057.237,34.946
+Hidalgo,"2 adults (1 working), 2 children",1x poverty threshold,35826.0,2985.5,17.224
+Hidalgo,"2 adults (1 working), 2 children",2x poverty threshold,71652.0,5971.0,34.448
+Hidalgo,"2 adults (1 working), 2 children",living wage (own estimate),54085.122,4507.094,26.002
+Hidalgo,"2 adults (both working), 2 children",1x poverty threshold,35826.0,1492.75,8.612
+Hidalgo,"2 adults (both working), 2 children",2x poverty threshold,71652.0,2985.5,17.224
+Hidalgo,"2 adults (both working), 2 children",living wage (own estimate),81352.733,3389.697,19.556
+Montgomery,1 adult,1x poverty threshold,19506.697,1625.558,9.378
+Montgomery,1 adult,2x poverty threshold,39013.393,3251.116,18.756
+Montgomery,1 adult,living wage (own estimate),43555.003,3629.584,20.94
+Montgomery,"1 adult, 2 children",1x poverty threshold,34945.657,2912.138,16.801
+Montgomery,"1 adult, 2 children",2x poverty threshold,69891.315,5824.276,33.602
+Montgomery,"1 adult, 2 children",living wage (own estimate),87361.342,7280.112,42.001
+Montgomery,"2 adults (1 working), 2 children",1x poverty threshold,42089.0,3507.417,20.235
+Montgomery,"2 adults (1 working), 2 children",2x poverty threshold,84178.0,7014.833,40.47
+Montgomery,"2 adults (1 working), 2 children",living wage (own estimate),69817.938,5818.161,33.566
+Montgomery,"2 adults (both working), 2 children",1x poverty threshold,42089.0,1753.708,10.118
+Montgomery,"2 adults (both working), 2 children",2x poverty threshold,84178.0,3507.417,20.235
+Montgomery,"2 adults (both working), 2 children",living wage (own estimate),96742.087,4030.92,23.255
+Williamson,1 adult,1x poverty threshold,21767.006,1813.917,10.465
+Williamson,1 adult,2x poverty threshold,43534.012,3627.834,20.93
+Williamson,1 adult,living wage (own estimate),43722.726,3643.561,21.021
+Williamson,"1 adult, 2 children",1x poverty threshold,38994.933,3249.578,18.748
+Williamson,"1 adult, 2 children",2x poverty threshold,77989.866,6499.156,37.495
+Williamson,"1 adult, 2 children",living wage (own estimate),89056.84,7421.403,42.816
+Williamson,"2 adults (1 working), 2 children",1x poverty threshold,46966.0,3913.833,22.58
+Williamson,"2 adults (1 working), 2 children",2x poverty threshold,93932.0,7827.667,45.16
+Williamson,"2 adults (1 working), 2 children",living wage (own estimate),69348.628,5779.052,33.341
+Williamson,"2 adults (both working), 2 children",1x poverty threshold,46966.0,1956.917,11.29
+Williamson,"2 adults (both working), 2 children",2x poverty threshold,93932.0,3913.833,22.58
+Williamson,"2 adults (both working), 2 children",living wage (own estimate),97722.727,4071.78,23.491
+Webb,1 adult,1x poverty threshold,16886.74,1407.228,8.119
+Webb,1 adult,2x poverty threshold,33773.48,2814.457,16.237
+Webb,1 adult,living wage (own estimate),36254.72,3021.227,17.43
+Webb,"1 adult, 2 children",1x poverty threshold,30252.084,2521.007,14.544
+Webb,"1 adult, 2 children",2x poverty threshold,60504.168,5042.014,29.089
+Webb,"1 adult, 2 children",living wage (own estimate),71960.026,5996.669,34.596
+Webb,"2 adults (1 working), 2 children",1x poverty threshold,36436.0,3036.333,17.517
+Webb,"2 adults (1 working), 2 children",2x poverty threshold,72872.0,6072.667,35.035
+Webb,"2 adults (1 working), 2 children",living wage (own estimate),56062.607,4671.884,26.953
+Webb,"2 adults (both working), 2 children",1x poverty threshold,36436.0,1518.167,8.759
+Webb,"2 adults (both working), 2 children",2x poverty threshold,72872.0,3036.333,17.517
+Webb,"2 adults (both working), 2 children",living wage (own estimate),80625.913,3359.413,19.381
+Cameron,1 adult,1x poverty threshold,16193.399,1349.45,7.785
+Cameron,1 adult,2x poverty threshold,32386.798,2698.9,15.571
+Cameron,1 adult,living wage (own estimate),33521.677,2793.473,16.116
+Cameron,"1 adult, 2 children",1x poverty threshold,29009.985,2417.499,13.947
+Cameron,"1 adult, 2 children",2x poverty threshold,58019.97,4834.998,27.894
+Cameron,"1 adult, 2 children",living wage (own estimate),75987.406,6332.284,36.532
+Cameron,"2 adults (1 working), 2 children",1x poverty threshold,34940.0,2911.667,16.798
+Cameron,"2 adults (1 working), 2 children",2x poverty threshold,69880.0,5823.333,33.596
+Cameron,"2 adults (1 working), 2 children",living wage (own estimate),53830.595,4485.883,25.88
+Cameron,"2 adults (both working), 2 children",1x poverty threshold,34940.0,1455.833,8.399
+Cameron,"2 adults (both working), 2 children",2x poverty threshold,69880.0,2911.667,16.798
+Cameron,"2 adults (both working), 2 children",living wage (own estimate),84653.293,3527.221,20.349

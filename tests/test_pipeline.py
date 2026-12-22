@@ -3,7 +3,7 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from src import acs, qwi, tables, thresholds
+from src import acs, gap, living_wage, qwi, tables, thresholds
 from src.config import YEAR
 
 
@@ -54,3 +54,44 @@ def test_replicate_error_is_zero_when_weights_agree():
 def test_hourly_need_splits_between_workers():
     assert thresholds.hourly(41600, 1) == 20
     assert thresholds.hourly(41600, 2) == 10
+
+
+def test_tax_single_worker():
+    # Taxable 24,250: 1,192.50 + 1,479.00 income tax, plus 3,060 payroll tax
+    assert living_wage.net_tax(40000, 1, 0, 0) == pytest.approx(5731.5)
+
+
+def test_tax_single_parent_with_credits():
+    # Income tax 4,505 less child care credit 1,200 and Child Tax Credit 4,400
+    # (1,095 refunded); above the earned income credit range; payroll tax 4,896
+    assert living_wage.net_tax(64000, 1, 2, 14000) == pytest.approx(3801)
+
+
+@pytest.mark.parametrize("wages,adults,children,credit", [
+    (15000, 1, 1, 4328), (50434, 1, 1, 0), (57310, 1, 2, 0), (68675, 2, 3, 0)])
+def test_earned_income_credit_matches_irs_limits(wages, adults, children, credit):
+    rate_in, most, rate_out, start, joint = living_wage.EITC[children]
+    start = joint if adults == 2 else start
+    got = max(0, min(rate_in * wages, most) - rate_out * max(0, wages - start))
+    assert got == pytest.approx(credit, abs=1)
+
+
+def test_gross_pay_covers_the_budget():
+    gross = living_wage.gross_needed(50000, 7913, 1, 2, 14000)
+    wages = gross - 7913
+    assert wages - living_wage.net_tax(wages, 1, 2, 14000) == pytest.approx(50000, abs=1)
+
+
+def test_gap_recovers_a_known_difference():
+    rng = np.random.default_rng(1)
+    n = 4000
+    d = pd.DataFrame({
+        "ethnicity": np.where(np.arange(n) % 2, "Hispanic", "Not Hispanic"),
+        "industry": rng.choice(["23", "54"], n), "AGEP": rng.integers(18, 65, n),
+        "SEX": rng.integers(1, 3, n), "SCHL": rng.choice([12, 16, 19, 21, 23], n),
+        "NATIVITY": rng.integers(1, 3, n), "CIT": rng.integers(1, 6, n),
+        "ENG": np.nan, "SOCP": rng.choice(["11", "47"], n), "full_time": True})
+    d["hourly_wage"] = np.exp(3 + 0.01 * d["AGEP"] - 0.2 * (d["ethnicity"] == "Hispanic"))
+    d[["PWGTP"] + acs.REPLICATES] = 1.0
+    x, ends = gap.design(d.assign(full_time=rng.random(n) > .3))
+    assert gap.estimate(d, x[:, :ends[2]])[0] == pytest.approx(100 * (np.exp(-.2) - 1), abs=.1)

@@ -8,6 +8,7 @@ from . import thresholds
 from .config import CLEAN, CPI_2024, CPI_2025, HOURLY_RANGE, NAMES, RAW
 
 REPLICATES = [f"PWGTP{i}" for i in range(1, 81)]
+CONTROLS = ["SEX", "SCHL", "NATIVITY", "CIT", "ENG", "SOCP"]
 
 
 def puma_to_county() -> dict:
@@ -41,8 +42,8 @@ def household_type(adults, children) -> np.ndarray:
 def main() -> None:
     county = puma_to_county()
     cols = ["SERIALNO", "PUMA", "PWGTP", "ADJINC", "AGEP", "COW", "WAGP", "WKHP",
-            "WKWN", "HISP", "NAICSP"] + REPLICATES
-    text = {"SERIALNO": str, "PUMA": str, "NAICSP": str}
+            "WKWN", "HISP", "NAICSP"] + CONTROLS + REPLICATES
+    text = {"SERIALNO": str, "PUMA": str, "NAICSP": str, "SOCP": str}
     with zipfile.ZipFile(RAW / "acs_persons.zip") as z:
         name = next(n for n in z.namelist() if n.startswith("psam_p"))
         parts = []
@@ -90,4 +91,4 @@ def main() -> None:
     d["full_time"] = (d["WKHP"] >= 35) & (d["WKWN"] >= 50)
     CLEAN.mkdir(parents=True, exist_ok=True)
     d[["county", "industry", "ethnicity", "full_time", "hourly_wage", "household_size",
-       "household_type", "income_to_threshold", "PWGTP"] + REPLICATES].to_pickle(CLEAN / "acs_workers.pkl")
+       "household_type", "income_to_threshold", "AGEP", "PWGTP"] + CONTROLS + REPLICATES].to_pickle(CLEAN / "acs_workers.pkl")

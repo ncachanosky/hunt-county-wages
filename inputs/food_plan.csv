@@ -1,0 +1,9 @@
+# USDA Low-Cost Food Plan, monthly cost per person in a 4-person household, December 2025
+# https://fns-prod.azureedge.us/sites/default/files/resource-files/cnpp-costfood-3levels-dec2025.pdf
+person,monthly_cost
+child 4-5,173.50
+child 9-11,262.50
+female 14-18,262.40
+male 14-18,311.70
+female 19-50,267.80
+male 19-50,308.40

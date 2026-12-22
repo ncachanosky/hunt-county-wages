@@ -4,10 +4,10 @@ import zipfile
 import numpy as np
 import pandas as pd
 
-from . import thresholds
+from . import gap, living_wage, thresholds
 from .acs import REPLICATES
-from .config import (BASE_YEAR, CLEAN, COUNTIES, FAMILIES, INDUSTRIES, MAX_MOE,
-                     MIN_WORKERS, MULTIPLES, NAMES, NO_COUNTY, POOL, POOL_NAME, RAW,
+from .config import (BASE_YEAR, CLEAN, COUNTIES, FAMILIES, INDUSTRIES,
+                     LIVING_WAGE, MAX_MOE, MIN_WORKERS, MULTIPLES, NAMES, NO_COUNTY, POOL, POOL_NAME, RAW,
                      STATE, TABLES, YEAR)
 
 ORDER = list(NAMES.values()) + [POOL_NAME]
@@ -27,7 +27,8 @@ def tidy(d: pd.DataFrame) -> pd.DataFrame:
     if "industry" in d:
         d.insert(d.columns.get_loc("industry") + 1, "industry_name",
                  d["industry"].map(INDUSTRIES))
-    keys = [c for c in ("industry", "county", "ethnicity", "sample", "family", "multiple") if c in d]
+    keys = [c for c in ("industry", "county", "ethnicity", "sample", "family", "benchmark")
+            if c in d]
     return d.sort_values(keys).reset_index(drop=True)
 
 
@@ -167,25 +168,31 @@ def household_types(d: pd.DataFrame) -> pd.DataFrame:
     return tidy(s.reset_index().rename_axis(columns=None))
 
 
-def threshold_table() -> pd.DataFrame:
-    """Renter SPM threshold and hourly pay needed, by county and family."""
+def benchmark_table(budget: pd.DataFrame) -> pd.DataFrame:
+    """Pay each worker needs under every benchmark, by county and family.
+
+    The poverty lines use the renter threshold. The living wage is before tax.
+    """
+    line = thresholds.base()["renter"]
+    pay = budget.set_index(["county", "adults", "working_adults", "children"])
     rows = []
-    for c, line in thresholds.base()["renter"].items():
+    for c in NAMES.values():
         for family, (adults, workers, children) in FAMILIES.items():
-            for m in MULTIPLES:
-                annual = m * line * thresholds.scale(adults, children)
-                rows.append({"county": c, "family": family, "multiple": m,
-                             "annual_threshold": annual,
-                             "monthly_per_worker": annual / 12 / workers,
-                             "hourly_per_worker": thresholds.hourly(annual, workers)})
+            annual = {b: m * line[c] * thresholds.scale(adults, children)
+                      for b, m in MULTIPLES.items()}
+            annual[LIVING_WAGE] = pay.loc[(c, adults, workers, children), "annual_before_tax"]
+            for benchmark, a in annual.items():
+                rows.append({"county": c, "family": family, "benchmark": benchmark,
+                             "annual_amount": a, "monthly_per_worker": a / 12 / workers,
+                             "hourly_per_worker": thresholds.hourly(a, workers)})
     return tidy(pd.DataFrame(rows))
 
 
 def adequacy_table(earn: pd.DataFrame, t: pd.DataFrame) -> pd.DataFrame:
-    """Average QWI earnings as a percentage of the threshold."""
+    """Average QWI earnings as a percentage of each benchmark."""
     d = earn[["county", "industry", "ethnicity", "monthly_earnings"]].merge(
-        t[["county", "family", "multiple", "monthly_per_worker"]], on="county")
-    d["earnings_pct_of_threshold"] = 100 * d["monthly_earnings"] / d["monthly_per_worker"]
+        t[["county", "family", "benchmark", "monthly_per_worker"]], on="county")
+    d["earnings_pct_of_benchmark"] = 100 * d["monthly_earnings"] / d["monthly_per_worker"]
     return tidy(d)
 
 
@@ -201,10 +208,11 @@ def wage_below(d: pd.DataFrame, t: pd.DataFrame) -> pd.DataFrame:
     Pooled border counties compare each worker with their own county's threshold.
     """
     rows = []
-    for (family, m), x in t.groupby(["family", "multiple"]):
+    for (family, benchmark), x in t.groupby(["family", "benchmark"]):
         line = d["county"].map(x.set_index(x["county"].astype(str))["hourly_per_worker"])
         for key, g in cells(d.assign(line=line)):
-            rows.append(share_row({**key, "family": family, "multiple": m}, g,
+            rows.append(share_row({**key, "family": family,
+                                   "benchmark": benchmark}, g,
                                   g["hourly_wage"] < g["line"]))
     return tidy(pd.DataFrame(rows))
 
@@ -213,8 +221,8 @@ def household_below(d: pd.DataFrame) -> pd.DataFrame:
     """Share of workers whose household income is below its own threshold."""
     rows = []
     for key, g in cells(d[d["income_to_threshold"].notna()]):
-        for m in MULTIPLES:
-            rows.append(share_row({**key, "multiple": m}, g, g["income_to_threshold"] < m))
+        for benchmark, m in MULTIPLES.items():
+            rows.append(share_row({**key, "benchmark": benchmark}, g, g["income_to_threshold"] < m))
     return tidy(pd.DataFrame(rows))
 
 
@@ -222,7 +230,8 @@ def main() -> None:
     q, private, sub = (pd.read_csv(CLEAN / f"qwi_{n}.csv", dtype={"industry": str})
                        for n in ("sector", "sector_private", "subsector"))
     acs = pd.read_pickle(CLEAN / "acs_workers.pkl")
-    earn, needs = earnings_table(q), threshold_table()
+    budget = living_wage.budgets()
+    earn, needs = earnings_table(q), benchmark_table(budget)
     tables = {
         "1_earnings_by_ethnicity": earn,
         "2_subsectors": subsector_table(sub),
@@ -230,10 +239,12 @@ def main() -> None:
         "4_acs_wages_households": acs_profile(acs),
         "5_household_types": household_types(acs),
         "6_qwi_vs_qcew": qcew_check(private),
-        "7_thresholds": needs,
-        "8_earnings_vs_threshold": adequacy_table(earn, needs),
+        "7_benchmarks": needs,
+        "8_earnings_vs_benchmarks": adequacy_table(earn, needs),
         "9_workers_paid_below": wage_below(acs, needs),
         "10_households_below": household_below(acs),
+        "11_living_wage_budget": tidy(budget),
+        "12_wage_gap_controls": gap.gap_table(acs),
     }
     TABLES.mkdir(parents=True, exist_ok=True)
     for name, t in tables.items():

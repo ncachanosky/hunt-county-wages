@@ -1,0 +1,126 @@
+county,industry_name,controls,gap_pct,moe90,workers_in_sample,workers_in_smaller_group,use_with_caution
+All 14 counties,All five,1. industry,-31.563,0.547,162842,60420,False
+All 14 counties,All five,"2. + age, sex, full-time",-29.392,0.508,162842,60420,False
+All 14 counties,All five,3. + education,-14.133,0.635,162842,60420,False
+All 14 counties,All five,"4. + birthplace, citizenship, English",-10.155,0.869,162842,60420,False
+All 14 counties,All five,5. + occupation,-7.473,0.837,162842,60420,False
+All 14 counties,Construction,1. industry,-34.618,1.534,21717,7673,False
+All 14 counties,Construction,"2. + age, sex, full-time",-33.601,1.574,21717,7673,False
+All 14 counties,Construction,3. + education,-19.453,1.823,21717,7673,False
+All 14 counties,Construction,"4. + birthplace, citizenship, English",-13.368,2.818,21717,7673,False
+All 14 counties,Construction,5. + occupation,-8.316,3.008,21717,7673,False
+All 14 counties,Manufacturing,1. industry,-39.076,1.294,30110,11093,False
+All 14 counties,Manufacturing,"2. + age, sex, full-time",-36.233,1.292,30110,11093,False
+All 14 counties,Manufacturing,3. + education,-14.652,1.898,30110,11093,False
+All 14 counties,Manufacturing,"4. + birthplace, citizenship, English",-8.357,2.312,30110,11093,False
+All 14 counties,Manufacturing,5. + occupation,-5.769,2.275,30110,11093,False
+All 14 counties,"Professional, scientific and technical services",1. industry,-32.335,1.44,33657,6743,False
+All 14 counties,"Professional, scientific and technical services","2. + age, sex, full-time",-27.801,1.467,33657,6743,False
+All 14 counties,"Professional, scientific and technical services",3. + education,-17.311,1.525,33657,6743,False
+All 14 counties,"Professional, scientific and technical services","4. + birthplace, citizenship, English",-14.229,1.798,33657,6743,False
+All 14 counties,"Professional, scientific and technical services",5. + occupation,-12.701,1.89,33657,6743,False
+All 14 counties,Educational services,1. industry,-18.376,1.33,36496,13435,False
+All 14 counties,Educational services,"2. + age, sex, full-time",-17.784,1.257,36496,13435,False
+All 14 counties,Educational services,3. + education,-6.797,1.408,36496,13435,False
+All 14 counties,Educational services,"4. + birthplace, citizenship, English",-4.591,1.861,36496,13435,False
+All 14 counties,Educational services,5. + occupation,-3.632,1.834,36496,13435,False
+All 14 counties,Health care and social assistance,1. industry,-33.17,1.096,40862,15105,False
+All 14 counties,Health care and social assistance,"2. + age, sex, full-time",-29.848,1.115,40862,15105,False
+All 14 counties,Health care and social assistance,3. + education,-14.048,1.176,40862,15105,False
+All 14 counties,Health care and social assistance,"4. + birthplace, citizenship, English",-10.325,1.778,40862,15105,False
+All 14 counties,Health care and social assistance,5. + occupation,-7.13,1.801,40862,15105,False
+El Paso,All five,1. industry,-29.99,4.197,6259,1001,False
+El Paso,All five,"2. + age, sex, full-time",-27.799,3.88,6259,1001,False
+El Paso,All five,3. + education,-17.315,4.163,6259,1001,False
+El Paso,All five,"4. + birthplace, citizenship, English",-13.977,4.994,6259,1001,False
+El Paso,All five,5. + occupation,-11.671,4.912,6259,1001,False
+Harris,All five,1. industry,-29.95,1.068,35762,13940,False
+Harris,All five,"2. + age, sex, full-time",-27.741,1.126,35762,13940,False
+Harris,All five,3. + education,-10.289,1.4,35762,13940,False
+Harris,All five,"4. + birthplace, citizenship, English",-5.1,1.747,35762,13940,False
+Harris,All five,5. + occupation,-2.672,1.781,35762,13940,False
+Dallas,All five,1. industry,-29.609,1.693,22401,7545,False
+Dallas,All five,"2. + age, sex, full-time",-26.714,1.757,22401,7545,False
+Dallas,All five,3. + education,-8.427,2.016,22401,7545,False
+Dallas,All five,"4. + birthplace, citizenship, English",-2.049,2.227,22401,7545,False
+Dallas,All five,5. + occupation,0.613,2.243,22401,7545,False
+Tarrant,All five,1. industry,-28.013,1.848,18830,5013,False
+Tarrant,All five,"2. + age, sex, full-time",-25.121,1.8,18830,5013,False
+Tarrant,All five,3. + education,-10.728,2.277,18830,5013,False
+Tarrant,All five,"4. + birthplace, citizenship, English",-5.045,2.69,18830,5013,False
+Tarrant,All five,5. + occupation,-2.678,2.719,18830,5013,False
+Bexar,All five,1. industry,-23.078,2.282,15051,6501,False
+Bexar,All five,"2. + age, sex, full-time",-21.0,2.216,15051,6501,False
+Bexar,All five,3. + education,-8.717,2.442,15051,6501,False
+Bexar,All five,"4. + birthplace, citizenship, English",-8.53,3.042,15051,6501,False
+Bexar,All five,5. + occupation,-5.731,2.971,15051,6501,False
+Travis,All five,1. industry,-26.703,2.414,13213,2843,False
+Travis,All five,"2. + age, sex, full-time",-25.293,2.327,13213,2843,False
+Travis,All five,3. + education,-11.328,2.798,13213,2843,False
+Travis,All five,"4. + birthplace, citizenship, English",-8.779,3.236,13213,2843,False
+Travis,All five,5. + occupation,-7.403,3.101,13213,2843,False
+Collin,All five,1. industry,-25.601,4.203,11828,1362,False
+Collin,All five,"2. + age, sex, full-time",-21.706,4.371,11828,1362,False
+Collin,All five,3. + education,-7.869,3.929,11828,1362,False
+Collin,All five,"4. + birthplace, citizenship, English",-5.951,4.139,11828,1362,False
+Collin,All five,5. + occupation,-3.773,4.058,11828,1362,False
+Denton,All five,1. industry,-26.948,3.465,9873,1514,False
+Denton,All five,"2. + age, sex, full-time",-24.281,3.562,9873,1514,False
+Denton,All five,3. + education,-13.115,4.041,9873,1514,False
+Denton,All five,"4. + birthplace, citizenship, English",-9.573,4.26,9873,1514,False
+Denton,All five,5. + occupation,-6.799,4.198,9873,1514,False
+Fort Bend,All five,1. industry,-31.343,3.63,6193,1366,False
+Fort Bend,All five,"2. + age, sex, full-time",-27.06,3.747,6193,1366,False
+Fort Bend,All five,3. + education,-12.086,4.006,6193,1366,False
+Fort Bend,All five,"4. + birthplace, citizenship, English",-8.34,4.682,6193,1366,False
+Fort Bend,All five,5. + occupation,-5.049,4.418,6193,1366,False
+Hidalgo,All five,1. industry,-26.891,6.116,6258,547,False
+Hidalgo,All five,"2. + age, sex, full-time",-24.051,5.832,6258,547,False
+Hidalgo,All five,3. + education,-5.11,7.357,6258,547,False
+Hidalgo,All five,"4. + birthplace, citizenship, English",-5.844,7.19,6258,547,False
+Hidalgo,All five,5. + occupation,-1.486,7.746,6258,547,False
+Montgomery,All five,1. industry,-32.745,3.77,4771,1095,False
+Montgomery,All five,"2. + age, sex, full-time",-29.097,3.891,4771,1095,False
+Montgomery,All five,3. + education,-15.137,4.192,4771,1095,False
+Montgomery,All five,"4. + birthplace, citizenship, English",-10.338,6.399,4771,1095,False
+Montgomery,All five,5. + occupation,-6.279,6.412,4771,1095,False
+Williamson,All five,1. industry,-21.936,3.387,7105,1448,False
+Williamson,All five,"2. + age, sex, full-time",-19.646,3.512,7105,1448,False
+Williamson,All five,3. + education,-9.831,3.695,7105,1448,False
+Williamson,All five,"4. + birthplace, citizenship, English",-7.311,4.235,7105,1448,False
+Williamson,All five,5. + occupation,-4.397,4.435,7105,1448,False
+Webb,All five,1. industry,-35.694,9.003,1712,91,True
+Webb,All five,"2. + age, sex, full-time",-27.146,9.107,1712,91,True
+Webb,All five,3. + education,-13.971,9.298,1712,91,True
+Webb,All five,"4. + birthplace, citizenship, English",-21.378,11.936,1712,91,True
+Webb,All five,5. + occupation,-19.849,10.405,1712,91,True
+Cameron,All five,1. industry,-35.754,5.267,3586,432,False
+Cameron,All five,"2. + age, sex, full-time",-34.211,5.327,3586,432,False
+Cameron,All five,3. + education,-18.04,6.287,3586,432,False
+Cameron,All five,"4. + birthplace, citizenship, English",-14.583,7.217,3586,432,False
+Cameron,All five,5. + occupation,-10.115,6.824,3586,432,False
+El Paso,Construction,1. industry,-43.424,17.907,786,57,True
+El Paso,Construction,"2. + age, sex, full-time",-41.392,15.282,786,57,True
+El Paso,Construction,3. + education,-34.295,17.841,786,57,True
+El Paso,Construction,"4. + birthplace, citizenship, English",-37.814,18.772,786,57,True
+El Paso,Construction,5. + occupation,-31.686,15.878,786,57,True
+El Paso,Manufacturing,1. industry,-35.911,8.06,929,142,False
+El Paso,Manufacturing,"2. + age, sex, full-time",-33.292,7.555,929,142,False
+El Paso,Manufacturing,3. + education,-22.773,7.355,929,142,False
+El Paso,Manufacturing,"4. + birthplace, citizenship, English",-16.622,10.138,929,142,True
+El Paso,Manufacturing,5. + occupation,-13.797,11.249,929,142,True
+El Paso,"Professional, scientific and technical services",1. industry,-19.132,10.631,709,163,True
+El Paso,"Professional, scientific and technical services","2. + age, sex, full-time",-15.076,11.189,709,163,True
+El Paso,"Professional, scientific and technical services",3. + education,-8.91,12.128,709,163,True
+El Paso,"Professional, scientific and technical services","4. + birthplace, citizenship, English",-5.89,14.527,709,163,True
+El Paso,"Professional, scientific and technical services",5. + occupation,-7.506,13.766,709,163,True
+El Paso,Educational services,1. industry,-17.458,7.977,1803,321,False
+El Paso,Educational services,"2. + age, sex, full-time",-17.344,7.339,1803,321,False
+El Paso,Educational services,3. + education,-8.563,7.391,1803,321,False
+El Paso,Educational services,"4. + birthplace, citizenship, English",-6.791,9.093,1803,321,False
+El Paso,Educational services,5. + occupation,-3.923,9.211,1803,321,False
+El Paso,Health care and social assistance,1. industry,-38.64,6.253,2032,318,False
+El Paso,Health care and social assistance,"2. + age, sex, full-time",-35.075,6.234,2032,318,False
+El Paso,Health care and social assistance,3. + education,-20.657,7.272,2032,318,False
+El Paso,Health care and social assistance,"4. + birthplace, citizenship, English",-15.935,8.018,2032,318,False
+El Paso,Health care and social assistance,5. + occupation,-14.034,7.96,2032,318,False

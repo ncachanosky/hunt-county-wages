@@ -4,6 +4,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "data" / "raw"
 CLEAN = ROOT / "data" / "clean"
+INPUTS = ROOT / "inputs"
 TABLES = ROOT / "output" / "tables"
 
 # Texas counties above 500,000 people plus the main border counties.
@@ -53,8 +54,9 @@ FAMILIES = {
     "2 adults (1 working), 2 children": (2, 1, 2),
     "2 adults (both working), 2 children": (2, 2, 2),
 }
-# Multiples of the poverty threshold reported.
-MULTIPLES = (1, 2)
+# Benchmarks: Census poverty thresholds times 1 and 2, and our own living wage.
+MULTIPLES = {"1x poverty threshold": 1, "2x poverty threshold": 2}
+LIVING_WAGE = "living wage (own estimate)"
 
 # CPI-U averages, all items (BLS, CUUR0000SA0). 2025 is the mean of 11 months: BLS
 # did not publish October because of the shutdown. They move ACS amounts from
